@@ -1,0 +1,71 @@
+/* RK Vridhi Digital: readability fixes (contrast on light + gradient surfaces). Load LAST. */
+:root{--rk-soft:#F4EEDF;--rk-soft-2:#FBF6EA;--rk-brass-ink:#8A5A12}
+
+/* 1) white section backgrounds -> soft light tint */
+.blog-section,.who-section{background:var(--rk-soft)!important}
+
+/* 2) brass labels on light backgrounds: darker brass so they read clearly */
+.light-eyebrow,.eyebrow.light-eyebrow,.ga-eyebrow,.ga-title em,.ga-q legend{color:var(--rk-brass-ink)!important}
+.faq-section .light-eyebrow,.faq-section .eyebrow,.dark .light-eyebrow{color:#E0A94F!important}
+#consultation .eyebrow{color:var(--rk-brass-ink)!important}
+.blog-cat,.blog-go{color:var(--rk-brass-ink)}
+
+/* 3) primary gold buttons: dark ink instead of white */
+.btn.btn-primary,.btn-primary,.btn-light{color:#1A1206!important}
+
+/* 4) animated gradient cards: deeper stops so white text is readable */
+:is(.svc-card,.how6-step,.area-card,.work-link-card,.ms-service-card,.ms-card-light,.am-card.light,.am-step-card,.am-split-col,.am-vs-col,.am-budget-card){--c1:#AD6B0B;--c2:#5C3606}
+:is(.svc-card,.how6-step,.area-card,.work-link-card,.ms-service-card,.ms-card-light,.am-card.light,.am-step-card,.am-split-col,.am-vs-col,.am-budget-card):nth-child(4n+2){--c1:#2F6FEB;--c2:#0B2F7A}
+:is(.svc-card,.how6-step,.area-card,.work-link-card,.ms-service-card,.ms-card-light,.am-card.light,.am-step-card,.am-split-col,.am-vs-col,.am-budget-card):nth-child(4n+3){--c1:#CC3A82;--c2:#6E2A9E}
+:is(.svc-card,.how6-step,.area-card,.work-link-card,.ms-service-card,.ms-card-light,.am-card.light,.am-step-card,.am-split-col,.am-vs-col,.am-budget-card):nth-child(4n+4){--c1:#0D806C;--c2:#0A4F44}
+
+/* 5) How I Work: gold/teal colour cards -> deeper stops */
+.color-card--approach-1{background-image:linear-gradient(135deg,#A8670F,#6B4208)!important}
+.color-card--approach-2{background-image:linear-gradient(135deg,#B3720F,#7A4A08)!important}
+.color-card--approach-3{background-image:linear-gradient(135deg,#0D806C,#8A5A12)!important}
+.color-card--approach-4{background-image:linear-gradient(135deg,#7A5210,#0D806C)!important}
+.color-card--expect-1{background-image:linear-gradient(135deg,#9C6210,#6B4208)!important}
+.color-card--expect-2{background-image:linear-gradient(135deg,#B3720F,#7A4A08)!important}
+.color-card--expect-3{background-image:linear-gradient(135deg,#7A5210,#5C3F0A)!important}
+.color-card--expect-4{background-image:linear-gradient(135deg,#A8670F,#6B4208)!important}
+.color-card--expect-5{background-image:linear-gradient(135deg,#8A5A12,#5C3F0A)!important}
+
+/* 6) Ads platform cards (Instagram orange, Google green) */
+.sm-ig{--c1:#C45A12!important}
+.sm-gb{--c1:#1F8A3B!important}
+
+/* 7) misc single elements */
+.ms-orbit-core{color:#1A1206!important}
+.ms-callout span{color:var(--rk-brass-ink)!important}
+#journeyDirection .ga-btn--ghost{color:var(--rk-brass-ink);border-color:rgba(138,90,18,.55)}
+#journeyDirection .ga-btn--ghost:hover{background:rgba(138,90,18,.08)}
+
+/* 8) How I Work highlight boxes + dark CTA bands */
+.framework-highlight,.framework-highlight--process,.framework-highlight--strategy{background-image:linear-gradient(135deg,#7A4A08,#B3720F)!important}
+.framework-highlight :is(h4,p){color:#fff!important}
+#how-i-work-cta :is(h2,p,.line2),#analysis-cta :is(h2,p){color:#fff!important}
+
+/* 9) LinkedIn infographic chips on bright sky/orange */
+.pf-tx{text-shadow:0 1px 2px rgba(0,0,0,.35)}
+
+/* 10) gold-to-teal CTA bands: deeper stops so white text is readable end to end */
+.final-cta,.final-band{background-image:linear-gradient(135deg,#7A4A08 0%,#1A5E52 100%)!important}
+
+/* 11) price tiles: text must always fit inside the box */
+#ads-packages .gp-pt{min-width:0;overflow:hidden}
+#ads-packages .gp-pt b{display:block;max-width:100%;overflow-wrap:anywhere;word-break:normal;line-height:1.15;font-size:clamp(18px,2.1vw,26px)}
+#ads-packages .gp-pt span{overflow-wrap:anywhere}
+
+/* 12) homepage: small print + text on gold-teal CTA band must stay readable */
+.gs-fine{color:rgba(255,255,255,.7)!important}
+.final-cta .final-line,.final-cta a:not(.btn){color:#FFE3A8!important}
+.final-cta p.sub,.final-cta .sub{color:rgba(255,255,255,.9)!important}
+.footer-group-label{color:rgba(255,255,255,.65)!important}
+
+/* 13) animated cards: deeper gradient stops + softer top-right shine so white text keeps 5:1+ everywhere */
+:is(.svc-card,.how6-step,.area-card,.work-link-card,.ms-service-card,.ms-card-light,.am-card.light,.am-step-card,.am-split-col,.am-vs-col,.am-budget-card){--c1:#8F5608;--c2:#4F2D04}
+:is(.svc-card,.how6-step,.area-card,.work-link-card,.ms-service-card,.ms-card-light,.am-card.light,.am-step-card,.am-split-col,.am-vs-col,.am-budget-card):nth-child(4n+2){--c1:#2459C8;--c2:#0B2F7A}
+:is(.svc-card,.how6-step,.area-card,.work-link-card,.ms-service-card,.ms-card-light,.am-card.light,.am-step-card,.am-split-col,.am-vs-col,.am-budget-card):nth-child(4n+3){--c1:#B8306F;--c2:#5C2288}
+:is(.svc-card,.how6-step,.area-card,.work-link-card,.ms-service-card,.ms-card-light,.am-card.light,.am-step-card,.am-split-col,.am-vs-col,.am-budget-card):nth-child(4n+4){--c1:#0A6E5D;--c2:#073D34}
+:is(.svc-card,.how6-step,.area-card,.work-link-card,.ms-service-card,.ms-card-light,.am-card.light,.am-step-card,.am-split-col,.am-vs-col,.am-budget-card)::before{background:radial-gradient(120% 90% at 100% 0%,rgba(255,255,255,.08),transparent 55%),linear-gradient(to top,rgba(0,0,0,.28),transparent 55%)}
+:is(.svc-card,.area-card,.work-link-card,.how6-step) :is(h3,p,li,span,small,a:not(.btn)){text-shadow:0 1px 2px rgba(0,0,0,.35)}

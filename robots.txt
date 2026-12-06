@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+Disallow: /docs/
+Disallow: /google-apps-script.gs
+
+# AI search and answer-engine crawlers are welcome
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://www.rkvridhidigital.com/sitemap.xml

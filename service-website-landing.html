@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/png" href="assets/images/logo-icon.png">
+<link rel="apple-touch-icon" href="assets/images/logo-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Website &amp; Landing Page Development | RK Vridhi Digital</title>
+<meta name="description" content="Landing pages for single services and WordPress websites for growing businesses — with SEO, CRM-friendly structure and optional monthly care plans from.">
+<link rel="canonical" href="https://www.rkvridhidigital.com/service-website-landing.html">
+<meta property="og:title" content="Website &amp; Landing Page | RK Vridhi Digital">
+<meta property="og:description" content="Landing pages for single services and WordPress websites for growing businesses — with SEO, CRM-friendly structure and optional monthly care plans from.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.rkvridhidigital.com/service-website-landing.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Website &amp; Landing Page | RK Vridhi Digital">
+<meta name="twitter:description" content="Landing pages for single services and WordPress websites for growing businesses — with SEO, CRM-friendly structure and optional monthly care plans from.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+/* =========================================================
+   PAGE-SCOPED STYLES — Website &amp; Landing Page page only
+   (kept out of css/style.css so the shared stylesheet stays untouched)
+   ========================================================= */
+/* ---------- Category header ---------- */
+.cat-tag{display:inline-flex;align-items:center;gap:8px;font-family:var(--font-display);font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--electric-blue);background:rgba(224,169,79,.10);border:1px solid rgba(224,169,79,.3);padding:7px 14px;border-radius:999px;margin-bottom:18px;}
+.cat-tag.cat-tag-emerald{color:var(--emerald);background:rgba(34,160,107,.10);border-color:rgba(34,160,107,.32);}
+
+/* ---------- Browser mockup component ---------- */
+.browser-mock{border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.09);background:linear-gradient(160deg,#181B24,#101218);box-shadow:0 25px 55px -25px rgba(0,0,0,.75);position:relative;transition:transform .5s ease, box-shadow .5s ease;}
+.dev-pkg-card:hover .browser-mock,.monthly-pkg-card:hover .browser-mock{transform:translateY(-3px) scale(1.02);}
+.browser-mock .bm-topbar{display:flex;align-items:center;gap:5px;padding:8px 10px;background:rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.06);}
+.bm-dot{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.18);}
+.bm-dot.r{background:#ef4444;opacity:.55;}
+.bm-dot.y{background:#f59e0b;opacity:.55;}
+.bm-dot.g{background:#22c55e;opacity:.55;}
+.bm-url{margin-left:6px;height:11px;flex:1;max-width:110px;border-radius:4px;background:rgba(255,255,255,.06);}
+.bm-body{padding:13px;min-height:132px;display:flex;flex-direction:column;gap:7px;position:relative;}
+.bm-nav{display:flex;gap:5px;margin-bottom:2px;}
+.bm-navchip{height:5px;width:22px;border-radius:3px;background:rgba(255,255,255,.14);}
+.bm-navchip.active{background:var(--indigo);}
+.bm-hero{border-radius:8px;padding:10px;background:linear-gradient(135deg,rgba(192,138,49,.16),rgba(224,169,79,.08));display:flex;flex-direction:column;gap:5px;}
+.bm-hero.premium{background:linear-gradient(135deg,rgba(192,138,49,.28),rgba(31,169,143,.16));border:1px solid rgba(192,138,49,.25);}
+.bm-line{height:5px;border-radius:3px;background:rgba(255,255,255,.20);}
+.bm-line.w80{width:80%}.bm-line.w60{width:60%}.bm-line.w40{width:40%}
+.bm-btn{height:13px;width:44px;border-radius:4px;background:var(--indigo);margin-top:3px;}
+.bm-btn.gold{background:linear-gradient(135deg,var(--gold),#f7d774);}
+.bm-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;}
+.bm-cards.two{grid-template-columns:repeat(2,1fr);}
+.bm-card{height:28px;border-radius:6px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.07);}
+.bm-card.glass{background:linear-gradient(160deg,rgba(192,138,49,.16),rgba(255,255,255,.03));border-color:rgba(192,138,49,.28);}
+.bm-sitemap{display:flex;flex-wrap:wrap;gap:4px;}
+.bm-tile{padding:3px 7px;border-radius:5px;background:rgba(255,255,255,.05);font-family:var(--font-display);font-size:8px;font-weight:700;letter-spacing:.02em;color:var(--cool-gray);border:1px solid rgba(255,255,255,.07);}
+.bm-grid-sitemap{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;}
+.bm-grid-sitemap .bm-card{height:16px;}
+.bm-mobile{position:absolute;right:8px;bottom:8px;width:38px;height:66px;border-radius:9px;background:#101218;border:2px solid rgba(255,255,255,.18);box-shadow:0 15px 30px -10px rgba(0,0,0,.75);padding:5px 4px;display:flex;flex-direction:column;gap:3px;}
+.bm-mobile .bm-line{height:3px;}
+.bm-mobile .bm-btn{height:8px;width:100%;}
+.bm-wire{border:1px dashed rgba(255,255,255,.18);border-radius:6px;height:100%;display:flex;align-items:center;justify-content:center;flex:1;}
+.bm-wire-grid{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:6px;flex:1;}
+.bm-float-chip{position:absolute;background:rgba(192,138,49,.16);border:1px solid rgba(192,138,49,.4);border-radius:7px;padding:4px 8px;font-size:8px;font-weight:700;color:var(--electric-blue);box-shadow:0 10px 20px -8px rgba(192,138,49,.5);animation:bmFloat 4s ease-in-out infinite;}
+.bm-float-chip.c2{animation-delay:1.2s;}
+@keyframes bmFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-5px);}}
+
+/* ---------- Dev package grid & cards ---------- */
+.dev-pkg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-bottom:22px;}
+@media (min-width:981px){.dev-pkg-grid.two{grid-template-columns:repeat(2,1fr);}}
+.dev-pkg-card{border:1px solid var(--steel-blue);border-radius:var(--radius);background:linear-gradient(160deg,#1A1D26,#161922);padding:20px;display:flex;flex-direction:column;gap:12px;position:relative;transition:transform .4s ease, border-color .4s ease, box-shadow .4s ease;}
+.dev-pkg-card:hover{transform:translateY(-6px);border-color:rgba(192,138,49,.5);box-shadow:0 30px 60px -30px rgba(192,138,49,.35);}
+.dev-pkg-card.recommended{border-color:rgba(212,167,44,.6);box-shadow:0 0 0 1px rgba(212,167,44,.2),0 30px 70px -30px rgba(212,167,44,.4);}
+.dpc-rec-badge{position:absolute;top:-11px;right:16px;background:linear-gradient(135deg,var(--gold),#f7d774);color:#1f1600;font-family:var(--font-display);font-weight:800;font-size:10px;letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;border-radius:999px;box-shadow:0 8px 20px -6px rgba(212,167,44,.6);}
+.dpc-cat{font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--cool-gray);}
+.dpc-name{font-family:var(--font-display);font-weight:800;font-size:16.5px;line-height:1.3;}
+.dpc-benefit{font-size:12.5px;color:var(--cool-gray);line-height:1.5;}
+.dpc-price{font-family:var(--font-display);font-weight:800;font-size:21px;color:var(--electric-blue);}
+.dpc-badges{display:flex;gap:6px;flex-wrap:wrap;}
+.dpc-chip{font-size:10px;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(192,138,49,.12);border:1px solid rgba(192,138,49,.35);color:var(--electric-blue);letter-spacing:.02em;}
+.dpc-chip.emerald{background:rgba(34,160,107,.12);border-color:rgba(34,160,107,.35);color:var(--emerald);}
+.dpc-ctas{display:flex;flex-direction:column;gap:8px;margin-top:auto;}
+.btn-block{width:100%;padding:11px 20px;font-size:13.5px;}
+.dpc-mgmt{font-size:12px;color:var(--cool-gray);margin-top:-4px;}
+.dpc-mgmt strong{color:var(--soft-white);font-weight:700;}
+.pkg-group-head{text-align:center;margin-bottom:26px;}
+.pkg-group-head h3{font-family:var(--font-display);font-weight:800;font-size:clamp(20px,2.6vw,25px);margin:10px 0 6px;}
+.pkg-group-head p{color:var(--cool-gray);font-size:13.5px;max-width:520px;margin:0 auto;}
+@media (min-width:981px){.monthly-pkg-grid.tri{grid-template-columns:repeat(3,1fr);}}
+
+/* Custom (7th) package — full width feature card */
+.dev-pkg-card.custom-card{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;padding:28px;}
+.custom-card .dpc-copy{display:flex;flex-direction:column;gap:12px;}
+.custom-card .dpc-ctas{flex-direction:row;margin-top:6px;}
+.custom-card .dpc-ctas .btn{flex:1;}
+
+/* Value progression strip */
+.progression-strip{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin:30px 0 6px;}
+.prog-pill{font-family:var(--font-display);font-weight:700;font-size:12px;color:var(--cool-gray);padding:8px 14px;border-radius:999px;border:1px solid var(--steel-blue);white-space:nowrap;}
+.prog-pill.hl{color:var(--soft-white);border-color:rgba(192,138,49,.4);background:rgba(192,138,49,.08);}
+.prog-arrow{color:var(--steel-blue);font-size:14px;}
+
+/* ---------- Comparison table extras ---------- */
+.compare-table td.custom-cell{color:var(--gold);font-weight:700;}
+.compare-table .rec-col{background:rgba(212,167,44,.06);}
+.compare-table th .th-rec{display:block;margin-top:6px;font-size:9.5px;color:var(--gold);font-weight:800;letter-spacing:.06em;text-transform:uppercase;}
+
+/* ---------- Monthly optimization section ---------- */
+.monthly-band{background:linear-gradient(160deg,#0E1A16 0%,#14161E 55%,#12141A 100%);}
+.monthly-pkg-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:36px;}
+.monthly-pkg-card{border:1px solid var(--steel-blue);border-radius:var(--radius);background:linear-gradient(160deg,#122019,#0E1712);padding:26px;display:flex;flex-direction:column;gap:14px;position:relative;transition:transform .4s ease,border-color .4s ease;}
+.monthly-pkg-card.advanced{background:linear-gradient(160deg,#1A1D26,#161922);border-color:rgba(192,138,49,.35);}
+.monthly-pkg-card:hover{transform:translateY(-5px);}
+.mpc-price{font-family:var(--font-display);font-weight:800;font-size:24px;color:var(--emerald);}
+.monthly-pkg-card.advanced .mpc-price{color:var(--electric-blue);}
+.mpc-position{font-size:13px;color:var(--cool-gray);font-style:italic;}
+.mpc-list{display:flex;flex-direction:column;gap:9px;margin:4px 0 6px;}
+.mpc-list li{display:flex;gap:9px;font-size:13.5px;color:var(--soft-white);}
+.mpc-list li svg{width:15px;height:15px;stroke:var(--emerald);flex-shrink:0;margin-top:3px;}
+.monthly-pkg-card.advanced .mpc-list li svg{stroke:var(--electric-blue);}
+.mpc-plus{font-size:11.5px;color:var(--cool-gray);font-weight:700;letter-spacing:.04em;text-transform:uppercase;margin-top:2px;}
+
+/* Before / update / after mini visual */
+.ba-strip{display:flex;align-items:center;gap:8px;margin-bottom:6px;}
+.ba-frame{flex:1;transform:scale(1);}
+.ba-frame .browser-mock{transform:none !important;}
+.ba-arrow{color:var(--cool-gray);font-size:15px;flex-shrink:0;}
+.ba-labels{display:flex;justify-content:space-between;font-family:var(--font-display);font-size:9px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--cool-gray);margin-top:6px;}
+.ba-labels span:last-child{color:var(--emerald);}
+.monthly-pkg-card.advanced .ba-labels span:last-child{color:var(--electric-blue);}
+
+/* Compact monthly comparison */
+.compact-compare-wrap{max-width:640px;margin:0 auto;overflow-x:auto;border-radius:var(--radius);border:1px solid var(--steel-blue);}
+.compact-compare{width:100%;border-collapse:collapse;font-size:13px;min-width:460px;}
+.compact-compare th,.compact-compare td{padding:11px 14px;text-align:center;border-bottom:1px solid var(--steel-blue);}
+.compact-compare th{font-family:var(--font-display);font-weight:700;color:var(--soft-white);background:rgba(255,255,255,.03);font-size:12px;}
+.compact-compare th:first-child,.compact-compare td:first-child{text-align:left;color:var(--cool-gray);font-weight:600;white-space:nowrap;}
+.compact-compare td.yes{color:var(--emerald);font-weight:700;}
+.compact-compare td.no{color:var(--steel-blue);}
+.compact-compare tr:last-child td{border-bottom:none;}
+
+/* ---------- Final CTA band ---------- */
+.final-cta-band{text-align:center;background:linear-gradient(160deg,#161922,#12141A);border:1px solid var(--steel-blue);border-radius:24px;padding:56px 30px;}
+.final-cta-band h2{font-size:clamp(24px,3.6vw,34px);margin-bottom:14px;}
+.final-cta-band p{color:var(--cool-gray);font-size:15.5px;max-width:560px;margin:0 auto 30px;}
+.final-cta-ctas{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;}
+
+/* ---------- Responsive ---------- */
+@media (max-width:980px){
+  .dev-pkg-grid{grid-template-columns:repeat(2,1fr);}
+  .custom-card{grid-template-columns:1fr !important;}
+  .monthly-pkg-grid{grid-template-columns:1fr;}
+}
+@media (max-width:640px){
+  .dev-pkg-grid{grid-template-columns:1fr;}
+  .custom-card .dpc-ctas{flex-direction:column;}
+  .progression-strip{gap:6px;}
+  .prog-pill{font-size:11px;padding:7px 11px;}
+}
+
+</style>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9LQNZJBNHN"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});
+try{var _c=localStorage.getItem('rkv_consent');if(_c==='granted'){gtag('consent','update',{analytics_storage:'granted'});}}catch(e){}
+  gtag('js', new Date());
+  gtag('config', 'G-9LQNZJBNHN');
+</script>
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WZGCHVMJ');</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Website & Landing Page",
+  "serviceType": "Website & Landing Page Development",
+  "provider": {
+    "@type": "Person",
+    "name": "Rakesh Kumar",
+    "alternateName": "RK Vridhi Digital"
+  },
+  "description": "Landing pages and WordPress websites for businesses, with optional monthly care plans.",
+  "areaServed": "IN",
+  "url": "https://www.rkvridhidigital.com/service-website-landing.html"
+}
+</script>
+
+<link rel="stylesheet" href="css/tiers.css">
+<link rel="stylesheet" href="css/readability.css">
+<link rel="stylesheet" href="css/proof.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.rkvridhidigital.com/"}, {"@type": "ListItem", "position": 2, "name": "Business Services", "item": "https://www.rkvridhidigital.com/my-solution.html"}, {"@type": "ListItem", "position": 3, "name": "Website & Landing Page Development", "item": "https://www.rkvridhidigital.com/service-website-landing.html"}]}</script>
+<meta property="og:site_name" content="RK Vridhi Digital">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image" content="https://www.rkvridhidigital.com/assets/images/og/og-default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="RK Vridhi Digital: founder-led digital marketing and customer acquisition">
+<meta name="twitter:image" content="https://www.rkvridhidigital.com/assets/images/og/og-default.jpg">
+<link rel="stylesheet" href="css/anniversary.css">
+<link rel="stylesheet" href="css/care-discount.css">
+<link rel="stylesheet" href="css/rk-motion.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WZGCHVMJ"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<header id="siteHeader">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo"><img decoding="async" width="256" height="256" src="assets/images/logo-icon.png" alt="RK Vridhi Digital logo">RK Vridhi <span>Digital</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="my-analysis.html">My Analysis</a>
+      <a href="results.html">Results</a>
+      <div class="nav-drop">
+        <a href="my-solution.html" class="nav-drop-toggle active">Business Services <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="11" height="11" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a>
+        <div class="nav-drop-menu">
+          <div class="nav-drop-group-label">Get More Customers</div>
+          <a href="service-ads-management.html"><span class="ico" aria-hidden="true">🎯</span> Social Media Ads</a>
+          <a href="service-website-landing.html" aria-current="page"><span class="ico" aria-hidden="true">🌐</span> Website &amp; Landing Page</a>
+          <a href="service-whatsapp-business-solutions.html"><span class="ico" aria-hidden="true">💬</span> WhatsApp Setup &amp; Auto Replies</a>
+          <div class="nav-drop-group-label">Build Organic Visibility</div>
+          <a href="service-seo.html"><span class="ico" aria-hidden="true">🔎</span> SEO and Google Business</a>
+          <a href="service-social-media-presence.html"><span class="ico" aria-hidden="true">📱</span> Social Media Presence</a>
+          <div class="nav-drop-group-label">Build Business Authority</div>
+          <a href="service-linkedin-solutions.html"><span class="ico" aria-hidden="true">✨</span> LinkedIn for Business</a>
+          <a href="service-youtube-solutions.html"><span class="ico" aria-hidden="true">▶️</span> YouTube Growth</a>
+          <div class="nav-drop-group-label">Automate Your Business</div>
+          <a href="service-ai-automation.html"><span class="ico" aria-hidden="true">🧭</span> Automation Overview</a>
+          <a href="service-automation-starter.html"><span class="ico" aria-hidden="true">⚡</span> Single Task Automation</a>
+          <a href="service-automation-advanced.html"><span class="ico" aria-hidden="true">🔗</span> Workflow Automation</a>
+          <a href="service-automation-premium.html"><span class="ico" aria-hidden="true">🏆</span> Premium Automation System</a>
+          <div class="nav-drop-group-label">Need Everything Connected?</div>
+          <a href="service-growth-system.html"><span class="ico" aria-hidden="true">🚀</span> Complete Growth (All-in-One)</a>
+        </div>
+      </div>
+      <a href="blogs.html">Blogs</a>
+      <a href="start-your-journey.html#consultation" class="nav-cta-link">Start Your Journey</a>
+    </nav>
+    <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu" type="button">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="menu-overlay" id="menuOverlay"></div>
+<nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+  <button class="menu-close" id="menuCloseBtn" aria-label="Close menu" type="button">&times;</button>
+  <a href="index.html">Home</a>
+  <a href="my-analysis.html">My Analysis</a>
+  <a href="results.html">Results</a>
+  <div class="mobile-drop">
+    <button type="button" class="mobile-drop-toggle" aria-expanded="false">Business Services <span class="mchev" aria-hidden="true">▾</span></button>
+    <div class="mobile-drop-menu">
+      <a href="my-solution.html">All Business Services</a>
+      <div class="mobile-group-label">Get More Customers</div>
+      <a href="service-ads-management.html"><span class="ico" aria-hidden="true">🎯</span> Social Media Ads</a>
+      <a href="service-website-landing.html"><span class="ico" aria-hidden="true">🌐</span> Website &amp; Landing Page</a>
+      <a href="service-whatsapp-business-solutions.html"><span class="ico" aria-hidden="true">💬</span> WhatsApp Setup &amp; Auto Replies</a>
+      <div class="mobile-group-label">Build Organic Visibility</div>
+      <a href="service-seo.html"><span class="ico" aria-hidden="true">🔎</span> SEO and Google Business</a>
+      <a href="service-social-media-presence.html"><span class="ico" aria-hidden="true">📱</span> Social Media Presence</a>
+      <div class="mobile-group-label">Build Business Authority</div>
+      <a href="service-linkedin-solutions.html"><span class="ico" aria-hidden="true">✨</span> LinkedIn for Business</a>
+      <a href="service-youtube-solutions.html"><span class="ico" aria-hidden="true">▶️</span> YouTube Growth</a>
+      <div class="mobile-group-label">Automate Your Business</div>
+      <a href="service-ai-automation.html"><span class="ico" aria-hidden="true">🧭</span> Automation Overview</a>
+      <a href="service-automation-starter.html"><span class="ico" aria-hidden="true">⚡</span> Single Task Automation</a>
+      <a href="service-automation-advanced.html"><span class="ico" aria-hidden="true">🔗</span> Workflow Automation</a>
+      <a href="service-automation-premium.html"><span class="ico" aria-hidden="true">🏆</span> Premium Automation System</a>
+      <div class="mobile-group-label">Need Everything Connected?</div>
+      <a href="service-growth-system.html"><span class="ico" aria-hidden="true">🚀</span> Complete Growth (All-in-One)</a>
+    </div>
+  </div>
+  <a href="blogs.html">Blogs</a>
+  <a href="start-your-journey.html#consultation" class="btn btn-primary">Start Your Journey</a>
+</nav>
+
+<section class="page-hero" style="padding-bottom:70px;">
+  <div class="wave-wrap" style="opacity:.10"><svg class="wave-a" viewBox="0 0 1600 400" preserveAspectRatio="none"><path fill="#C08A31" d="M0,200 C300,280 500,80 800,160 C1100,240 1300,80 1600,180 L1600,0 L0,0 Z"/></svg></div>
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> / <a href="my-solution.html">My Solution</a> / Website &amp; Landing Page</div>
+    <div class="eyebrow">Service 04 of 07</div>
+    <h1><span class="hl-indigo">Website &amp; Landing Page</span></h1>
+    <p>Two ways to work with me: a one-time <strong style="color:var(--soft-white);">Development</strong> package that builds your website right the first time, and an optional <strong style="color:var(--soft-white);">Monthly Care</strong> plan that keeps it updated and performing as your business grows.</p>
+  </div>
+</section>
+<section class="aeo-box" aria-label="Quick answer"><div class="aeo-in"><span class="ip-lbl">Quick Answer</span><p>Landing pages for single services and WordPress websites for growing businesses — with SEO, CRM-friendly structure and optional monthly care plans from.</p></div></section>
+
+
+<!-- =========================================================
+     CATEGORY 01 — WEBSITE & LANDING PAGE DEVELOPMENT
+     ========================================================= -->
+<!-- ao:start -->
+<section class="anniversary-offer" id="celebration-offer" aria-labelledby="ao-title" data-loc="website">
+  <div class="anniversary-offer__sparkles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="container">
+    <div class="anniversary-offer__panel">
+      <div class="anniversary-offer__header ao-in">
+        <p class="anniversary-offer__label">RK Vridhi Digital presents</p>
+        <h2 class="anniversary-offer__title" id="ao-title"><span class="anniversary-offer__gold-shine">Celebrating 2 Years of Digital Growth!</span></h2>
+        <h3 class="anniversary-offer__subtitle">2 Year Celebration Special Offer</h3>
+        <p class="anniversary-offer__desc">Two years of learning, building and helping businesses grow.</p>
+        <p class="anniversary-offer__desc">To celebrate this milestone, enjoy Loyalty Rewards when you commit to a longer maintenance plan with RK Vridhi Digital.</p>
+        
+      </div>
+      <div class="anniversary-offer__cards ao-in">
+        <article class="anniversary-offer__discount-card">
+          <p class="anniversary-offer__term">Six months</p>
+          <p class="anniversary-offer__percent"><span data-count="10">10</span>%<small class="ao-lr">Loyalty Reward</small></p>
+          <p class="anniversary-offer__card-text">Choose 6 months of maintenance on an eligible Setup + Maintenance package and receive a 10% Loyalty Reward on that maintenance.</p>
+        </article>
+        <article class="anniversary-offer__discount-card is-best">
+          <span class="anniversary-offer__badge">Best savings</span>
+          <p class="anniversary-offer__term">One year</p>
+          <p class="anniversary-offer__percent"><span data-count="20">20</span>%<small class="ao-lr">Loyalty Reward</small></p>
+          <p class="anniversary-offer__card-text">Choose 12 months of maintenance on an eligible Setup + Maintenance package and receive a 20% Loyalty Reward on that maintenance.</p>
+        </article>
+      </div>
+      <div class="ao-in">
+        
+        <p class="anniversary-offer__message">More Commitment. More Savings. Better Business Continuity.</p>
+        <a class="anniversary-offer__cta" href="my-solution.html#services" data-cta="celebration_offer_explore" data-loc="website">Explore Eligible Packages</a>
+        <div class="ao-conditions ao-in" role="group" aria-label="Offer conditions">
+<h4 class="ao-cond-title">Offer Conditions</h4>
+<ol class="ao-cond-list">
+<li><b>Eligible packages:</b> Setup + Maintenance packages priced at <b>₹14,999 and above</b>.</li>
+<li><b>Maintenance billing:</b> choose <b>6 months</b> of maintenance billing (10% Loyalty Reward) or 12 months (20% Loyalty Reward).</li>
+<li><b>When you receive it:</b> the Loyalty Reward is adjusted on your <b>7th maintenance billing</b> (6-month plan) or <b>13th maintenance billing</b> (12-month plan), after the committed billings are completed.</li>
+<li><b>What it covers:</b> only the monthly maintenance. Setup fee, ad budgets and third-party charges are never part of the reward.</li>
+</ol>
+<p class="ao-cond-ex"><b>Example (6-month plan):</b> maintenance ₹4,999 × 6 billings = ₹29,994. 10% Loyalty Reward = ₹2,999, adjusted on the 7th billing. Setup fee is shown and paid separately.</p>
+</div>
+<p class="anniversary-offer__fine">Loyalty Rewards apply to the optional monthly maintenance of selected Setup + Maintenance packages. Setup and deployment charges, ad budgets, platform and third-party charges are never part of the reward. Each eligible package shows its initial investment, 6-month maintenance value and annual maintenance value separately. GST, where applicable, is extra.</p>
+        <p class="anniversary-offer__brand">Two Years of Building Digital Growth. Now, Let&rsquo;s Build Yours.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ao:end -->
+
+<section id="development" style="background:linear-gradient(160deg,#101217 0%,#242836 55%,#181B23 100%);">
+  <div class="wave-wrap" style="opacity:.06"><svg class="wave-b" viewBox="0 0 1600 400" preserveAspectRatio="none"><path fill="#E0A94F" d="M0,220 C280,140 520,300 800,220 C1080,140 1340,280 1600,200 L1600,400 L0,400 Z"/></svg></div>
+  <div class="container">
+    <div style="text-align:center;">
+      <span class="cat-tag reveal">Category 01 — One-Time Build</span>
+      <h2 class="section-title reveal">Website &amp; Landing Page <span class="hl-indigo">Development</span></h2>
+      <p class="section-sub reveal">Build a professional digital presence with the right structure, design and SEO foundation — for one service or for your whole business.</p>
+    </div>
+
+    <div class="progression-strip reveal">
+      <span class="prog-pill">Landing Page</span><span class="prog-arrow">→</span>
+      <span class="prog-pill">Basic Website</span><span class="prog-arrow">→</span>
+      <span class="prog-pill hl">Advanced Website</span><span class="prog-arrow">→</span>
+      <span class="prog-pill">Custom-Coded Website</span>
+    </div>
+
+    <!-- LANDING PAGES -->
+    <div class="pkg-group-head reveal" style="margin-top:40px;">
+      <span class="cat-tag">Best for Single Services</span>
+      <h3>Landing Pages</h3>
+      <p>Focused pages for one service, offer or campaign — with WhatsApp, call and enquiry CTAs built in.</p>
+    </div>
+    <div class="dev-pkg-grid two">
+      <div id="landing-starter" class="dev-pkg-card reveal tcard tc-1">
+        
+        <div class="browser-mock"><div class="bm-topbar"><span class="bm-dot r"></span><span class="bm-dot y"></span><span class="bm-dot g"></span><span class="bm-url"></span></div><div class="bm-body"><div class="bm-nav"><span class="bm-navchip active"></span><span class="bm-navchip"></span></div><div class="bm-hero"><span class="bm-line w80"></span><span class="bm-line w40"></span><span class="bm-btn"></span></div><div class="bm-cards"><span class="bm-card"></span><span class="bm-card"></span><span class="bm-card"></span></div></div></div>
+        <div class="dpc-cat">Landing Page · Basic Design</div>
+        <h3 class="dpc-name">Landing Starter</h3>
+        <p class="dpc-benefit">A clean, fast page for one service or offer — simple design, basic SEO, ready to collect enquiries.</p>
+        <div class="dpc-price">₹2,999</div>
+        <div class="dpc-mgmt">Monthly management (optional): <strong>₹1,999/month</strong></div>
+        <div class="dpc-badges"><span class="dpc-chip">1 PAGE</span><span class="dpc-chip emerald">BASIC DESIGN</span><span class="dpc-chip">BASIC SEO</span><span class="dpc-chip">ANALYTICS &amp; TRACKING</span></div>
+        <div class="dpc-ctas"><a href="#compare-dev" class="btn btn-primary btn-block">Build My Landing Starter</a></div>
+      </div>
+
+      <div id="landing-custom" class="dev-pkg-card recommended reveal tcard tc-1">
+        <span class="dpc-rec-badge">Recommended</span>
+        <div class="browser-mock"><div class="bm-topbar"><span class="bm-dot r"></span><span class="bm-dot y"></span><span class="bm-dot g"></span><span class="bm-url"></span></div><div class="bm-body"><div class="bm-nav"><span class="bm-navchip active"></span><span class="bm-navchip"></span><span class="bm-navchip"></span></div><div class="bm-hero premium"><span class="bm-line w80"></span><span class="bm-line w60"></span><span class="bm-btn gold"></span></div><div class="bm-cards"><span class="bm-card glass"></span><span class="bm-card glass"></span><span class="bm-card glass"></span></div><span class="bm-float-chip" style="top:8px;left:8px;">Custom UI/UX</span><span class="bm-float-chip c2" style="top:34px;right:8px;">Advanced SEO</span></div></div>
+        <div class="dpc-cat">Landing Page · With UI/UX</div>
+        <h3 class="dpc-name">Landing Custom UI/UX</h3>
+        <p class="dpc-benefit">Custom UI/UX designed around one conversion goal, with advanced SEO — built for single-service growth.</p>
+        <div class="dpc-price">₹9,999</div>
+        <div class="dpc-mgmt">Monthly management (optional): <strong>₹2,999/month</strong></div>
+        <div class="dpc-badges"><span class="dpc-chip">CUSTOM UI/UX</span><span class="dpc-chip emerald">ADVANCED SEO</span><span class="dpc-chip">1 PAGE</span><span class="dpc-chip">ANALYTICS &amp; TRACKING</span></div>
+        <div class="dpc-ctas"><a href="#compare-dev" class="btn btn-primary btn-block">Build My Custom UI/UX Page</a></div>
+      </div>
+
+    </div>
+
+    <!-- WORDPRESS WEBSITES -->
+    <div class="pkg-group-head reveal" style="margin-top:56px;">
+      <span class="cat-tag">CRM &amp; Advanced SEO Friendly</span>
+      <h3>WordPress &amp; Custom-Coded Websites</h3>
+      <p>For businesses with multiple services — structured for Google search, enquiry capture and long-term growth.</p>
+    </div>
+    <div class="dev-pkg-grid">
+      <div id="basic-website" class="dev-pkg-card reveal tcard tc-2">
+        
+        <div class="browser-mock"><div class="bm-topbar"><span class="bm-dot r"></span><span class="bm-dot y"></span><span class="bm-dot g"></span><span class="bm-url"></span></div><div class="bm-body"><div class="bm-nav"><span class="bm-navchip active"></span><span class="bm-navchip"></span><span class="bm-navchip"></span><span class="bm-navchip"></span></div><div class="bm-hero"><span class="bm-line w60"></span><span class="bm-btn"></span></div><div class="bm-sitemap"><span class="bm-tile">HOME</span><span class="bm-tile">ABOUT</span><span class="bm-tile">SERVICES</span><span class="bm-tile">BLOG</span><span class="bm-tile">CONTACT</span></div></div></div>
+        <div class="dpc-cat">WordPress Website</div>
+        <h3 class="dpc-name">Basic Website</h3>
+        <p class="dpc-benefit">Best for a single business with multiple services. CRM and advanced SEO friendly, with local and domestic SEO enabled.</p>
+        <div class="dpc-price">₹19,999</div>
+        <div class="dpc-mgmt">Monthly management (optional): <strong>₹4,999/month</strong></div>
+        <div class="dpc-badges"><span class="dpc-chip">UP TO 10 PAGES</span><span class="dpc-chip emerald">10 BLOG PAGES</span><span class="dpc-chip">LOCAL + DOMESTIC SEO</span><span class="dpc-chip">ANALYTICS &amp; TRACKING</span></div>
+        <div class="dpc-ctas"><a href="#compare-dev" class="btn btn-primary btn-block">Build My Basic Website</a></div>
+      </div>
+
+      <div id="advanced-website" class="dev-pkg-card recommended reveal tcard tc-2">
+        <span class="dpc-rec-badge">Recommended</span>
+        <div class="browser-mock"><div class="bm-topbar"><span class="bm-dot r"></span><span class="bm-dot y"></span><span class="bm-dot g"></span><span class="bm-url"></span></div><div class="bm-body"><div class="bm-nav"><span class="bm-navchip active"></span><span class="bm-navchip"></span><span class="bm-navchip"></span><span class="bm-navchip"></span><span class="bm-navchip"></span></div><div class="bm-hero premium"><span class="bm-line w80"></span><span class="bm-line w60"></span><span class="bm-btn gold"></span></div><div class="bm-sitemap"><span class="bm-tile">SERVICES</span><span class="bm-tile">LOCATIONS</span><span class="bm-tile">BLOG</span><span class="bm-tile">CASES</span><span class="bm-tile">CONTACT</span></div><span class="bm-float-chip" style="top:8px;left:8px;">Local + Global SEO</span></div></div>
+        <div class="dpc-cat">WordPress Website</div>
+        <h3 class="dpc-name">Advanced Website</h3>
+        <p class="dpc-benefit">A larger site for wider reach. CRM and advanced SEO friendly, with local and global SEO enabled.</p>
+        <div class="dpc-price">₹39,999</div>
+        <div class="dpc-mgmt">Monthly management (optional): <strong>₹7,999/month</strong></div>
+        <div class="dpc-badges"><span class="dpc-chip">UP TO 50 PAGES</span><span class="dpc-chip emerald">50 BLOG PAGES</span><span class="dpc-chip">LOCAL + GLOBAL SEO</span><span class="dpc-chip">ANALYTICS &amp; TRACKING</span></div>
+        <div class="dpc-ctas"><a href="#compare-dev" class="btn btn-primary btn-block">Build My Advanced Website</a></div>
+      </div>
+
+      <div id="custom-website" class="dev-pkg-card reveal tcard tc-3">
+        
+        <div class="browser-mock"><div class="bm-topbar"><span class="bm-dot r"></span><span class="bm-dot y"></span><span class="bm-dot g"></span><span class="bm-url"></span></div><div class="bm-body"><div class="bm-wire-grid"><span class="bm-wire"></span><span class="bm-wire"></span><span class="bm-wire"></span><span class="bm-wire"></span></div><span class="bm-float-chip" style="top:10px;right:10px;">Custom UI/UX Code</span><span class="bm-float-chip c2" style="bottom:10px;left:10px;">CRM + Advanced SEO</span></div></div>
+        <div class="dpc-cat">Custom-Coded · UI/UX</div>
+        <h3 class="dpc-name">Custom-Coded Website</h3>
+        <p class="dpc-benefit">A UI/UX coded website with CRM and advanced SEO friendly structure, built around your requirements. Final scope and price are set in a proposal.</p>
+        <div class="dpc-price" style="font-size:26px;">Starting from ₹59,999</div>
+        <div class="dpc-mgmt">Monthly management: <strong>Required — from ₹12,999/month · 6-month minimum</strong></div>
+        <div class="cp-offer" data-cp-name="Custom-Coded Website — Required Management" data-cp-type="setup_maintenance" data-cp-setup="59999" data-cp-price="12999" data-cp-from="1" data-cp-required="1" data-cp-setup-label="One-time website build" data-cp-enquire="start-your-journey.html?service=Website%20%26%20Landing%20Page&amp;package=Custom-Coded%20Website#consultation"></div><!-- cp:pl -->
+        <div class="dpc-badges"><span class="dpc-chip">UI/UX CODED</span><span class="dpc-chip emerald">CRM + ADVANCED SEO</span><span class="dpc-chip">ANALYTICS &amp; TRACKING</span></div>
+        <div class="dpc-ctas"><a href="start-your-journey.html?service=Website%20%26%20Landing%20Page#consultation" class="btn btn-primary btn-block">Discuss My Requirements</a><a href="https://wa.me/917837897701?text=Hi%2C%20I%27m%20interested%20in%20Website%20%26%20Landing%20Page%20Solutions.%20Can%20you%20tell%20me%20more%3F" target="_blank" rel="noopener" class="btn btn-ghost btn-block">Ask on WhatsApp</a></div>
+      </div>
+
+    </div>
+    <p class="reveal" style="text-align:center;color:var(--cool-gray);font-size:12.5px;max-width:640px;margin:6px auto 0;">Prices are RK Vridhi Digital&rsquo;s service fee only. Domain, hosting and other third-party charges are separate and paid directly to the provider. GST is extra.</p>
+
+    <!-- COMPARISON -->
+    <div id="compare-dev" style="margin-top:70px;">
+      <h3 class="section-title reveal" style="font-size:clamp(22px,3vw,30px);">Compare <span class="hl-indigo">Website Solutions</span></h3>
+      <p class="section-sub reveal">See exactly what changes as you move from a single landing page to a full website.</p>
+      <div class="compare-wrap reveal">
+        <table class="compare-table">
+          <thead><tr>
+            <th>Feature</th>
+            <th>Landing<br>Starter<br>₹2,999</th>
+            <th>Landing<br>Custom UI/UX<br>₹9,999</th>
+            <th>Basic<br>Website<br>₹19,999</th>
+            <th class="rec-col">Advanced<br>Website<br>₹39,999<span class="th-rec">Recommended</span></th>
+            <th>Custom-Coded<br>Website<br>From ₹59,999</th>
+          </tr></thead>
+          <tbody>
+            <tr><td colspan="6" style="background:rgba(255,255,255,.02);font-weight:800;color:var(--soft-white);text-transform:uppercase;font-size:11px;letter-spacing:.08em;">Best For</td></tr>
+            <tr><td>Use case</td><td>Single service</td><td>Single service growth</td><td>One business, multiple services</td><td class="rec-col">Larger / wider-reach business</td><td class="custom-cell">Custom requirements</td></tr>
+            <tr><td colspan="6" style="background:rgba(255,255,255,.02);font-weight:800;color:var(--soft-white);text-transform:uppercase;font-size:11px;letter-spacing:.08em;">Design &amp; Structure</td></tr>
+            <tr><td>Design</td><td>Basic design</td><td>Custom UI/UX</td><td>WordPress</td><td class="rec-col">WordPress</td><td class="custom-cell">UI/UX coded</td></tr>
+            <tr><td>Page Limit</td><td>1</td><td>1</td><td>Up to 10</td><td class="rec-col">Up to 50</td><td class="custom-cell">Custom</td></tr>
+            <tr><td>Blog Pages</td><td class="no">—</td><td class="no">—</td><td>Up to 10</td><td class="rec-col">Up to 50</td><td class="custom-cell">Custom</td></tr>
+            <tr><td>Responsive &amp; Mobile-First</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td><td class="rec-col yes">✓</td><td class="yes">✓</td></tr>
+            <tr><td colspan="6" style="background:rgba(255,255,255,.02);font-weight:800;color:var(--soft-white);text-transform:uppercase;font-size:11px;letter-spacing:.08em;">SEO</td></tr>
+            <tr><td>Basic SEO Structure</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td><td class="rec-col yes">✓</td><td class="yes">✓</td></tr>
+            <tr><td>Advanced SEO</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td><td class="rec-col yes">✓</td><td class="yes">✓</td></tr>
+            <tr><td>SEO Reach</td><td class="no">—</td><td class="no">—</td><td>Local + Domestic</td><td class="rec-col">Local + Global</td><td class="custom-cell">Custom</td></tr>
+            <tr><td colspan="6" style="background:rgba(255,255,255,.02);font-weight:800;color:var(--soft-white);text-transform:uppercase;font-size:11px;letter-spacing:.08em;">Conversion &amp; Technical</td></tr>
+            <tr><td>CTA, Lead Form, WhatsApp / Call</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td><td class="rec-col yes">✓</td><td class="yes">✓</td></tr>
+            <tr><td>Marketing Analytics &amp; Tracking</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td><td class="rec-col yes">✓</td><td class="yes">✓</td></tr>
+            <tr><td>CRM Friendly</td><td class="no">—</td><td class="no">—</td><td class="yes">✓</td><td class="rec-col yes">✓</td><td class="yes">✓</td></tr>
+            <tr><td>Deployment / Launch Support</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td><td class="rec-col yes">✓</td><td class="yes">✓</td></tr>
+            <tr><td>Monthly Management</td><td>Optional · ₹1,999</td><td>Optional · ₹2,999</td><td>Optional · ₹4,999</td><td class="rec-col">Optional · ₹7,999</td><td class="custom-cell">Required · from ₹12,999</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     CATEGORY 02 — MONTHLY WEBSITE / LANDING PAGE OPTIMIZATION
+     ========================================================= -->
+<section id="optimization" class="monthly-band">
+  <div class="wave-wrap" style="opacity:.06"><svg class="wave-a" viewBox="0 0 1600 400" preserveAspectRatio="none"><path fill="#22A06B" d="M0,180 C300,260 500,60 800,140 C1100,220 1300,60 1600,160 L1600,0 L0,0 Z"/></svg></div>
+  <div class="container">
+    <div style="text-align:center;">
+      <span class="cat-tag cat-tag-emerald reveal">Category 02 — Recurring Service</span>
+      <h2 class="section-title reveal">Website Care Plan — <span class="hl-emerald">Keep Your Website Updated</span></h2>
+      <p class="section-sub reveal">Building the website is one stage. Ongoing management keeps it updated, relevant and aligned with changing business requirements.</p>
+      <p class="reveal" style="color:var(--cool-gray);max-width:660px;margin:-24px auto 44px;font-size:15px;line-height:1.7;"><strong style="color:var(--soft-white);">Monthly management is optional</strong> with every Landing Page and WordPress package — start it whenever you need ongoing support. Custom-Coded Websites include required management (from ₹12,999/month, 6-month minimum), quoted in the proposal.</p>
+    </div>
+    <div class="gbp-audit reveal" id="website-audit" style="max-width:980px;margin:0 auto 36px;">
+      <div class="gbp-audit__price">₹999</div>
+      <div class="gbp-audit__txt"><b>Existing website audit</b><span>Already have a website or landing page that is not bringing enquiries? Tell us the issue and we audit it for ₹999. Applicable only for an existing website with issues. Building something new? Skip this and pick a package.</span></div>
+      <a class="btn btn-ghost" href="start-your-journey.html?service=Website%20%26%20Landing%20Page&amp;package=Existing%20Website%20Audit%20%E2%82%B9999#consultation">Request ₹999 Audit</a>
+    </div>
+    <div class="monthly-pkg-grid" style="margin-bottom:44px;">
+      <div class="monthly-pkg-card reveal tcard tc-1">
+        <div class="ba-strip">
+          <div class="ba-frame browser-mock" style="flex:1;"><div class="bm-topbar"><span class="bm-dot r"></span><span class="bm-dot y"></span><span class="bm-dot g"></span><span class="bm-url"></span></div><div class="bm-body" style="min-height:90px;"><div class="bm-hero"><span class="bm-line w60"></span><span class="bm-btn"></span></div></div></div>
+          <span class="ba-arrow">→</span>
+          <div class="ba-frame browser-mock" style="flex:1;"><div class="bm-topbar"><span class="bm-dot r"></span><span class="bm-dot y"></span><span class="bm-dot g"></span><span class="bm-url"></span></div><div class="bm-body" style="min-height:90px;"><div class="bm-hero"><span class="bm-line w80"></span><span class="bm-line w40"></span><span class="bm-btn"></span></div></div></div>
+        </div>
+        <div class="ba-labels"><span>Before</span><span>Update</span><span>After</span></div>
+        <h3 class="dpc-name" style="margin-top:8px;">Landing Starter Care</h3>
+        <div class="mpc-position">For the Landing Starter.</div>
+        <ul class="mpc-list"><li><span>Text, image &amp; CTA updates</span></li><li><span>Uptime &amp; link checks</span></li><li><span>1 content edit per month</span></li><li><span>Basic technical checks</span></li></ul><div class="gp-outcome"><div class="gp-lbl">Estimated Outcome</div><p>Your landing page stays accurate, working and up to date.</p><small>Estimates only. Results depend on your market, offer, budget and follow-up, and are not guaranteed.</small></div><div class="gp-pricing" style="margin:10px 0"><div class="mpc-price">₹1,999<span style="font-size:14px;color:var(--cool-gray);font-weight:600;">/month</span></div><div class="cp-offer" data-cp-name="Landing Starter Care" data-cp-type="setup_maintenance" data-cp-setup="2999" data-cp-price="1999" data-cp-setup-label="One-time landing page build"></div><!-- cp:pl --></div>
+        <a href="start-your-journey.html?service=Website%20%26%20Landing%20Page#consultation" class="btn btn-primary btn-block">Book Consultation</a>
+      </div>
+
+      <div class="monthly-pkg-card advanced reveal tcard tc-1">
+        <div class="ba-strip">
+          <div class="ba-frame browser-mock" style="flex:1;"><div class="bm-topbar"><span class="bm-dot r"></span><span class="bm-dot y"></span><span class="bm-dot g"></span><span class="bm-url"></span></div><div class="bm-body" style="min-height:90px;"><div class="bm-hero"><span class="bm-line w60"></span><span class="bm-btn"></span></div></div></div>
+          <span class="ba-arrow">→</span>
+          <div class="ba-frame browser-mock" style="flex:1;"><div class="bm-topbar"><span class="bm-dot r"></span><span class="bm-dot y"></span><span class="bm-dot g"></span><span class="bm-url"></span></div><div class="bm-body" style="min-height:90px;"><div class="bm-hero premium"><span class="bm-line w80"></span><span class="bm-line w60"></span><span class="bm-btn gold"></span></div></div></div>
+        </div>
+        <div class="ba-labels"><span>Before</span><span>Update</span><span>After</span></div>
+        <h3 class="dpc-name" style="margin-top:8px;">Landing Custom UI/UX Care</h3>
+        <div class="mpc-position">For the Landing Custom UI/UX page.</div>
+        <ul class="mpc-list"><li><span>Text, image, CTA &amp; UI updates</span></li><li><span>Uptime &amp; link checks</span></li><li><span>2 content edits per month</span></li><li><span>SEO &amp; conversion checks</span></li></ul><div class="gp-outcome"><div class="gp-lbl">Estimated Outcome</div><p>Your landing page stays fresh, with updates and basic conversion checks.</p><small>Estimates only. Results depend on your market, offer, budget and follow-up, and are not guaranteed.</small></div><div class="gp-pricing" style="margin:10px 0"><div class="mpc-price">₹2,999<span style="font-size:14px;color:var(--cool-gray);font-weight:600;">/month</span></div><div class="cp-offer" data-cp-name="Landing Custom UI/UX Care" data-cp-type="setup_maintenance" data-cp-setup="9999" data-cp-price="2999" data-cp-setup-label="One-time landing page build"></div><!-- cp:pl --></div>
+        <a href="start-your-journey.html?service=Website%20%26%20Landing%20Page#consultation" class="btn btn-primary btn-block">Book Consultation</a>
+      </div>
+
+      <div class="monthly-pkg-card reveal tcard tc-2">
+        <div class="ba-strip">
+          <div class="ba-frame browser-mock" style="flex:1;"><div class="bm-topbar"><span class="bm-dot r"></span><span class="bm-dot y"></span><span class="bm-dot g"></span><span class="bm-url"></span></div><div class="bm-body" style="min-height:90px;"><div class="bm-hero"><span class="bm-line w60"></span><span class="bm-btn"></span></div></div></div>
+          <span class="ba-arrow">→</span>
+          <div class="ba-frame browser-mock" style="flex:1;"><div class="bm-topbar"><span class="bm-dot r"></span><span class="bm-dot y"></span><span class="bm-dot g"></span><span class="bm-url"></span></div><div class="bm-body" style="min-height:90px;"><div class="bm-hero"><span class="bm-line w80"></span><span class="bm-line w40"></span><span class="bm-btn"></span></div></div></div>
+        </div>
+        <div class="ba-labels"><span>Before</span><span>Update</span><span>After</span></div>
+        <h3 class="dpc-name" style="margin-top:8px;">Basic Website Care</h3>
+        <div class="mpc-position">For the Basic Website (WordPress).</div>
+        <ul class="mpc-list"><li><span>WordPress, plugin &amp; security updates</span></li><li><span>Backups &amp; uptime monitoring</span></li><li><span>2 content edits per month</span></li><li><span>Performance &amp; technical checks</span></li></ul><div class="gp-outcome"><div class="gp-lbl">Estimated Outcome</div><p>Your website stays secure, backed up and updated, without you managing it.</p><small>Estimates only. Results depend on your market, offer, budget and follow-up, and are not guaranteed.</small></div><div class="gp-pricing" style="margin:10px 0"><div class="mpc-price">₹4,999<span style="font-size:14px;color:var(--cool-gray);font-weight:600;">/month</span></div><div class="cp-offer" data-cp-name="Basic Website Care" data-cp-type="setup_maintenance" data-cp-setup="19999" data-cp-price="4999" data-cp-setup-label="One-time website build"></div><!-- cp:pl --></div>
+        <a href="start-your-journey.html?service=Website%20%26%20Landing%20Page#consultation" class="btn btn-primary btn-block">Book Consultation</a>
+      </div>
+
+      <div class="monthly-pkg-card advanced reveal tcard tc-2">
+        <div class="ba-strip">
+          <div class="ba-frame browser-mock" style="flex:1;"><div class="bm-topbar"><span class="bm-dot r"></span><span class="bm-dot y"></span><span class="bm-dot g"></span><span class="bm-url"></span></div><div class="bm-body" style="min-height:90px;"><div class="bm-hero"><span class="bm-line w60"></span><span class="bm-btn"></span></div></div></div>
+          <span class="ba-arrow">→</span>
+          <div class="ba-frame browser-mock" style="flex:1;"><div class="bm-topbar"><span class="bm-dot r"></span><span class="bm-dot y"></span><span class="bm-dot g"></span><span class="bm-url"></span></div><div class="bm-body" style="min-height:90px;"><div class="bm-hero premium"><span class="bm-line w80"></span><span class="bm-line w60"></span><span class="bm-btn gold"></span></div></div></div>
+        </div>
+        <div class="ba-labels"><span>Before</span><span>Update</span><span>After</span></div>
+        <h3 class="dpc-name" style="margin-top:8px;">Advanced Website Care</h3>
+        <div class="mpc-position">For the Advanced Website (WordPress).</div>
+        <ul class="mpc-list"><li><span>WordPress, plugin &amp; security updates</span></li><li><span>Backups &amp; uptime monitoring</span></li><li><span>4 content edits per month</span></li><li><span>Blog, SEO &amp; performance checks</span></li></ul><div class="gp-outcome"><div class="gp-lbl">Estimated Outcome</div><p>A larger website that stays secure, fast and regularly updated, with blog and SEO checks.</p><small>Estimates only. Results depend on your market, offer, budget and follow-up, and are not guaranteed.</small></div><div class="gp-pricing" style="margin:10px 0"><div class="mpc-price">₹7,999<span style="font-size:14px;color:var(--cool-gray);font-weight:600;">/month</span></div><div class="cp-offer" data-cp-name="Advanced Website Care" data-cp-type="setup_maintenance" data-cp-setup="39999" data-cp-price="7999" data-cp-setup-label="One-time website build"></div><!-- cp:pl --></div>
+        <a href="start-your-journey.html?service=Website%20%26%20Landing%20Page#consultation" class="btn btn-primary btn-block">Book Consultation</a>
+      </div>
+
+    </div>
+    <p class="reveal" style="text-align:center;color:var(--cool-gray);font-size:12.5px;max-width:600px;margin:18px auto 0;">Care plans cover updates, checks and the monthly edits listed above. New pages and larger changes are quoted separately. Hosting and third-party charges are separate. GST is extra.</p>
+
+    <h4 style="text-align:center;font-family:var(--font-display);font-size:16px;margin:44px 0 20px;" class="reveal">Compare Management Tiers</h4>
+    <div class="compact-compare-wrap reveal" style="max-width:820px;">
+      <table class="compact-compare" style="min-width:600px;">
+<thead><tr><th>Included</th><th>Starter LP<br>₹1,999</th><th>Custom UI/UX LP<br>₹2,999</th><th>Basic Web<br>₹4,999</th><th>Advanced Web<br>₹7,999</th></tr></thead>
+<tbody>
+<tr><td>Text, Image &amp; CTA Updates</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td>Uptime Monitoring</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td>Content Edits Per Month</td><td>1</td><td>2</td><td>2</td><td>4</td></tr>
+<tr><td>WordPress, Plugin &amp; Security Updates</td><td class="no">—</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td>Backups</td><td class="no">—</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td>Blog Updates</td><td class="no">—</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td>SEO &amp; Conversion Checks</td><td class="no">—</td><td class="yes">✓</td><td class="no">—</td><td class="yes">✓</td></tr>
+</tbody>
+</table>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section style="background:linear-gradient(160deg,#0C0E13 0%,#1E212C 55%,#13151C 100%);padding-top:80px;padding-bottom:80px;">
+  <div class="container">
+    <div class="final-cta-band reveal">
+      <h2>Not Sure Which Website Solution You Need?</h2>
+      <p>Tell me about your business and goals, and I'll help you choose the right website structure, design level and ongoing care plan.</p>
+      <div class="final-cta-ctas">
+        <a href="start-your-journey.html?service=Website%20%26%20Landing%20Page#consultation" class="btn btn-primary">Book a Consultation</a>
+        <a href="start-your-journey.html" class="btn btn-ghost">Start Your Digital Journey</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BUSINESS AUTOMATION (website-automation) ============ -->
+<section id="website-automation" style="background:linear-gradient(160deg,#101217 0%,#242836 55%,#181B23 100%);"><div class="container" style="max-width:1100px;">
+ <div class="eyebrow reveal" style="justify-content:center;display:flex;">Website + Automation</div>
+ <h2 class="section-title reveal">Connect Your Website to <span class="hl-indigo">Your Workflows</span></h2>
+ <p class="section-sub reveal">A website that captures enquiries is more useful when each enquiry reaches the right place straight away.</p>
+ <div class="card-grid cols-2"><div class="plain-card reveal tcard"><h3 style="font-size:17px;margin-bottom:6px">Examples of what can be connected</h3><p style="font-size:14.5px;color:var(--cool-gray);line-height:1.65">Website enquiry forms, automated lead notifications, Google Sheets integration, CRM integration, WhatsApp enquiry workflows and automated confirmation messages.</p></div><div class="plain-card reveal tcard"><h3 style="font-size:17px;margin-bottom:6px">Scope</h3><p style="font-size:14.5px;color:var(--cool-gray);line-height:1.65">Automation is optional and quoted separately from website development unless included in an approved proposal. Integrations depend on platform access and permissions.</p></div></div>
+ <div class="reveal" style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:28px;"><a href="service-automation-starter.html" class="btn btn-primary" data-event="website_automation_starter_click">Explore Single Task Automation</a><a href="service-ai-automation.html" class="btn btn-ghost" data-event="website_automation_overview_click">Explore Business Automation</a></div>
+</div></section>
+
+<section style="background:linear-gradient(160deg,#0C0E13 0%,#1E212C 55%,#13151C 100%);">
+  <div class="container">
+    <div class="eyebrow reveal">Explore More</div>
+    <h2 class="section-title reveal">Other <span class="hl-indigo">solutions</span></h2>
+    <div class="card-grid">
+      <a href="service-youtube-solutions.html" class="service-link-card reveal tcard"><span class="num">05</span><h3>YouTube Growth</h3><p>Turn your YouTube channel into a discoverable, strategic growth asset with YouTube SEO and content planning.</p><span class="go">View service →</span></a><a href="service-linkedin-solutions.html" class="service-link-card reveal tcard"><span class="num">06</span><h3>LinkedIn for Business</h3><p>Build professional authority and turn your LinkedIn network into real business and career opportunities.</p><span class="go">View service →</span></a><a href="service-whatsapp-business-solutions.html" class="service-link-card reveal tcard"><span class="num">07</span><h3>WhatsApp Setup &amp; Auto Replies</h3><p>Turn WhatsApp into a structured business CRM — services, FAQs, leads, follow-ups and AI assistance in one place.</p><span class="go">View service →</span></a><a href="service-growth-system.html" class="service-link-card reveal tcard"><span class="num">08</span><h3>Complete Growth (All-in-One)</h3><p>Prefer visibility, ads, WhatsApp, AI and SEO connected into one accountable system? See the full Growth System.</p><span class="go">View service →</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wave-wrap" style="opacity:.04"><svg class="wave-a" viewBox="0 0 1600 400" preserveAspectRatio="none"><path fill="#12151C" d="M0,180 C300,260 500,60 800,140 C1100,220 1300,60 1600,160 L1600,0 L0,0 Z"/></svg></div>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo"><picture><source srcset="assets/images/logo-full.webp" type="image/webp"><img loading="lazy" decoding="async" width="1254" height="1254" src="assets/images/logo-full.png" alt="RK Vridhi Digital logo"></picture>RK Vridhi <span>Digital</span></a>
+        <p>A digital marketing, SEO and AI-powered growth agency helping businesses build lasting organic visibility and qualified demand.</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/rkvridhidigital" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="https://www.linkedin.com/in/rkvridhidigital" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 10v7M7 7v.01M12 17v-4a2 2 0 014 0v4M12 13v4"/></svg></a>
+          <a href="https://x.com/RKVridhiDigital" target="_blank" rel="noopener" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M4 4l16 16M20 4L4 20"/></svg></a>
+          <a href="https://wa.me/917837897701" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M3 5a2 2 0 012-2h3l2 5-2 1a11 11 0 006 6l1-2 5 2v3a2 2 0 01-2 2A16 16 0 013 5z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Navigate</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="my-analysis.html">My Analysis</a></li>
+          <li><a href="results.html">Results</a></li>
+          <li><a href="my-solution.html">Business Services</a></li>
+          <li><a href="blogs.html">Blogs</a></li>
+          <li><a href="start-your-journey.html#consultation">Start Your Journey</a></li>
+        <li class="footer-group-label">Areas We Serve</li><li><a href="digital-marketing-chandigarh.html">Chandigarh</a></li><li><a href="digital-marketing-mohali.html">Mohali</a></li><li><a href="digital-marketing-panchkula.html">Panchkula</a></li><li><a href="digital-marketing-zirakpur.html">Zirakpur</a></li><li><a href="digital-marketing-tricity.html">All Tricity Areas</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h5>Business Services</h5>
+        <ul>
+          <li class="footer-group-label">Complete Digital Marketing</li>
+          <li><a href="service-seo.html">SEO and Google Business</a></li>
+          <li><a href="service-social-media-presence.html">Social Media Presence</a></li>
+          <li><a href="service-ads-management.html">Social Media Ads</a></li>
+          <li><a href="service-growth-system.html">Complete Growth (All-in-One)</a></li>
+          <li><a href="service-whatsapp-business-solutions.html">WhatsApp Setup &amp; Auto Replies</a></li>
+          <li class="footer-group-label">Website Development</li>
+          <li><a href="service-website-landing.html">Website &amp; Landing Page Development</a></li>
+          <li class="footer-group-label">LinkedIn</li>
+          <li><a href="service-linkedin-solutions.html">LinkedIn for Business</a></li>
+          <li class="footer-group-label">YouTube</li>
+          <li><a href="service-youtube-solutions.html">YouTube Growth</a></li>
+          <li class="footer-group-label">Business Automation</li>
+          <li><a href="service-ai-automation.html">Automation Overview</a></li>
+          <li><a href="service-automation-starter.html">Single Task Automation</a></li>
+          <li><a href="service-automation-advanced.html">Workflow Automation</a></li>
+          <li><a href="service-automation-premium.html">Premium Automation System</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <ul class="footer-contact">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M3 5a2 2 0 012-2h3l2 5-2 1a11 11 0 006 6l1-2 5 2v3a2 2 0 01-2 2A16 16 0 013 5z"/></svg><a href="https://wa.me/917837897701" target="_blank" rel="noopener">+91 78378 97701</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:rakesh8972@gmail.com">rakesh8972@gmail.com</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M2 12h20M12 2a15 15 0 010 20 15 15 0 010-20z"/></svg><a href="index.html">www.rkvridhidigital.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> RK Vridhi Digital. All rights reserved.</p>
+      <div class="legal">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-of-service.html">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="floating-actions">
+  <a href="https://wa.me/917837897701" target="_blank" rel="noopener" class="fa-btn fa-whatsapp" aria-label="Chat on WhatsApp">
+    <span class="fa-label">Chat on WhatsApp</span>
+    <svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.77.46 3.45 1.35 4.95L2 22l5.28-1.38a9.9 9.9 0 004.76 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.02c-.24.68-1.4 1.32-1.93 1.4-.5.08-1.13.11-1.83-.11-.42-.14-.96-.31-1.65-.61-2.9-1.25-4.8-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-3 0-1.42.75-2.13 1.02-2.42.26-.29.57-.36.76-.36h.55c.17 0 .41-.06.64.49.24.58.81 2 .88 2.15.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.29-.13.57.17.29.75 1.23 1.6 2 1.1.98 2.03 1.28 2.32 1.43.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.63-.14.26.1 1.65.78 1.93.92.29.14.48.21.55.33.07.12.07.68-.17 1.36z"/></svg>
+  </a>
+  <a href="tel:+917837897701" class="fa-btn fa-call" aria-label="Call us">
+    <span class="fa-label">Call Us</span>
+    <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5a2 2 0 012-2h3l2 5-2 1a11 11 0 006 6l1-2 5 2v3a2 2 0 01-2 2A16 16 0 013 5z"/></svg>
+  </a>
+  <a href="mailto:rakesh8972@gmail.com" class="fa-btn fa-email" aria-label="Email us">
+    <span class="fa-label">Email Us</span>
+    <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+  </a>
+</div>
+
+<script src="js/nav.js"></script>
+<script src="js/main.js"></script>
+
+<script src="js/tracking.js" defer></script>
+<script src="js/anniversary.js" defer></script>
+<script src="js/care-discount.js" defer></script>
+<script defer src="js/rk-motion.js"></script>
+</body>
+</html>

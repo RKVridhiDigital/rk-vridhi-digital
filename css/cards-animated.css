@@ -1,0 +1,46 @@
+/* RK Vridhi Digital: animated gradient cards (replaces plain white boxes). Load after the page CSS. */
+:is(.svc-card,.how6-step,.area-card,.work-link-card,.ms-service-card,.ms-card-light,.am-card.light,.am-step-card,.am-split-col,.am-vs-col,.am-budget-card){
+  --c1:#F0B040;--c2:#8A5A12;
+  position:relative;overflow:hidden;isolation:isolate;
+  background:linear-gradient(135deg,var(--c1),var(--c2),var(--c1))!important;background-size:300% 300%!important;
+  border:1px solid rgba(255,255,255,.18)!important;border-radius:18px!important;color:#fff!important;
+  box-shadow:0 12px 30px -12px rgba(0,0,0,.55)!important;
+  transition:transform .3s ease,box-shadow .3s ease;
+  animation:acFlow 10s ease-in-out infinite;
+}
+:is(.svc-card,.how6-step,.area-card,.work-link-card,.ms-service-card,.ms-card-light,.am-card.light,.am-step-card,.am-split-col,.am-vs-col,.am-budget-card):nth-child(4n+2){--c1:#2F6FEB;--c2:#0B2F7A}
+:is(.svc-card,.how6-step,.area-card,.work-link-card,.ms-service-card,.ms-card-light,.am-card.light,.am-step-card,.am-split-col,.am-vs-col,.am-budget-card):nth-child(4n+3){--c1:#E04A8F;--c2:#6E2A9E}
+:is(.svc-card,.how6-step,.area-card,.work-link-card,.ms-service-card,.ms-card-light,.am-card.light,.am-step-card,.am-split-col,.am-vs-col,.am-budget-card):nth-child(4n+4){--c1:#22B59B;--c2:#0A4F44}
+:is(.svc-card,.how6-step,.area-card,.work-link-card,.ms-service-card,.ms-card-light,.am-card.light,.am-step-card,.am-split-col,.am-vs-col,.am-budget-card)::before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(120% 90% at 100% 0%,rgba(255,255,255,.22),transparent 55%),linear-gradient(to top,rgba(0,0,0,.28),transparent 55%)}
+:is(.svc-card,.how6-step,.area-card,.work-link-card,.ms-service-card,.ms-card-light,.am-card.light,.am-step-card,.am-split-col,.am-vs-col,.am-budget-card)::after{
+  content:"";position:absolute;top:0;left:-70%;width:45%;height:100%;z-index:-1;pointer-events:none;opacity:0;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-18deg)}
+:is(.svc-card,.how6-step,.area-card,.work-link-card,.ms-service-card,.ms-card-light,.am-card.light,.am-step-card,.am-split-col,.am-vs-col,.am-budget-card):hover{
+  transform:translateY(-6px) scale(1.015)!important;box-shadow:0 20px 40px -14px rgba(0,0,0,.7)!important}
+:is(.svc-card,.how6-step,.area-card,.work-link-card,.ms-service-card,.ms-card-light,.am-card.light,.am-step-card,.am-split-col,.am-vs-col,.am-budget-card):hover::after{animation:acShine .9s ease}
+:is(.svc-card,.how6-step,.area-card,.work-link-card,.ms-service-card,.ms-card-light,.am-card.light,.am-step-card,.am-split-col,.am-vs-col,.am-budget-card) :is(h1,h2,h3,h4,h5,h6,p,li,span,strong,b,i,small,em,div,a:not(.btn)){color:#fff!important}
+:is(.svc-card,.how6-step,.area-card,.work-link-card,.ms-service-card,.ms-card-light,.am-card.light,.am-step-card,.am-split-col,.am-vs-col,.am-budget-card) :is(p,li){color:rgba(255,255,255,.9)!important}
+:is(.svc-card,.how6-step,.area-card,.work-link-card,.ms-service-card,.ms-card-light,.am-card.light,.am-step-card,.am-split-col,.am-vs-col,.am-budget-card) :is([class*="icon"],[class*="ico"]){
+  background:rgba(255,255,255,.2)!important;border:1px solid rgba(255,255,255,.4)!important;animation:acFloat 4.2s ease-in-out infinite}
+:is(.svc-card,.how6-step,.area-card,.work-link-card,.ms-service-card,.ms-card-light) svg{stroke:#fff!important}
+:is(.svc-card,.how6-step,.area-card,.work-link-card,.ms-service-card,.ms-card-light) .num{background:none!important;border:0!important;padding:0!important;width:auto!important;color:rgba(255,255,255,.75)!important;animation:none!important}
+@supports (animation-timeline:view()){
+  :is(.svc-card,.how6-step,.area-card,.work-link-card,.ms-service-card,.ms-card-light,.am-card.light,.am-step-card,.am-split-col,.am-vs-col,.am-budget-card){
+    animation:acRise linear both,acFlow 10s ease-in-out infinite;animation-timeline:view(),auto;animation-range:entry 0% entry 45%,normal}}
+@keyframes acRise{from{opacity:0;transform:translateY(26px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes acFlow{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+@keyframes acShine{0%{left:-70%;opacity:1}100%{left:130%;opacity:1}}
+@keyframes acFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@media (prefers-reduced-motion:reduce){:is(.svc-card,.how6-step,.area-card,.work-link-card,.ms-service-card,.ms-card-light,.am-card.light,.am-step-card,.am-split-col,.am-vs-col,.am-budget-card),:is(.svc-card,.how6-step,.area-card,.work-link-card,.ms-service-card) :is([class*="icon"],[class*="ico"]){animation:none!important}}
+
+/* icon ring pulse + hover wiggle (same as the platform cards) */
+:is(.svc-card,.how6-step,.area-card,.work-link-card,.ms-service-card,.ms-card-light) :is([class*="icon"],[class*="ico"]){position:relative}
+:is(.svc-card,.how6-step,.area-card,.work-link-card,.ms-service-card,.ms-card-light) :is([class*="icon"],[class*="ico"])::after{content:"";position:absolute;inset:-5px;border-radius:inherit;border:1.5px solid rgba(255,255,255,.55);opacity:0;animation:acRing 3s ease-out infinite;pointer-events:none}
+:is(.svc-card,.how6-step,.area-card,.work-link-card,.ms-service-card,.ms-card-light):hover :is([class*="icon"],[class*="ico"]){animation:acWiggle .7s ease}
+:is(.svc-card,.how6-step,.area-card,.work-link-card,.ms-service-card):nth-child(2n){animation-delay:0s,.6s}
+:is(.svc-card,.how6-step,.area-card,.work-link-card,.ms-service-card):nth-child(3n){animation-delay:0s,1.2s}
+@keyframes acRing{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(1.4)}}
+@keyframes acWiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-10deg) scale(1.1)}60%{transform:rotate(8deg) scale(1.1)}}
+@media (prefers-reduced-motion:reduce){:is(.svc-card,.ms-service-card) [class*="icon"]::after{animation:none!important}}

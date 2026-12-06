@@ -1,0 +1,65 @@
+/* RK Vridhi Digital - site-wide motion layer.
+   Colourful animated cards (all pages), hover glow + shine + lift, scroll entrance, particle canvases.
+   Cards are detected by js/rk-motion.js (adds .rk-card / .rk-lite + data-rk palette index).
+   Uses individual transform properties (translate / scale) so it never clashes with existing .reveal transforms. */
+@property --rk-glow{syntax:'<number>';inherits:false;initial-value:0}
+
+.rk-card{
+  --c1:#B07818;--c2:#5E3A06;
+  position:relative;color:#fff;
+  background:
+    radial-gradient(240px circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,calc(var(--rk-glow) * .30)),transparent 65%),
+    linear-gradient(105deg,transparent 40%,rgba(255,255,255,.28) 50%,transparent 60%),
+    linear-gradient(135deg,var(--c1),var(--c2),var(--c1)) !important;
+  background-size:100% 100%,250% 100%,300% 300% !important;
+  background-position:0 0,150% 0,0% 50% !important;
+  border:1px solid rgba(255,255,255,.2) !important;
+  box-shadow:0 12px 28px -14px rgba(0,0,0,.6),0 0 0 0 var(--c1) !important;
+  transition:opacity .6s ease,translate .35s cubic-bezier(.2,.8,.2,1),scale .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s ease,--rk-glow .35s ease;
+  animation:rkFlow 12s ease-in-out infinite;
+}
+.rk-card[data-rk="0"]{--c1:#B07818;--c2:#5E3A06}
+.rk-card[data-rk="1"]{--c1:#2F6FEB;--c2:#0B2F7A}
+.rk-card[data-rk="2"]{--c1:#D63D82;--c2:#5E2490}
+.rk-card[data-rk="3"]{--c1:#139C86;--c2:#0A4F44}
+.rk-card[data-rk="4"]{--c1:#D9581F;--c2:#7A280B}
+.rk-card[data-rk="5"]{--c1:#7C5CFF;--c2:#2E1A8C}
+.rk-card:nth-child(2n){animation-delay:-3s}.rk-card:nth-child(3n){animation-delay:-6s}
+
+/* text inside coloured cards stays readable; buttons keep their own colours */
+.rk-card :is(h1,h2,h3,h4,h5,h6,p,li,span,strong,b,i,small,em,td,th,label,summary,dt,dd):not(.btn *):not(.btn):not([class*="btn"]):not(button *):not(.cp-r *):not(.cp-cmp *){color:#fff}
+.rk-card :is(p,li,td){color:rgba(255,255,255,.92)}
+.rk-card a:not(.btn):not([class*="btn"]){color:#fff;text-decoration-color:rgba(255,255,255,.6)}
+.rk-card svg:not([class*="gp-"]){stroke:currentColor}
+
+/* hover: lift, glow that follows the cursor, shine sweep, coloured halo */
+.rk-card:hover,.rk-lite:hover{translate:0 -6px;scale:1.015;--rk-glow:1;
+  box-shadow:0 22px 40px -16px rgba(0,0,0,.75),0 0 28px -4px var(--c1) !important}
+.rk-card:hover{animation:rkShine .9s ease 1 both}
+.rk-card:hover :is([class*="icon"],[class*="ico"],.num,.tn){animation:rkWiggle .7s ease}
+
+/* cards that already have their own gradient (package cards etc.): hover + entrance only */
+.rk-lite{transition:opacity .6s ease,translate .35s cubic-bezier(.2,.8,.2,1),scale .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s ease,--rk-glow .35s ease}
+
+/* scroll entrance (class added by JS only, so content is never hidden without JS) */
+.rk-pre{opacity:0;translate:0 28px;scale:.96}
+.rk-in{opacity:1}
+
+/* particle canvases (Particle Trail Engine) */
+.rk-pf{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;display:block}
+.rk-pf-host{position:relative;isolation:isolate}
+
+/* scroll progress bar */
+.rk-progress{position:fixed;top:0;left:0;height:3px;width:100%;z-index:9999;transform-origin:0 50%;transform:scaleX(0);
+  background:linear-gradient(90deg,#F5D76E,#E04A8F,#2F6FEB,#22B59B);pointer-events:none}
+
+@keyframes rkFlow{0%,100%{background-position:0 0,150% 0,0% 50%}50%{background-position:0 0,150% 0,100% 50%}}
+@keyframes rkShine{0%{background-position:0 0,150% 0,50% 50%}100%{background-position:0 0,-50% 0,50% 50%}}
+@keyframes rkWiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-10deg) scale(1.1)}60%{transform:rotate(8deg) scale(1.1)}}
+
+@media (prefers-reduced-motion:reduce){
+  .rk-card{animation:none !important}
+  .rk-card:hover{animation:none !important;translate:none;scale:none}
+  .rk-pre{opacity:1;translate:none;scale:none}
+  .rk-progress{display:none}
+}

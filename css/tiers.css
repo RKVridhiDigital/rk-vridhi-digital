@@ -1,0 +1,82 @@
+/* ============================================================
+   RK Vridhi Digital: tier colour system (Social Media section look)
+   Basic / Starter  -> tc-1  blue      (Facebook palette)
+   Advanced / Growth-> tc-2  pink-purple (Instagram palette)
+   Premium / Pro    -> tc-3  deep gold  (Snapchat palette, deepened for readable white text)
+   Custom           -> tc-6  graphite   (X palette)
+   Info cards cycle through all 8 palettes (tc-1 ... tc-8).
+   All palettes are tuned so white text stays readable (about 4.5:1 or better
+   on the lightest stop, and the dark bottom overlay lifts it further).
+   ============================================================ */
+.tcard{--ta:#1A6BE0;--tb:#0B3C9E;--tc:#0B3C9E;--tbd:rgba(120,170,255,.55)}
+.tc-1{--ta:#1A6BE0;--tb:#0B3C9E;--tc:#0B3C9E;--tbd:rgba(120,170,255,.55)}
+.tc-2{--ta:#D4461F;--tb:#C2257A;--tc:#7A2FA8;--tbd:rgba(255,160,190,.55)}
+.tc-3{--ta:#B07510;--tb:#7C4F08;--tc:#46300A;--tbd:rgba(240,200,110,.65)}
+.tc-4{--ta:#2B6FD6;--tb:#0B8577;--tc:#0B8577;--tbd:rgba(110,220,200,.5)}
+.tc-5{--ta:#D4112F;--tb:#8C0015;--tc:#8C0015;--tbd:rgba(255,140,150,.5)}
+.tc-6{--ta:#3A3F4A;--tb:#15171D;--tc:#0B0C0F;--tbd:rgba(224,169,79,.6)}
+.tc-7{--ta:#1E8E45;--tb:#0B5A2B;--tc:#0B5A2B;--tbd:rgba(130,230,160,.5)}
+.tc-8{--ta:#0A66C2;--tb:#082B52;--tc:#082B52;--tbd:rgba(130,185,255,.5)}
+
+/* ---------- the card surface ---------- */
+.tcard{
+  background:
+    radial-gradient(120% 90% at 100% 0%,rgba(255,255,255,.20),transparent 55%),
+    linear-gradient(to top,rgba(0,0,0,.30),transparent 55%),
+    linear-gradient(135deg,var(--ta),var(--tb),var(--tc),var(--ta)) !important;
+  background-size:100% 100%,100% 100%,300% 300% !important;
+  border:1px solid var(--tbd) !important;
+  box-shadow:0 14px 34px -14px rgba(0,0,0,.65) !important;
+  color:#fff !important;
+}
+@media (prefers-reduced-motion:no-preference){
+  .tcard{animation:tcFlow 12s ease-in-out infinite}
+}
+@keyframes tcFlow{0%,100%{background-position:0 0,0 0,0% 50%}50%{background-position:0 0,0 0,100% 50%}}
+
+/* ---------- readable text inside tier cards ---------- */
+.tcard :is(h1,h2,h3,h4,h5,h6,p,li,span,small,strong,b,em,td,th,label,dt,dd,div,i,summary){color:#fff !important}
+.tcard :is(p,li,small,.pkg-text,.pkg-outcome,.dpc-benefit,.dpc-mgmt,.am-price-adspend,.pp-note){color:rgba(255,255,255,.95) !important}
+.tcard :is(.pkg-label,.dpc-cat,.am-price-tag,.am-snap-k,.num,.n,.gx-n,.pp-tag,.flow-arrow){color:rgba(255,255,255,.85) !important;opacity:1 !important}
+.tcard svg{stroke:#fff}
+.tcard :is(.pkg-badge,.dpc-chip,.pkg-badge-glass,.pp-tag,.flow-pill){background:rgba(0,0,0,.28) !important;border-color:rgba(255,255,255,.4) !important;color:#fff !important}
+.tcard .am-snap,.tcard .am-price-panel,.tcard .pkg-message{background:rgba(0,0,0,.24);border-color:rgba(255,255,255,.22)}
+.tcard .pkg-message{border-left-color:#fff}
+.tcard .btn-ghost{color:#fff !important;border-color:rgba(255,255,255,.65);background:rgba(255,255,255,.08)}
+.tcard .btn-ghost:hover{background:rgba(255,255,255,.2)}
+.tcard .btn-primary,.tcard .btn-primary *{background:#fff;color:#14161C !important;border-color:#fff}
+.tcard .btn-primary:hover{background:#FFF3D6}
+.tcard a:not(.btn){color:#fff !important;text-decoration:underline;text-underline-offset:3px}
+.tcard .dpc-rec-badge,.tcard .dpc-rec-badge *{color:#1f1600 !important;background:linear-gradient(135deg,#FFD968,#F7C948) !important}
+
+/* ---------- info cards: cycle the 8 palettes ---------- */
+.card-grid>:is(.plain-card,.service-link-card,.svc-card,.sol-card,.area-card,.decision-card,.factor-card,.market-card,.info-card,.trust-card):nth-child(8n+1):not([class*="tc-"]),
+.gx-grid>.service-link-card:nth-child(8n+1){--ta:#1A6BE0;--tb:#0B3C9E;--tc:#0B3C9E;--tbd:rgba(120,170,255,.55)}
+.card-grid>:is(.plain-card,.service-link-card,.svc-card,.sol-card,.area-card,.decision-card,.factor-card,.market-card,.info-card,.trust-card):nth-child(8n+2):not([class*="tc-"]),
+.gx-grid>.service-link-card:nth-child(8n+2){--ta:#D4461F;--tb:#C2257A;--tc:#7A2FA8;--tbd:rgba(255,160,190,.55)}
+.card-grid>:is(.plain-card,.service-link-card,.svc-card,.sol-card,.area-card,.decision-card,.factor-card,.market-card,.info-card,.trust-card):nth-child(8n+3):not([class*="tc-"]),
+.gx-grid>.service-link-card:nth-child(8n+3){--ta:#2B6FD6;--tb:#0B8577;--tc:#0B8577;--tbd:rgba(110,220,200,.5)}
+.card-grid>:is(.plain-card,.service-link-card,.svc-card,.sol-card,.area-card,.decision-card,.factor-card,.market-card,.info-card,.trust-card):nth-child(8n+4):not([class*="tc-"]),
+.gx-grid>.service-link-card:nth-child(8n+4){--ta:#D4112F;--tb:#8C0015;--tc:#8C0015;--tbd:rgba(255,140,150,.5)}
+.card-grid>:is(.plain-card,.service-link-card,.svc-card,.sol-card,.area-card,.decision-card,.factor-card,.market-card,.info-card,.trust-card):nth-child(8n+5):not([class*="tc-"]),
+.gx-grid>.service-link-card:nth-child(8n+5){--ta:#3A3F4A;--tb:#15171D;--tc:#0B0C0F;--tbd:rgba(224,169,79,.6)}
+.card-grid>:is(.plain-card,.service-link-card,.svc-card,.sol-card,.area-card,.decision-card,.factor-card,.market-card,.info-card,.trust-card):nth-child(8n+6):not([class*="tc-"]),
+.gx-grid>.service-link-card:nth-child(8n+6){--ta:#1E8E45;--tb:#0B5A2B;--tc:#0B5A2B;--tbd:rgba(130,230,160,.5)}
+.card-grid>:is(.plain-card,.service-link-card,.svc-card,.sol-card,.area-card,.decision-card,.factor-card,.market-card,.info-card,.trust-card):nth-child(8n+7):not([class*="tc-"]),
+.gx-grid>.service-link-card:nth-child(8n+7){--ta:#B07510;--tb:#7C4F08;--tc:#46300A;--tbd:rgba(240,200,110,.65)}
+.card-grid>:is(.plain-card,.service-link-card,.svc-card,.sol-card,.area-card,.decision-card,.factor-card,.market-card,.info-card,.trust-card):nth-child(8n+8):not([class*="tc-"]),
+.gx-grid>.service-link-card:nth-child(8n+8){--ta:#0A66C2;--tb:#082B52;--tc:#082B52;--tbd:rgba(130,185,255,.5)}
+
+/* ---------- hover animation (same feel as the Social Media Ads cards) ---------- */
+.tcard:not(.price-card){position:relative}
+.tcard::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:1;opacity:0;
+  background:linear-gradient(100deg,transparent 35%,rgba(255,255,255,.24) 50%,transparent 65%);background-size:250% 100%;background-position:150% 0}
+.tcard{transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease !important}
+@media (hover:hover){
+  .tcard:hover{transform:translateY(-6px) scale(1.015) !important;box-shadow:0 22px 44px -14px rgba(0,0,0,.75) !important;z-index:2}
+  .tcard:hover::after{animation:tcShine .9s ease}
+  .tcard:hover :is(.icon,.sm-icon,.icon-badge,.icon-wrap){animation:tcWiggle .7s ease}
+}
+@keyframes tcShine{0%{opacity:1;background-position:150% 0}100%{opacity:1;background-position:-50% 0}}
+@keyframes tcWiggle{0%,100%{transform:rotate(0)}20%{transform:rotate(-12deg) scale(1.08)}45%{transform:rotate(10deg) scale(1.08)}70%{transform:rotate(-5deg)}}
+@media (prefers-reduced-motion:reduce){.tcard:hover{transform:none !important}.tcard:hover::after,.tcard:hover :is(.icon,.sm-icon,.icon-badge,.icon-wrap){animation:none}}

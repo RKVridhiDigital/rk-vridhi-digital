@@ -1,0 +1,195 @@
+/* ==========================================================================
+   RK Vridhi Digital — Compact grids + animated infographics (grid-compact.css)
+   Load AFTER css/style.css. Opt-in only: nothing changes unless an element
+   carries .gx-grid (grids) or .gx-viz (infographic band).
+   Palette, fonts and card colours are inherited from style.css.
+   ========================================================================== */
+
+/* ---------- 1. GRID ENGINE ------------------------------------------------ */
+.gx-grid{
+  --gx-gap:14px;
+  display:grid!important;
+  grid-template-columns:repeat(4,minmax(0,1fr))!important;   /* 8 items  -> 4 x 2 */
+  gap:var(--gx-gap)!important;
+  position:relative;z-index:2;
+  align-items:stretch;
+}
+.gx-grid.gx-6,.gx-grid.gx-9{grid-template-columns:repeat(3,minmax(0,1fr))!important}   /* 6 -> 3 x 2 , 9 -> 3 x 3 */
+.gx-grid.gx-5{grid-template-columns:repeat(6,minmax(0,1fr))!important}                  /* 5 -> 3 + 2 */
+.gx-grid.gx-5>*{grid-column:span 2}
+.gx-grid.gx-5>*:nth-child(n+4){grid-column:span 3}
+.gx-grid.gx-7{grid-template-columns:repeat(12,minmax(0,1fr))!important}                 /* 7 -> 4 + 3 */
+.gx-grid.gx-7>*{grid-column:span 3}
+.gx-grid.gx-7>*:nth-child(n+5){grid-column:span 4}
+
+/* ---------- 2. COMPACT CARD ----------------------------------------------- */
+.gx-grid>*{
+  position:relative;
+  min-width:0;height:100%;margin:0!important;
+  padding:16px 16px 18px!important;
+  border-radius:14px!important;
+  display:flex;flex-direction:column;align-items:flex-start;gap:0;
+  text-align:left;
+}
+.gx-grid>*:hover{transform:translateY(-3px)!important}
+.gx-grid h3,.gx-grid h4{
+  font-size:15.5px!important;line-height:1.3!important;
+  margin:0 0 6px!important;overflow-wrap:anywhere;
+}
+.gx-grid p{
+  font-size:13.5px!important;line-height:1.55!important;
+  margin:0!important;overflow-wrap:anywhere;
+}
+.gx-grid .go{margin-top:auto;padding-top:10px}
+.gx-grid>*>p+p{margin-top:6px!important}
+
+/* number badge (injected .gx-n, or the card's own .num) */
+.gx-n,.gx-grid>.service-link-card>.num{
+  position:relative;flex:0 0 auto;
+  width:32px;height:32px;margin:0 0 10px!important;
+  border-radius:50%;
+  display:inline-flex!important;align-items:center;justify-content:center;
+  font-family:var(--font-display);font-weight:800;font-size:12px;letter-spacing:.02em;line-height:1;
+  color:var(--electric-blue)!important;
+  background:rgba(10,11,15,.55);
+  border:1px solid rgba(224,169,79,.6);
+}
+.gx-n::after,.gx-grid>.service-link-card>.num::after{
+  content:"";position:absolute;inset:-4px;border-radius:50%;
+  border:1px solid rgba(224,169,79,.5);opacity:0;pointer-events:none;
+}
+/* icon cards (results) keep their icon, tightened */
+.gx-grid>.plain-card .icon{width:34px;height:34px;margin:0 0 10px!important;flex:0 0 auto}
+.gx-grid>.plain-card .icon svg{width:17px;height:17px}
+
+/* animated accent line sweeping across the top of each card */
+.gx-grid>*::after{
+  content:"";position:absolute;left:0;top:0;width:100%;height:2px;
+  background:linear-gradient(90deg,transparent,var(--electric-blue),transparent);
+  transform:translateX(-100%);opacity:.9;pointer-events:none;
+}
+
+/* ---------- 3. ANIMATION (runs only while the grid / band is on screen) ---- */
+.gx-grid.gx-live>*::after{animation:gxSweep 6s ease-in-out infinite}
+.gx-grid.gx-live>*:nth-child(2)::after{animation-delay:.5s}
+.gx-grid.gx-live>*:nth-child(3)::after{animation-delay:1s}
+.gx-grid.gx-live>*:nth-child(4)::after{animation-delay:1.5s}
+.gx-grid.gx-live>*:nth-child(5)::after{animation-delay:2s}
+.gx-grid.gx-live>*:nth-child(6)::after{animation-delay:2.5s}
+.gx-grid.gx-live>*:nth-child(7)::after{animation-delay:3s}
+.gx-grid.gx-live>*:nth-child(8)::after{animation-delay:3.5s}
+.gx-grid.gx-live>*:nth-child(9)::after{animation-delay:4s}
+.gx-grid.gx-live .gx-n::after,
+.gx-grid.gx-live>.service-link-card>.num::after{animation:gxRing 2.8s ease-out infinite}
+@keyframes gxSweep{0%,55%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
+@keyframes gxRing{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(1.35)}}
+
+/* staggered entrance (works with the site's existing .reveal / .in classes) */
+.gx-grid>.reveal:nth-child(1){transition-delay:0ms}
+.gx-grid>.reveal:nth-child(2){transition-delay:60ms}
+.gx-grid>.reveal:nth-child(3){transition-delay:120ms}
+.gx-grid>.reveal:nth-child(4){transition-delay:180ms}
+.gx-grid>.reveal:nth-child(5){transition-delay:240ms}
+.gx-grid>.reveal:nth-child(6){transition-delay:300ms}
+.gx-grid>.reveal:nth-child(7){transition-delay:360ms}
+.gx-grid>.reveal:nth-child(8){transition-delay:420ms}
+.gx-grid>.reveal:nth-child(9){transition-delay:480ms}
+
+/* ---------- 4. INFOGRAPHIC BAND (inline SVG, same language as Premium Automation) */
+.gx-viz{
+  position:relative;z-index:2;
+  margin:26px 0 18px;padding:14px 18px 10px;
+  border-radius:16px;border:1px solid var(--steel-blue);
+  background:linear-gradient(160deg,#1A1D26,#12141b);
+  transition:border-color .35s ease;
+}
+.gx-viz:hover{border-color:var(--electric-blue)}
+.gx-viz figcaption{
+  margin-top:4px;text-align:center;
+  font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--cool-gray);font-weight:600;
+}
+.gx-svg{width:100%;height:auto;display:block;overflow:visible}
+.gx-svg .bx{fill:#1A1D26;stroke:#2A2F3D;stroke-width:1.5}
+.gx-svg .bg{fill:rgba(192,138,49,.14);stroke:#C08A31;stroke-width:1.5}
+.gx-svg .be{fill:rgba(34,160,107,.16);stroke:#22A06B;stroke-width:1.5}
+.gx-svg .br{fill:rgba(224,90,100,.14);stroke:#E05A64;stroke-width:1.5}
+.gx-svg .tn{fill:#FAF8F3;font-family:'Inter',sans-serif;font-weight:700;font-size:14px}
+.gx-svg .tm{fill:#A7B1C2;font-family:'Inter',sans-serif;font-weight:500;font-size:11.5px}
+.gx-svg .tr{fill:#E8848C;font-family:'Inter',sans-serif;font-weight:600;font-size:11px}
+.gx-svg .ln{fill:none;stroke:#C08A31;stroke-width:2;stroke-dasharray:6 6}
+.gx-svg .lg{fill:none;stroke:#22A06B;stroke-width:2;stroke-dasharray:6 6}
+.gx-svg .drop{fill:#E05A64;opacity:0}
+.gx-svg .bar{fill:url(#gxBar);transform-box:fill-box;transform-origin:50% 100%}
+.gx-svg .bar.last{fill:url(#gxBarEnd)}
+.gx-svg .plot{fill:none;stroke:#E0A94F;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:6 6}
+.gx-svg .dot{fill:#E0A94F}
+.gx-svg .pulse{fill:none;stroke:#E0A94F;stroke-width:1.5;transform-box:fill-box;transform-origin:center;opacity:0}
+
+.gx-viz.gx-live .ln,.gx-viz.gx-live .lg,.gx-viz.gx-live .plot{animation:gxDash 1.4s linear infinite}
+.gx-viz.gx-live .drop{animation:gxDrop 2.6s ease-in infinite}
+.gx-viz.gx-live .drop.d2{animation-delay:.6s}
+.gx-viz.gx-live .drop.d3{animation-delay:1.2s}
+.gx-viz.gx-live .drop.d4{animation-delay:1.8s}
+.gx-viz.gx-live .pulse{animation:gxPulse 2.6s ease-out infinite}
+.gx-viz.gx-live .bar{animation:gxRise 1.1s cubic-bezier(.2,.8,.2,1) both}
+.gx-viz.gx-live .bar:nth-of-type(2){animation-delay:.08s}
+.gx-viz.gx-live .bar:nth-of-type(3){animation-delay:.16s}
+.gx-viz.gx-live .bar:nth-of-type(4){animation-delay:.24s}
+.gx-viz.gx-live .bar:nth-of-type(5){animation-delay:.32s}
+.gx-viz.gx-live .bar:nth-of-type(6){animation-delay:.40s}
+.gx-viz.gx-live .bar:nth-of-type(7){animation-delay:.48s}
+.gx-viz.gx-live .bar:nth-of-type(8){animation-delay:.56s}
+@keyframes gxDash{to{stroke-dashoffset:-24}}
+@keyframes gxDrop{0%{opacity:0;transform:translateY(0)}15%{opacity:.95}100%{opacity:0;transform:translateY(34px)}}
+@keyframes gxPulse{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(1.8)}}
+@keyframes gxRise{from{transform:scaleY(.12)}to{transform:scaleY(1)}}
+
+/* ---------- 5. SECTION RHYTHM (opt-in via .gx-section) -------------------- */
+.gx-section{padding:72px 0!important}
+.gx-section .section-title{margin-bottom:14px}
+.gx-section .section-sub{margin-bottom:28px}
+.gx-note{
+  position:relative;z-index:2;text-align:center;
+  color:rgba(255,255,255,.82);font-size:13px;margin-top:18px;
+}
+
+/* ---------- 6. RESPONSIVE -------------------------------------------------- */
+/* tablet: 2 columns (8 items -> 2 x 4). Odd last card spans the full row. */
+@media (max-width:1099px){
+  .gx-grid,.gx-grid.gx-5,.gx-grid.gx-6,.gx-grid.gx-7,.gx-grid.gx-9{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .gx-grid.gx-5>*,.gx-grid.gx-5>*:nth-child(n+4),
+  .gx-grid.gx-7>*,.gx-grid.gx-7>*:nth-child(n+5){grid-column:auto}
+  .gx-grid.gx-5>*:last-child:nth-child(odd),
+  .gx-grid.gx-7>*:last-child:nth-child(odd),
+  .gx-grid.gx-9>*:last-child:nth-child(odd){grid-column:1/-1}
+  .gx-section{padding:60px 0!important}
+}
+/* phone: single column, each card becomes a slim badge + text row */
+@media (max-width:560px){
+  .gx-grid,.gx-grid.gx-5,.gx-grid.gx-6,.gx-grid.gx-7,.gx-grid.gx-9{grid-template-columns:minmax(0,1fr)!important;--gx-gap:10px}
+  .gx-grid>*,.gx-grid.gx-5>*:last-child,.gx-grid.gx-7>*:last-child,.gx-grid.gx-9>*:last-child{
+    display:grid!important;grid-template-columns:34px minmax(0,1fr);column-gap:12px;align-items:start;
+    padding:13px 14px 14px!important;grid-column:auto;
+  }
+  .gx-grid>*>.gx-n,.gx-grid>*>.num,.gx-grid>.plain-card>.icon{grid-row:1/span 4;margin:0!important}
+  .gx-grid>*>:not(.gx-n):not(.num):not(.icon){grid-column:2}
+  .gx-grid h3,.gx-grid h4{font-size:15px!important}
+  .gx-section{padding:48px 0!important}
+}
+@media (max-width:760px){.gx-viz{padding:0;border:0;background:none;margin:14px 0 6px}.gx-viz:hover{border-color:transparent}.gx-viz .gx-svg{display:none}.gx-viz figcaption{margin:0;font-size:12px;letter-spacing:.04em}}
+
+/* ---------- 7. ACCESSIBILITY ---------------------------------------------- */
+@media (prefers-reduced-motion:reduce){
+  .gx-grid>*::after,.gx-n::after,.gx-grid>.service-link-card>.num::after,
+  .gx-svg .ln,.gx-svg .lg,.gx-svg .plot,.gx-svg .drop,.gx-svg .pulse,.gx-svg .bar{animation:none!important}
+  .gx-svg .bar{transform:none}
+  .gx-svg .drop{opacity:.6}
+}
+
+/* ---------- 8. MODIFIERS --------------------------------------------------- */
+.gx-grid.gx-center>*{align-items:center;text-align:center}
+.gx-grid.gx-center>.plain-card .icon{margin-left:auto;margin-right:auto}
+@media (max-width:560px){
+  .gx-grid.gx-center>*{text-align:left;align-items:start}
+}

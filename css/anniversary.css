@@ -1,0 +1,340 @@
+/* ==========================================================================
+   RK Vridhi Digital – 2 Year Celebration Special Offer
+   Shared component styles. Loaded after each page's own CSS.
+   Classes: .anniversary-offer*, .subscription-selector, .subscription-option,
+            .subscription-price, .subscription-savings
+   ========================================================================== */
+
+.anniversary-offer,
+.subscription-selector{
+  --ao-gold:#D4AF37;
+  --ao-gold-hi:#F5D76E;
+  --ao-gold-lo:#B8860B;
+  --ao-champagne:#F7E7CE;
+  --ao-navy:#0B1224;
+  --ao-navy-2:#121B33;
+  --ao-ink:#1F1600;
+}
+
+/* ---------- Section shell ---------- */
+.anniversary-offer{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  padding:84px 0;
+  background:
+    radial-gradient(60% 70% at 15% 0%,rgba(212,175,55,.16) 0%,transparent 60%),
+    radial-gradient(55% 70% at 90% 100%,rgba(245,215,110,.11) 0%,transparent 62%),
+    linear-gradient(165deg,var(--ao-navy) 0%,var(--ao-navy-2) 55%,#0A0F1F 100%);
+  border-top:1px solid rgba(212,175,55,.28);
+  border-bottom:1px solid rgba(212,175,55,.28);
+}
+.anniversary-offer *{box-sizing:border-box}
+
+/* soft moving highlight in the background (opacity/transform only) */
+.anniversary-offer::before{
+  content:"";position:absolute;inset:-20% -10%;z-index:-1;pointer-events:none;
+  background:radial-gradient(40% 40% at 50% 50%,rgba(245,215,110,.10),transparent 70%);
+  animation:aoDrift 14s ease-in-out infinite alternate;
+}
+
+.anniversary-offer__panel{
+  position:relative;
+  max-width:1040px;margin:0 auto;
+  padding:48px 40px 40px;
+  border-radius:26px;
+  background:linear-gradient(170deg,rgba(18,27,51,.92) 0%,rgba(11,18,36,.94) 100%);
+  border:1px solid rgba(212,175,55,.55);
+  text-align:center;
+}
+/* glowing border: a blurred twin that pulses in opacity */
+.anniversary-offer__panel::before{
+  content:"";position:absolute;inset:-1px;z-index:-1;border-radius:inherit;pointer-events:none;
+  box-shadow:0 0 38px 2px rgba(212,175,55,.38),0 0 90px 6px rgba(184,134,11,.22);
+  opacity:.55;animation:aoGlow 4.8s ease-in-out infinite;
+}
+
+/* ---------- Header ---------- */
+.anniversary-offer__header{max-width:720px;margin:0 auto 34px}
+.anniversary-offer__label{
+  display:inline-block;margin:0 0 14px;
+  font:700 12.5px/1 var(--font-body,'Inter',sans-serif);
+  letter-spacing:.18em;text-transform:uppercase;
+  color:var(--ao-gold-hi);
+}
+.anniversary-offer__title{
+  margin:0 0 10px;
+  font-family:var(--font-display,'Fraunces',Georgia,serif);
+  font-weight:800;letter-spacing:-.02em;line-height:1.12;
+  font-size:clamp(30px,5vw,50px);
+  color:var(--ao-gold-hi); /* fallback when background-clip is unsupported */
+}
+.anniversary-offer__gold-shine{
+  display:inline-block;
+  color:var(--ao-gold-hi);
+  background:linear-gradient(100deg,#B8860B 0%,#D4AF37 28%,#FFF3C4 46%,#F5D76E 54%,#D4AF37 72%,#B8860B 100%);
+  background-size:260% 100%;
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;
+  animation:aoSweep 6.5s ease-in-out infinite;
+}
+.anniversary-offer__subtitle{
+  margin:0 0 14px;
+  font:700 clamp(17px,2.2vw,21px)/1.3 var(--font-display,'Fraunces',Georgia,serif);
+  color:var(--ao-champagne);
+}
+.anniversary-offer__desc{
+  margin:0 auto;max-width:620px;
+  font-size:16.5px;line-height:1.65;color:#C9D1E0;
+}
+.anniversary-offer__desc + .anniversary-offer__desc{margin-top:8px}
+
+/* ---------- Discount cards ---------- */
+.anniversary-offer__cards{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;
+  max-width:820px;margin:0 auto 30px;
+}
+.anniversary-offer__discount-card{
+  position:relative;overflow:hidden;
+  padding:30px 26px 28px;border-radius:20px;text-align:center;
+  background:linear-gradient(170deg,#16213D 0%,#0E1730 100%);
+  border:1px solid rgba(212,175,55,.42);
+  transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease;
+}
+.anniversary-offer__discount-card.is-best{
+  border-color:rgba(245,215,110,.85);
+  background:linear-gradient(170deg,#1D2A4D 0%,#10193A 100%);
+  box-shadow:0 14px 40px -18px rgba(212,175,55,.55);
+}
+.anniversary-offer__discount-card:hover{transform:translateY(-4px);border-color:var(--ao-gold-hi);box-shadow:0 18px 44px -18px rgba(212,175,55,.6)}
+/* golden shine passing over the card */
+.anniversary-offer__discount-card::after{
+  content:"";position:absolute;top:0;bottom:0;left:0;width:55%;pointer-events:none;
+  background:linear-gradient(105deg,transparent 0%,rgba(255,243,196,.16) 50%,transparent 100%);
+  transform:translateX(-130%) skewX(-12deg);
+  animation:aoShine 7s ease-in-out infinite;
+}
+.anniversary-offer__discount-card.is-best::after{animation-delay:1.6s}
+
+.anniversary-offer__term{
+  margin:0 0 6px;font:700 14px/1.2 var(--font-body,'Inter',sans-serif);
+  letter-spacing:.06em;color:var(--ao-champagne);
+}
+.anniversary-offer__percent{
+  margin:0 0 10px;line-height:1;
+  font-family:var(--font-display,'Fraunces',Georgia,serif);font-weight:800;
+  font-size:clamp(54px,8vw,76px);letter-spacing:-.03em;
+  color:var(--ao-gold-hi);
+  text-shadow:0 0 28px rgba(212,175,55,.45);
+  font-variant-numeric:tabular-nums;
+}
+.anniversary-offer__percent small{
+  font:800 .36em/1 var(--font-display,'Fraunces',Georgia,serif);letter-spacing:.04em;margin-left:.12em;color:var(--ao-gold);
+}
+.anniversary-offer__card-text{margin:0;font-size:15px;line-height:1.55;color:#C9D1E0}
+.anniversary-offer__badge{
+  position:absolute;top:14px;right:14px;
+  padding:5px 10px;border-radius:999px;
+  font:800 10.5px/1 var(--font-body,'Inter',sans-serif);letter-spacing:.1em;text-transform:uppercase;
+  background:linear-gradient(135deg,var(--ao-gold-hi),var(--ao-gold));color:var(--ao-ink);
+}
+
+/* ---------- Message, CTA, fine print ---------- */
+.anniversary-offer__message{
+  margin:0 0 22px;
+  font:700 clamp(16px,2vw,19px)/1.4 var(--font-display,'Fraunces',Georgia,serif);
+  color:var(--ao-champagne);
+}
+.anniversary-offer__cta{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:15px 32px;border-radius:12px;
+  font:800 15.5px/1 var(--font-display,'Fraunces',Georgia,serif);
+  color:var(--ao-ink);text-decoration:none;
+  background:linear-gradient(135deg,var(--ao-gold-hi),var(--ao-gold) 55%,var(--ao-gold-lo));
+  box-shadow:0 10px 28px -10px rgba(212,175,55,.65);
+  transition:transform .3s ease,box-shadow .3s ease,filter .3s ease;
+}
+.anniversary-offer__cta:hover{transform:translateY(-2px);box-shadow:0 16px 34px -10px rgba(245,215,110,.75);filter:brightness(1.05)}
+.anniversary-offer__fine{
+  margin:22px auto 0;max-width:680px;
+  font-size:13px;line-height:1.6;color:#A9B4C8;
+}
+.anniversary-offer__fine strong{color:var(--ao-champagne);font-weight:600}
+.anniversary-offer__note{
+  margin:0 auto 24px;max-width:640px;padding:12px 16px;border-radius:12px;
+  font-size:14px;line-height:1.55;color:#D9DFEA;text-align:left;
+  background:rgba(212,175,55,.08);border:1px solid rgba(212,175,55,.32);
+}
+.anniversary-offer__brand{
+  margin:26px 0 0;font-style:italic;font-size:14.5px;color:var(--ao-gold-hi);
+}
+
+/* ---------- Sparkles (decorative, lightweight) ---------- */
+.anniversary-offer__sparkles{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.anniversary-offer__sparkles i{
+  position:absolute;width:6px;height:6px;border-radius:50%;
+  background:radial-gradient(circle,#FFF3C4 0%,var(--ao-gold) 55%,transparent 72%);
+  opacity:0;animation:aoFloat 9s ease-in-out infinite;
+}
+.anniversary-offer__sparkles i:nth-child(1){left:6%;top:72%;animation-delay:0s}
+.anniversary-offer__sparkles i:nth-child(2){left:14%;top:30%;animation-delay:1.4s;width:4px;height:4px}
+.anniversary-offer__sparkles i:nth-child(3){left:27%;top:84%;animation-delay:3.1s}
+.anniversary-offer__sparkles i:nth-child(4){left:41%;top:14%;animation-delay:.8s;width:4px;height:4px}
+.anniversary-offer__sparkles i:nth-child(5){left:58%;top:90%;animation-delay:4.2s}
+.anniversary-offer__sparkles i:nth-child(6){left:70%;top:22%;animation-delay:2.2s;width:5px;height:5px}
+.anniversary-offer__sparkles i:nth-child(7){left:82%;top:76%;animation-delay:5.3s}
+.anniversary-offer__sparkles i:nth-child(8){left:92%;top:36%;animation-delay:3.7s;width:4px;height:4px}
+.anniversary-offer__sparkles i:nth-child(9){left:50%;top:60%;animation-delay:6.1s;width:3px;height:3px}
+.anniversary-offer__sparkles i:nth-child(10){left:96%;top:88%;animation-delay:1.9s;width:5px;height:5px}
+
+/* ---------- Entrance (only when JS marked the section ready) ---------- */
+.anniversary-offer.ao-ready .ao-in{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.anniversary-offer.ao-ready.is-in .ao-in{opacity:1;transform:none}
+.anniversary-offer.ao-ready.is-in .ao-in:nth-child(2){transition-delay:.12s}
+.anniversary-offer.ao-ready.is-in .ao-in:nth-child(3){transition-delay:.24s}
+.anniversary-offer.ao-ready.is-in .ao-in:nth-child(4){transition-delay:.36s}
+
+/* ---------- Focus ---------- */
+.anniversary-offer a:focus-visible,
+.subscription-option:focus-visible,
+.subscription-selector a:focus-visible{
+  outline:3px solid var(--ao-gold-hi,#F5D76E);outline-offset:3px;
+}
+
+/* ==========================================================================
+   Subscription selector (inside package cards)
+   ========================================================================== */
+.subscription-selector{
+  position:relative;z-index:1;
+  margin:0 22px 4px;padding:14px;
+  border-radius:16px;
+  background:linear-gradient(170deg,rgba(212,175,55,.10),rgba(212,175,55,.03));
+  border:1px solid rgba(212,175,55,.38);
+  color:#F4F1E8;text-align:left;
+  font-family:var(--font-body,'Inter',sans-serif);
+}
+.subscription-selector__title{
+  margin:0 0 10px;
+  font:700 12px/1.3 var(--font-body,'Inter',sans-serif);letter-spacing:.06em;
+  color:var(--ao-gold-hi,#F5D76E);
+}
+.subscription-selector__options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.subscription-option{
+  position:relative;
+  padding:10px 4px 9px;border-radius:11px;cursor:pointer;
+  font:700 12.5px/1.25 var(--font-body,'Inter',sans-serif);
+  color:#E6EAF2;text-align:center;
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.18);
+  transition:background .25s ease,border-color .25s ease,transform .25s ease,color .25s ease;
+}
+.subscription-option span{display:block;font-weight:600;font-size:11px;color:#B9C2D3;margin-top:2px}
+.subscription-option:hover{border-color:rgba(245,215,110,.7);transform:translateY(-1px)}
+.subscription-option[data-term="6"],
+.subscription-option[data-term="12"]{border-color:rgba(212,175,55,.45)}
+.subscription-option[aria-checked="true"]{
+  background:linear-gradient(135deg,var(--ao-gold-hi,#F5D76E),var(--ao-gold,#D4AF37));
+  border-color:var(--ao-gold-hi,#F5D76E);color:var(--ao-ink,#1F1600);
+}
+.subscription-option[aria-checked="true"] span{color:#3A2A00}
+.subscription-option__best{
+  position:absolute;top:-9px;left:50%;transform:translateX(-50%);
+  padding:3px 7px;border-radius:999px;white-space:nowrap;
+  font:800 9px/1 var(--font-body,'Inter',sans-serif);letter-spacing:.08em;
+  background:var(--ao-ink,#1F1600);color:var(--ao-gold-hi,#F5D76E);
+  border:1px solid var(--ao-gold,#D4AF37);
+}
+
+.subscription-price{margin-top:14px}
+.subscription-price__badge{
+  display:inline-block;margin-bottom:6px;padding:4px 10px;border-radius:999px;
+  font:800 11px/1 var(--font-body,'Inter',sans-serif);letter-spacing:.06em;
+  background:rgba(212,175,55,.2);color:var(--ao-gold-hi,#F5D76E);border:1px solid rgba(212,175,55,.5);
+}
+.subscription-price__badge[hidden]{display:none}
+.subscription-price__main{
+  font:800 26px/1.15 var(--font-display,'Fraunces',Georgia,serif);color:#fff;font-variant-numeric:tabular-nums;
+}
+.subscription-price__main small{font:500 13px var(--font-body,'Inter',sans-serif);color:#C6CEDC}
+.subscription-price__ref{margin-top:2px;font-size:13px;color:#B9C2D3}
+.subscription-price__ref s{color:#98A3B8}
+.subscription-price__total{margin-top:8px;font-size:14px;color:#E6EAF2}
+.subscription-price__total b{color:#fff}
+.subscription-savings{
+  margin-top:6px;font:800 14px/1.35 var(--font-body,'Inter',sans-serif);color:var(--ao-gold-hi,#F5D76E);
+  font-variant-numeric:tabular-nums;
+}
+.subscription-savings[hidden]{display:none}
+.subscription-selector__note{margin:10px 0 0;font-size:11.5px;line-height:1.5;color:#A9B4C8}
+.subscription-selector a.subscription-selector__enquire{
+  display:flex;align-items:center;justify-content:center;margin-top:12px;
+  padding:12px 16px;border-radius:11px;
+  font:800 14px/1.2 var(--font-display,'Fraunces',Georgia,serif);text-decoration:none!important;
+  color:var(--ao-ink,#1F1600);
+  background:linear-gradient(135deg,var(--ao-gold-hi,#F5D76E),var(--ao-gold,#D4AF37));
+  transition:transform .25s ease,filter .25s ease;
+}
+.subscription-selector a.subscription-selector__enquire:hover{transform:translateY(-1px);filter:brightness(1.05)}
+/* selector placed inside non-card contexts (automation pages): stacked options fit narrow columns */
+.subscription-selector.is-inline{margin:16px 0 4px;max-width:420px}
+.subscription-selector.is-inline .subscription-selector__options{grid-template-columns:1fr;gap:6px}
+.subscription-selector.is-inline .subscription-option{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px;text-align:left}
+.subscription-selector.is-inline .subscription-option span{display:inline;margin:0;font-size:12px}
+.subscription-selector.is-inline .subscription-option__best{position:static;transform:none;order:2;margin-left:auto;margin-right:6px}
+.subscription-selector.is-inline .subscription-option span{order:3;white-space:nowrap}
+.subscription-selector.is-inline .subscription-option{white-space:nowrap}
+
+/* ==========================================================================
+   Responsive
+   ========================================================================== */
+@media (max-width:900px){
+  .anniversary-offer{padding:64px 0}
+  .anniversary-offer__panel{padding:38px 24px 32px}
+}
+@media (max-width:640px){
+  .anniversary-offer{padding:48px 0}
+  .anniversary-offer__panel{padding:30px 16px 26px;border-radius:20px}
+  .anniversary-offer__cards{grid-template-columns:1fr;gap:16px}
+  .anniversary-offer__cta{width:100%}
+  .anniversary-offer__desc{font-size:15.5px}
+  /* lighter effects on small screens */
+  .anniversary-offer__sparkles i:nth-child(n+5){display:none}
+  .anniversary-offer__discount-card::after{display:none}
+  .anniversary-offer::before{animation:none}
+  .subscription-selector{margin-left:16px;margin-right:16px}
+}
+
+/* ==========================================================================
+   Reduced motion: remove non-essential animation, keep everything readable
+   ========================================================================== */
+@media (prefers-reduced-motion:reduce){
+  .anniversary-offer::before,
+  .anniversary-offer__panel::before,
+  .anniversary-offer__gold-shine,
+  .anniversary-offer__discount-card::after,
+  .anniversary-offer__sparkles i{animation:none!important}
+  .anniversary-offer__sparkles{display:none}
+  .anniversary-offer__gold-shine{background-position:50% 0}
+  .anniversary-offer.ao-ready .ao-in{opacity:1!important;transform:none!important;transition:none!important}
+  .anniversary-offer__discount-card,
+  .anniversary-offer__cta,
+  .subscription-option{transition:none}
+  .anniversary-offer__discount-card:hover,
+  .subscription-option:hover{transform:none}
+}
+
+@keyframes aoSweep{0%{background-position:130% 0}55%,100%{background-position:-60% 0}}
+@keyframes aoGlow{0%,100%{opacity:.4}50%{opacity:.85}}
+@keyframes aoShine{0%,62%{transform:translateX(-130%) skewX(-12deg)}100%{transform:translateX(330%) skewX(-12deg)}}
+@keyframes aoDrift{0%{transform:translate3d(-4%,0,0)}100%{transform:translate3d(4%,3%,0)}}
+@keyframes aoFloat{0%{opacity:0;transform:translateY(0) scale(.6)}20%{opacity:.9}60%{opacity:.6}100%{opacity:0;transform:translateY(-70px) scale(1)}}
+
+.ao-conditions{max-width:760px;margin:24px auto 8px;padding:22px 26px;border:1px solid rgba(247,231,206,.35);border-radius:16px;background:linear-gradient(160deg,rgba(247,231,206,.10),rgba(255,255,255,.04));text-align:left;color:#EEF2FA;box-shadow:0 14px 40px -22px rgba(0,0,0,.6)}
+.ao-conditions .ao-cond-title{margin:0 0 14px;font-size:16px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ao-gold-hi,#F5D76E)}
+.ao-conditions .ao-cond-list{margin:0 0 14px;padding-left:22px;font-size:15px;line-height:1.65;color:#EEF2FA}
+.ao-conditions .ao-cond-list li{margin:8px 0;color:#EEF2FA}
+.ao-conditions .ao-cond-list li::marker{color:var(--ao-gold-hi,#F5D76E);font-weight:800}
+.ao-conditions b{color:var(--ao-champagne,#F7E7CE);font-weight:700}
+.ao-conditions .ao-cond-ex{margin:0;padding:12px 14px;border-radius:10px;background:rgba(212,175,55,.12);border:1px dashed rgba(245,215,110,.45);font-size:14px;line-height:1.6;color:#F2F5FB}
+.ao-conditions .ao-cond-ex b{color:var(--ao-gold-hi,#F5D76E)}
+@media(max-width:600px){.ao-conditions{padding:16px 16px}.ao-conditions .ao-cond-list{font-size:14px;padding-left:18px}}

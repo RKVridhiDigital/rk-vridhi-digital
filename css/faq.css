@@ -1,0 +1,62 @@
+/* ============================================================
+   RK Vridhi Digital: common FAQ system (all pages)
+   One palette, no animation, high readability.
+   Section: deep navy.  Cards: warm cream, dark text, gold accent.
+   Question 16px/700 (#15130F on #FBF7EE ~ 17:1)
+   Answer   15px/1.7 (#2B2F3E on #FBF7EE ~ 12:1)
+   ============================================================ */
+.faq-section{background:#11141B !important;background-image:none !important}
+.faq-section .reveal,.faq-section [class*="reveal"]{opacity:1 !important;transform:none !important;transition:none !important;animation:none !important}
+.faq-section .eyebrow,.faq-section .am-eyebrow,.faq-section .light-eyebrow{color:#E7B866 !important}
+.faq-section .section-title,.faq-section h2{color:#FFFFFF !important}
+.faq-section .section-title span,.faq-section h2 span{color:#E7B866 !important}
+.faq-section .section-sub{color:#D5DBE6 !important}
+
+/* items */
+.faq-section :is(.faq-item,.ms-faq-item,.am-faq-item,.auto-accordion[name^="faq"]){
+  background:#FBF7EE !important;border:1px solid #D9CBAA !important;border-left:5px solid #C08A31 !important;
+  border-radius:12px !important;margin:0 0 12px !important;overflow:hidden;box-shadow:none !important;
+  opacity:1 !important;transform:none !important;transition:none !important;animation:none !important}
+.faq-section :is(.faq-item,.ms-faq-item,.am-faq-item)[open],
+.faq-section :is(.ms-faq-item,.am-faq-item).open,
+.faq-section .auto-accordion[name^="faq"][open]{background:#FFFFFF !important;border-color:#C08A31 !important}
+
+/* questions */
+.faq-section :is(.faq-item,.auto-accordion[name^="faq"])>summary,
+.faq-section :is(.ms-faq-q,.am-faq-q){
+  color:#15130F !important;font-family:'Fraunces',Georgia,serif !important;font-size:16px !important;font-weight:700 !important;line-height:1.45 !important;
+  padding:18px 22px !important;background:transparent !important;border:0 !important;width:100%;text-align:left;
+  display:flex !important;align-items:center;justify-content:space-between;gap:16px;cursor:pointer;list-style:none;
+  transition:none !important;animation:none !important}
+.faq-section summary::-webkit-details-marker{display:none}
+.faq-section summary :is(span,small,b){color:#5A5F70 !important;font-family:'Inter',system-ui,sans-serif;font-size:12px;font-weight:600}
+.faq-section :is(.faq-item,.auto-accordion)>summary::after{
+  content:"+" !important;color:#A9700F !important;font-size:24px !important;font-weight:700 !important;line-height:1;position:static !important;transform:none !important;transition:none !important}
+.faq-section :is(.faq-item,.auto-accordion)[open]>summary::after{content:"\2212" !important;transform:none !important}
+.faq-section :is(.ms-faq-q,.am-faq-q) .plus{transition:none !important}
+.faq-section :is(.ms-faq-q,.am-faq-q) .plus::before,.faq-section :is(.ms-faq-q,.am-faq-q) .plus::after{background:#A9700F !important;transition:none !important}
+
+/* answers */
+.faq-section :is(.faq-item,.auto-accordion-body,.faq-a,.ms-faq-a,.am-faq-a) :is(p,li){
+  color:#2B2F3E !important;font-size:15px !important;line-height:1.7 !important;margin:0 !important;padding:0 22px 18px !important;opacity:1 !important}
+.faq-section .faq-a{padding:0 !important;color:#2B2F3E !important}
+.faq-section .faq-a p{padding:0 22px 18px !important}
+.faq-section :is(.faq-item,.faq-a,.auto-accordion-body) a{color:#8A5A0A !important;text-decoration:underline}
+.faq-section :is(.ms-faq-a,.am-faq-a){max-height:none !important;transition:none !important}
+.faq-section :is(.ms-faq-item,.am-faq-item):not(.open) :is(.ms-faq-a,.am-faq-a){display:none !important}
+.faq-section :is(.ms-faq-item,.am-faq-item).open :is(.ms-faq-a,.am-faq-a){display:block !important}
+
+/* category accordions (Workflow Automation FAQ): outer = deeper cream, inner questions = white */
+.faq-section .auto-accordion[name="faqcat"]{background:#F1E7D1 !important}
+.faq-section .auto-accordion[name="faqcat"] .auto-accordion-body{padding:4px 16px 12px !important;background:transparent}
+.faq-section .auto-accordion[name="faqcat"] .faq-item{background:#FFFFFF !important;margin-bottom:10px !important}
+.faq-section .auto-accordion-body{padding-left:0;padding-right:0}
+.faq-section .auto-accordion[name="faq"] .auto-accordion-body p{padding:0 22px 18px !important}
+
+/* focus ring for keyboard users */
+.faq-section summary:focus-visible,.faq-section :is(.ms-faq-q,.am-faq-q):focus-visible{outline:3px solid #1A6BE0;outline-offset:-3px}
+@media(max-width:560px){.faq-section :is(.faq-item,.auto-accordion[name^="faq"])>summary,.faq-section :is(.ms-faq-q,.am-faq-q){font-size:15px !important;padding:16px 16px !important}
+ .faq-section :is(.faq-item,.auto-accordion-body,.faq-a,.ms-faq-a,.am-faq-a) :is(p,li){padding:0 16px 16px !important}}
+.faq-section .wave-wrap,.faq-section svg{animation:none !important}
+.faq-section .wave-wrap{display:none !important}
+.faq-section h2,.faq-section h2 span,.faq-section .section-title span{text-shadow:none !important}

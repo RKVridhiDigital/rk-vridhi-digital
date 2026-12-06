@@ -1,0 +1,21 @@
+/* Step 5: small shared pieces for My Analysis, Results and Homepage (dark-theme friendly) */
+.an-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:30px;padding:18px 20px;border:1px solid rgba(224,169,79,.35);border-radius:14px;background:rgba(224,169,79,.06)}
+.an-cta p{margin:0;flex:1 1 260px;color:var(--soft-white,#E8E6E1);font-size:.95rem;line-height:1.5}
+.proj-index{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 34px}
+.proj-index a,.proj-chips a{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:999px;font-size:.85rem;font-weight:600;color:var(--soft-white,#E8E6E1);border:1px solid rgba(255,255,255,.22);text-decoration:none;transition:border-color .2s,background .2s}
+.proj-index a:hover,.proj-chips a:hover{border-color:#E0A94F;background:rgba(224,169,79,.1)}
+.proj-index small{font-weight:500;opacity:.7}
+.proj-chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px}
+.proj-chips-label{width:100%;text-align:center;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;opacity:.7;margin:0}
+.proj-cta{margin-top:14px;font-size:.9rem;color:var(--cool-gray,#9AA0AC)}
+.proj-cta a{color:#E0A94F;font-weight:700;text-decoration:underline}
+.proc-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:28px}
+.proc-step{background:linear-gradient(160deg,#1A1D26,#161922);border:1px solid var(--steel-blue,#2A2F3C);border-radius:14px;padding:18px 16px}
+.proc-step b{display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:#E0A94F;color:#12151D;font-size:.85rem;margin-bottom:10px}
+.proc-step h3{font-size:1rem;margin:0 0 6px}
+.proc-step p{margin:0;font-size:.88rem;line-height:1.55;color:var(--cool-gray,#9AA0AC)}
+@media (max-width:980px){.proc-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.proc-grid{grid-template-columns:1fr}.an-cta .btn{width:100%;text-align:center}}
+/* Business Services: group headings were dark text on a dark background */
+#services .ms-need-head h3{color:#F5F1E8}
+#services .ms-need-head p{color:rgba(255,255,255,.72)}
