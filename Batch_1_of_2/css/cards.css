@@ -1,0 +1,126 @@
+/* RK Vridhi - animated gradient cards (style from the "Advertise Where Your Customers Are" reference) */
+:root{--serif:'Fraunces',Georgia,'Times New Roman',serif}
+
+/* ---------- card base ---------- */
+.gcard,#map .row.gcard{
+  --tx:#fff;--tile:rgba(255,255,255,.2);--line2:rgba(255,255,255,.38);--chip:rgba(0,0,0,.24);
+  --d:calc(var(--i,0)*80ms);--lift:0px;
+  position:relative;display:flex;flex-direction:column;gap:10px;overflow:hidden;isolation:isolate;
+  margin:0;padding:22px 20px 20px;border-radius:22px;color:var(--tx);text-align:left;
+  border:1px solid rgba(255,255,255,.24);
+  background:radial-gradient(120% 70% at 0% 0%,rgba(255,255,255,.2),transparent 55%),linear-gradient(135deg,var(--c1),var(--c2) 58%,var(--c1));
+  background-size:auto,220% 220%;
+  box-shadow:0 22px 40px -26px var(--glow),inset 0 1px 0 rgba(255,255,255,.28);
+  animation:gdrift 10s ease-in-out infinite alternate;
+  transform:perspective(900px) translateY(var(--lift)) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));
+  transition:transform .25s ease-out,box-shadow .35s,filter .35s,
+    opacity .7s var(--d) ease,translate .7s var(--d) cubic-bezier(.2,.8,.2,1),scale .7s var(--d) cubic-bezier(.2,.8,.2,1);
+}
+@keyframes gdrift{from{background-position:0 0,0% 0%}to{background-position:0 0,100% 100%}}
+
+/* palettes */
+.g-blue{--c1:#2358e6;--c2:#0a2a8f;--glow:#4f7bff}
+.g-pink{--c1:#ee3a86;--c2:#6f2a9e;--glow:#ff5fae}
+.g-teal{--c1:#15b3a3;--c2:#0a5a63;--glow:#1fe0cb}
+.g-red{--c1:#b8002a;--c2:#4a0012;--glow:#ff4262}
+.g-black{--c1:#3a3a42;--c2:#0a0a0c;--glow:#9a9aa8}
+.g-green{--c1:#17994d;--c2:#08442a;--glow:#2be57a}
+.g-yellow{--c1:#ffd21a;--c2:#e69500;--glow:#ffc933;--tx:#201600;--tile:rgba(32,22,0,.14);--line2:rgba(32,22,0,.34);--chip:rgba(32,22,0,.12)}
+.g-navy{--c1:#0f4a9a;--c2:#061b43;--glow:#3d8dff}
+
+/* scroll reveal (only when JS is running) */
+.js .gcard:not(.in){opacity:0;translate:0 30px;scale:.92}
+.show-all .gcard{opacity:1!important;translate:none!important;scale:1!important}
+
+/* pointer glow + sheen */
+.gcard::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:0;transition:opacity .3s;
+  background:radial-gradient(260px circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,.3),transparent 62%)}
+.gcard::after{content:"";position:absolute;top:-30%;bottom:-30%;left:-70%;width:40%;z-index:-1;pointer-events:none;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.4),transparent);transform:skewX(-20deg)}
+@keyframes gsheen{to{transform:skewX(-20deg) translateX(520%)}}
+@media(hover:hover){
+  .gcard:hover{--lift:-8px;box-shadow:0 32px 52px -20px var(--glow),0 0 0 1px rgba(255,255,255,.4),inset 0 1px 0 rgba(255,255,255,.35)}
+  .gcard:hover::before{opacity:1}
+  .gcard:hover::after{animation:gsheen .9s ease}
+  .gcard:hover .gi i{animation:gpop .7s ease}
+}
+
+/* icon tile with ring */
+.gcard .gi{position:relative;display:grid;place-items:center;flex:none;width:54px;height:54px;margin:6px 0 8px 6px;border-radius:16px;
+  background:var(--tile);border:1px solid var(--line2);box-shadow:inset 0 1px 0 rgba(255,255,255,.3)}
+.gcard .gi::before,.gcard .gi::after{content:"";position:absolute;inset:-7px;border-radius:22px;border:1px solid var(--line2)}
+.gcard .gi::before{opacity:.55}
+.gcard .gi::after{animation:gring 2.8s ease-out infinite;animation-delay:calc(var(--i,0)*-.35s)}
+.gcard .gi i{font-style:normal;font-size:1.55rem;line-height:1;animation:gfloat 3.4s ease-in-out infinite;animation-delay:calc(var(--i,0)*-.5s)}
+@keyframes gring{0%{transform:scale(.94);opacity:.7}75%,100%{transform:scale(1.22);opacity:0}}
+@keyframes gfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px) rotate(-4deg)}}
+@keyframes gpop{30%{transform:scale(1.35) rotate(-12deg)}60%{transform:scale(1.15) rotate(8deg)}}
+
+/* text */
+.gcard .gt{display:block;margin-top:6px;font:700 1.28rem/1.15 var(--serif);letter-spacing:-.01em}
+.gcard .gd{display:block;margin:0;font:400 .95rem/1.45 Figtree,system-ui,sans-serif;opacity:.93}
+
+/* chips */
+.gcard .gtags{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:8px}
+.gcard .gtags a{display:inline-block;padding:8px 12px;border-radius:999px;background:var(--chip);border:1px solid var(--line2);
+  color:var(--tx);font:700 .76rem/1.1 Figtree,system-ui,sans-serif;text-decoration:none;transition:background .2s,color .2s,transform .2s}
+.gcard .gtags a:hover,.gcard .gtags a:focus-visible{background:var(--tx);color:var(--c2,#061b43);transform:translateY(-2px)}
+
+/* accordion cards (details) */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;align-items:start}
+.cards.svc{grid-template-columns:repeat(auto-fit,minmax(225px,1fr))}
+details.gcard{padding:22px 20px 20px}
+details.gcard>summary{display:flex;flex-direction:column;gap:10px;list-style:none;cursor:pointer;font-weight:400}
+details.gcard>summary::-webkit-details-marker{display:none}
+details.gcard>summary::after{content:var(--hint,"See more +");align-self:flex-start;margin-top:8px;padding:8px 12px;border-radius:999px;
+  background:var(--chip);border:1px solid var(--line2);font:700 .76rem/1.1 Figtree,system-ui,sans-serif;transition:background .2s,color .2s}
+details.gcard>summary:hover::after{background:var(--tx);color:var(--c2,#061b43)}
+details.gcard[open]>summary::after{content:"Hide \2212"}
+.cards .gcard{--hint:"See where we start +"}
+.cards.svc .gcard{--hint:"See price +"}
+details.gcard>p{margin:14px 0 0;padding-top:14px;border-top:1px dashed var(--line2);font:700 1.02rem/1.4 Figtree,system-ui,sans-serif;color:var(--tx)}
+details.gcard[open]>p,details.gcard[open]>.gbtn{animation:grise .45s both}
+@keyframes grise{from{opacity:0;transform:translateY(10px)}}
+.gcard .gbtn{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:10px 16px;border-radius:999px;
+  background:var(--tx);color:var(--c2,#061b43);font:700 .88rem/1 Figtree,system-ui,sans-serif;text-decoration:none}
+.gcard .gbtn::after{content:"\2192";transition:transform .25s}
+.gcard .gbtn:hover::after,.gcard .gbtn:focus-visible::after{transform:translateX(6px)}
+
+/* home: "you lose them here" map */
+#map{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;
+  margin:26px 0 18px;padding:18px;border-radius:30px;background:#070b14}
+#map .row.gcard{animation:gdrift 10s ease-in-out infinite alternate}
+#map .row.gcard:not(.on){filter:saturate(.78) brightness(.88)}
+#map .row.gcard.on{--lift:-6px;animation:gdrift 10s ease-in-out infinite alternate,gpulse 2.4s ease-in-out infinite}
+#map .row.gcard.on::after{animation:gsheen 1.1s ease 2.4s infinite}
+#map .row.gcard.on .gt::after{content:"Start here";position:absolute;top:16px;right:16px;padding:6px 10px;border-radius:999px;
+  background:var(--tx);color:var(--c2,#061b43);font:700 .68rem/1 Figtree,system-ui,sans-serif;letter-spacing:0}
+@keyframes gpulse{
+  0%,100%{box-shadow:0 0 0 2px rgba(255,255,255,.9),0 0 30px -4px var(--glow)}
+  50%{box-shadow:0 0 0 4px rgba(255,255,255,.5),0 0 58px 0 var(--glow)}}
+
+/* dark band for card sections */
+main>section.dark.dark{position:relative;isolation:isolate;color:#fff;background:#070b14;box-shadow:0 0 0 100vmax #070b14;clip-path:inset(0 -100vmax);
+  --ink:#fff;--blue:#8fb0ff;--line:rgba(255,255,255,.18)}
+main>section.dark.dark a:not(.btn):not(.gbtn):not(.gtags a){color:#a9c1ff}
+.dark::before,#map::before,.dark::after,#map::after{content:"";position:absolute;z-index:-1;pointer-events:none;border-radius:50%}
+.dark::before,#map::before{width:min(380px,85%);aspect-ratio:1;right:0;top:-80px;background:radial-gradient(circle,rgba(245,178,60,.36),transparent 68%);animation:gorb 14s ease-in-out infinite alternate}
+.dark::after,#map::after{width:min(420px,85%);aspect-ratio:1;left:0;bottom:-100px;background:radial-gradient(circle,rgba(60,110,255,.32),transparent 68%);animation:gorb 16s ease-in-out infinite alternate-reverse}
+@keyframes gorb{to{transform:translate(-50px,40px) scale(1.15)}}
+
+/* result card */
+.out{position:relative;overflow:hidden;isolation:isolate;border:0;border-radius:22px;padding:22px 26px 22px 30px;color:#fff;
+  background:linear-gradient(135deg,#0b1b4d,#1b3fb5 55%,#0b1b4d);background-size:220% 220%;animation:gdrift 8s ease-in-out infinite alternate;
+  box-shadow:0 22px 44px -26px #1b3fb5}
+.out::before{content:"";position:absolute;left:0;top:0;bottom:0;width:7px;background:linear-gradient(#2be57a,#15b3a3);animation:gbar 2s ease-in-out infinite alternate}
+@keyframes gbar{to{filter:hue-rotate(60deg) brightness(1.25)}}
+.out a{color:#ffd978;font-weight:700}
+.out>*{animation:grise .4s both}
+
+@media(max-width:640px){
+  .gcard,#map .row.gcard{padding:20px 18px 18px}
+  #map{padding:14px;border-radius:24px}
+}
+@media(prefers-reduced-motion:reduce){
+  .gcard,#map .row.gcard{transition:none!important;transform:none!important;opacity:1!important;translate:none!important;scale:1!important}
+}

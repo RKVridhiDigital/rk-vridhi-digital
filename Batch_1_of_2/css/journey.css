@@ -1,0 +1,43 @@
+/* Choose Your Business Journey - hero + two colourful animated cards */
+#journey{padding-top:96px;padding-bottom:56px}
+#journey .jh{text-align:center;max-width:780px;margin:0 auto 38px}
+#journey .eyebrow{display:block;font:700 .78rem/1 Figtree,system-ui,sans-serif;letter-spacing:.16em;color:#7cc4ff;margin-bottom:14px}
+#journey h1{max-width:none;margin:0 auto 16px}
+#journey .jh p{margin:0 auto 12px;color:#b9c6e6;font-size:1.05rem;max-width:none}
+#journey .jtag{font-weight:700;color:#f4f7ff!important}
+.jgrid{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:960px;margin:0 auto}
+.jcard{--g1:#10b981;--g2:#0ea5e9;--g3:#84cc16;position:relative;overflow:hidden;isolation:isolate;display:flex;flex-direction:column;align-items:flex-start;min-height:340px;padding:30px 28px;border-radius:22px;color:#fff;cursor:pointer;
+ background:linear-gradient(135deg,var(--g1),var(--g2),var(--g3),var(--g1));background-size:300% 300%;animation:jflow 9s ease infinite,jfloat 5s ease-in-out infinite;box-shadow:0 22px 44px -20px var(--g1);border:2px solid rgba(255,255,255,.18);transition:transform .3s,box-shadow .3s,border-color .3s}
+.jcard.diag{--g1:#6366f1;--g2:#a855f7;--g3:#ec4899;animation-delay:0s,-2.5s}
+.jcard:hover{transform:translateY(-8px) scale(1.015);animation-play-state:running,paused;box-shadow:0 30px 56px -18px var(--g1)}
+.jcard.sel{border-color:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.35),0 30px 56px -18px var(--g1)}
+.jcard::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.28) 50%,transparent 65%);transform:translateX(-120%);animation:jshine 4.5s ease-in-out infinite}
+.jorb{position:absolute;z-index:-1;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.16);animation:jorb 7s ease-in-out infinite}
+.jnum{position:absolute;right:22px;bottom:12px;font:800 5.5rem/1 'Bricolage Grotesque',system-ui,sans-serif;color:rgba(255,255,255,.18);z-index:-1}
+.jbadge{width:60px;height:60px;border-radius:18px;background:#fff;color:var(--g1);display:grid;place-items:center;margin-bottom:18px;box-shadow:0 10px 24px -10px rgba(0,0,0,.5);animation:jpulse 2.6s ease-in-out infinite}
+.jcard.diag .jbadge{color:#7c3aed}
+.jbadge svg{width:32px;height:32px}
+.jlab{font:700 .76rem Figtree,sans-serif;letter-spacing:.16em;background:rgba(255,255,255,.2);padding:5px 12px;border-radius:99px;margin-bottom:14px}
+.jcard .jt{font:700 clamp(1.6rem,3vw,2.1rem)/1.12 'Bricolage Grotesque',system-ui,sans-serif;margin:0 0 10px;color:#fff;-webkit-text-fill-color:#fff;background:none}
+.jsub{margin:0 0 22px;font-size:1.02rem;color:rgba(255,255,255,.92);max-width:32ch}
+.jbtn{margin-top:auto;display:inline-flex;align-items:center;gap:10px;border:0;border-radius:12px;padding:14px 20px;font:700 .92rem Figtree,system-ui,sans-serif;letter-spacing:.03em;background:#fff;color:#1b2340;cursor:pointer}
+.jbtn .ar{display:inline-block;transition:transform .25s}
+.jcard:hover .ar,.jbtn:focus-visible .ar{transform:translateX(7px)}
+.jbtn:focus-visible{outline:3px solid #f59e0b;outline-offset:3px}
+.jchosen{display:none;margin:0 0 14px;padding:10px 14px;border-radius:10px;background:rgba(124,196,255,.1);border:1px solid #27406e;color:#cfe3ff;font-size:.9rem}
+.jchosen.on{display:block}
+@keyframes jflow{50%{background-position:100% 50%}}
+@keyframes jfloat{50%{translate:0 -6px}}
+@keyframes jshine{0%,55%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
+@keyframes jorb{50%{transform:translate(-18px,16px) scale(1.12)}}
+@keyframes jpulse{50%{transform:scale(1.08) rotate(-4deg)}}
+@media(max-width:760px){.jgrid{grid-template-columns:1fr;gap:20px}.jcard{min-height:300px;padding:26px 22px}.jbtn{width:100%;justify-content:center}#journey{padding-top:84px}}
+@media(prefers-reduced-motion:reduce){.jcard,.jcard::after,.jorb,.jbadge{animation:none!important}.jcard:hover{transform:none}}
+/* neutralise global h2 decoration inside cards; keep card text left-aligned */
+.jcard{text-align:left}
+.jcard .jt::before,.jcard .jt::after{content:none!important;display:none!important}
+.jcard .jt,.jcard .jsub,.jcard .jlab{text-align:left;margin-left:0;padding-left:0}
+.jcard .jlab{padding:5px 12px}
+.jcard .jsub{margin-bottom:24px}
+#journey h1::before,#journey h1::after{content:none!important}
+@media(max-width:760px){.jbtn{width:100%;justify-content:center}}
