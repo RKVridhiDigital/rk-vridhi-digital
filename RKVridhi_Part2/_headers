@@ -1,0 +1,40 @@
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Strict-Transport-Security: max-age=31536000
+
+# CSS/JS file names are NOT versioned (site.css, night.js ...). "immutable, 1 year" would keep
+# returning visitors on OLD code after every update, so always revalidate (fast 304 via ETag).
+/css/*
+  Cache-Control: public, max-age=0, must-revalidate
+/js/*
+  Cache-Control: public, max-age=0, must-revalidate
+/img/*
+  Cache-Control: public, max-age=604800
+/favicon.ico
+  Cache-Control: public, max-age=604800
+
+
+# PDF copies of /seo pages: tell Google the HTML page is the main version
+/pdf/about-rakesh-kumar-growth-strategist.pdf
+  Link: <https://rkvridhidigital.com/seo/about-rakesh-kumar-growth-strategist>; rel="canonical"
+/pdf/ai-powered-business-growth-automation-insights.pdf
+  Link: <https://rkvridhidigital.com/seo/ai-powered-business-growth-automation-insights>; rel="canonical"
+/pdf/customer-acquisition-conversion-strategy.pdf
+  Link: <https://rkvridhidigital.com/seo/customer-acquisition-conversion-strategy>; rel="canonical"
+/pdf/digital-marketing-consultation-services-guide.pdf
+  Link: <https://rkvridhidigital.com/seo/digital-marketing-consultation-services-guide>; rel="canonical"
+/pdf/digital-marketing-knowledge-insights-resources.pdf
+  Link: <https://rkvridhidigital.com/seo/digital-marketing-knowledge-insights-resources>; rel="canonical"
+/pdf/digital-marketing-portfolio-business-growth-case-studies.pdf
+  Link: <https://rkvridhidigital.com/seo/digital-marketing-portfolio-business-growth-case-studies>; rel="canonical"
+/pdf/market-research-customer-buying-behaviour.pdf
+  Link: <https://rkvridhidigital.com/seo/market-research-customer-buying-behaviour>; rel="canonical"
+/pdf/rakesh-kumar-prajapati-profile.pdf
+  Link: <https://rkvridhidigital.com/seo/rakesh-kumar-prajapati-profile>; rel="canonical"
+/pdf/seo-aeo-geo-search-visibility-guide.pdf
+  Link: <https://rkvridhidigital.com/seo/seo-aeo-geo-search-visibility-guide>; rel="canonical"
+/pdf/strategy-first-digital-marketing-philosophy.pdf
+  Link: <https://rkvridhidigital.com/seo/strategy-first-digital-marketing-philosophy>; rel="canonical"
