@@ -1,0 +1,22 @@
+.p180,.vis,.road{padding:40px 16px;max-width:1100px;margin:auto;color:var(--ink,#e8eeff)}
+.p180 .g,.vis .g,.road ol{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));padding:0;list-style:none}
+.p180 .g>div,.vis .g>div,.road li,.lr{background:linear-gradient(145deg,#0b1730,#0e1b3a);color:#e8eeff;border:1px solid #2a4273;border-radius:14px;padding:16px}
+.vis .g>div:nth-child(2){border-color:#3b6fe0}.vis .g>div:nth-child(3){border-color:#e0a83b}
+.lr{margin-top:18px;border-color:#e0a83b}.p180 a,.vis a,.lr a{color:#9cc2ff}.p180 small{display:block;opacity:.8}
+.to180{display:block;margin:10px 0 0;font-size:14px;text-align:center}.hint,.strip{text-align:center;margin-top:18px}.strip a{display:inline-block;margin:4px 8px}
+.road ol,.p180 .g{position:relative}
+.road li,.p180 .g>div{text-align:center;animation:pop 6s ease-in-out infinite;animation-delay:calc(var(--i)*1s)}
+.ring{width:72px;height:72px;margin:0 auto 10px;border-radius:50%;display:grid;place-items:center;font-size:28px;position:relative;background:conic-gradient(#3b82f6 var(--p),#22345f 0)}
+.ring:before{content:"";position:absolute;inset:6px;border-radius:50%;background:#0b1730}
+.ring span{position:relative}
+.flow{height:6px;border-radius:6px;background:#22345f;overflow:hidden;margin:0 0 16px}
+.flow i{display:block;height:100%;background:linear-gradient(90deg,#22d3ee,#8b5cf6,#e0a83b);animation:fill 6s linear infinite}
+.orbit{display:block;width:130px;height:130px;margin:0 auto}
+.orbit circle{fill:none;stroke:#5b8def;stroke-width:2;transform-origin:65px 65px;animation:wave 3s ease-out infinite}
+.orbit text{font-size:34px}
+.vis .g>div{text-align:center}
+.chips span{display:inline-block;border:1px solid #2a4273;border-radius:20px;padding:5px 10px;margin:3px;font-size:13px}
+@keyframes pop{0%,20%,100%{transform:none;border-color:#2a4273}8%{transform:translateY(-6px);border-color:#22d3ee}}
+@keyframes fill{from{width:0}to{width:100%}}
+@keyframes wave{from{transform:scale(.45);opacity:1}to{transform:scale(1);opacity:0}}
+@media (prefers-reduced-motion:reduce){.road li,.p180 .g>div,.flow i,.orbit circle{animation:none}}

@@ -1,0 +1,35 @@
+/* service-advertisement only */
+html body main #solution .ig-card{display:flex;flex-direction:column;gap:12px;padding:22px 18px;border-radius:20px;background:#0f1a36;border:1px solid #ffffff1f;border-top:4px solid #3b82f6;text-align:left}
+html body main #solution .ig-card:nth-child(4n+2){border-top-color:#db2777}
+html body main #solution .ig-card:nth-child(4n+3){border-top-color:#14b8a6}
+html body main #solution .ig-card:nth-child(4n){border-top-color:#f59e0b}
+html body main #solution .ig-card>h3{margin:0;font-size:1.1rem;min-height:2.6em}
+html body main #solution .ig-card>p{margin:0;font-size:.95rem;line-height:1.5}
+html body main #solution .eo{margin:0;padding:0;border:0;background:none;box-shadow:none}
+html body main #solution .eo>b{display:block;margin-bottom:6px;color:#4ade80;font-size:.8rem;text-transform:uppercase}
+html body main #solution .eo ul{list-style:none;margin:0;padding:0}
+html body main #solution .eo li{margin:0;padding:0;border:0;background:none}
+html body main #solution .eo li::before{display:none}
+html body main #solution .fee{margin-top:auto;padding-top:12px;border-top:1px solid #ffffff1f;font-weight:700}
+html body main #solution .fee a{display:block;font-weight:600;color:#93c5fd}
+html body main section:has(>.cards):not(#packages) .cards{justify-content:center;margin-inline:auto}
+html body main section:has(>.cards):not(#packages){text-align:center}
+html body main #solution .eo>b{position:static!important;transform:none!important;display:block!important;background:none!important;box-shadow:none!important;padding:0!important;color:#4ade80!important;-webkit-text-fill-color:#4ade80!important;animation:none!important;width:auto!important}
+html body main .ob-sec,html body main .ob-sec .ob-row{width:100%;max-width:1100px;margin-inline:auto;text-align:center;display:block}
+html body main .ob-sec .ob-row>div{max-width:none;margin-inline:auto;width:100%}
+html body main #solution .ig-grid:has(>:only-child)>*{flex:0 1 520px!important}
+html body main #solution .eo li>b{display:block;margin:0;padding:0}
+html body main .ob-sec .ob-list{display:flex!important;flex-wrap:wrap;justify-content:center!important;align-items:stretch;gap:16px;padding:0;grid-template-columns:none!important}
+html body main .ob-sec .ob-list>li{flex:1 1 170px!important;max-width:270px!important;width:auto!important;margin:0!important;box-sizing:border-box;min-width:0;text-align:left}
+html body main .ob-sec .ob-list>li *{max-width:100%;box-sizing:border-box}
+html body main .ob-sec .ob-row>div:first-child{flex:1 1 100%!important;width:100%!important;max-width:900px!important;grid-column:1/-1!important}
+html body main .ob-sec .ob-list li a::after{white-space:normal!important;text-align:center;padding:10px 8px!important;font-size:.9rem}
+
+/* fix: goal service cards were clipped / off-centre */
+html body .ob-sec .ob-row{display:block!important;width:100%!important;max-width:1008px!important;margin-left:auto!important;margin-right:auto!important;box-sizing:border-box}
+html body .ob-sec .ob-row>div{min-width:0!important;width:100%!important;max-width:none!important}
+html body .ob-sec .ob-list{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))!important;gap:16px!important;width:100%!important;max-width:none!important}
+html body .ob-sec .ob-list li{min-width:0!important;width:auto!important;max-width:none!important;display:flex}
+html body .ob-sec .ob-list a{width:100%;min-width:0;box-sizing:border-box;padding:20px!important}
+html body .ob-sec .ob-list a::after{white-space:normal!important;align-self:stretch;text-align:center}
+html body main>section.ob-sec{max-width:none!important}

@@ -1,0 +1,52 @@
+#fresh-start .fs-g{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:22px!important;max-width:1040px;margin:24px auto 0}
+#fresh-start .fs-c{display:grid!important;grid-template-columns:150px minmax(0,1fr);gap:22px;align-items:center;text-align:left!important;padding:28px!important;border-radius:26px!important;border:1px solid color-mix(in srgb,var(--a) 45%,transparent)!important;background:linear-gradient(140deg,#1e1250,#2c1374 55%,#10357a)!important;box-shadow:0 18px 44px -20px var(--a)!important;transition:transform .25s,box-shadow .25s}
+#fresh-start .fs-c:hover{transform:translateY(-4px);box-shadow:0 26px 54px -18px var(--a)!important}
+#fresh-start .fs-c *,#fresh-start .fsd .fh *{color:#fff!important;-webkit-text-fill-color:#fff!important}
+#fresh-start .ft small{font-size:14px;opacity:.8}
+#fresh-start .fs-t{font:700 24px/1.2 'Bricolage Grotesque',sans-serif!important;margin:4px 0 8px!important;text-align:left!important}
+#fresh-start .fl{margin:0 0 12px!important;font-size:15px;line-height:1.5;text-align:left!important}
+#fresh-start .fp,#fresh-start .fg{list-style:none;display:flex;flex-wrap:wrap;gap:7px;margin:0 0 14px!important;padding:0!important}
+#fresh-start .fp li,#fresh-start .fg li{font-size:13px;padding:5px 12px;border-radius:99px;background:#ffffff1c;border-left:4px solid var(--a);margin:0}
+#fresh-start .fg li.on{background:var(--a);color:#0b1030!important;-webkit-text-fill-color:#0b1030!important;font-weight:600}
+#fresh-start .fs-open{background:#fff!important;border:0;border-radius:99px;padding:11px 24px;font-weight:600;cursor:pointer}
+#fresh-start .fs-c .fs-open{color:#1e1250!important;-webkit-text-fill-color:#1e1250!important}
+#fresh-start .fr{position:relative;width:150px;height:150px}
+#fresh-start .fr svg{width:100%;height:100%}
+#fresh-start .fr circle{fill:none;stroke-width:15;stroke-dasharray:23.5 76.5;opacity:.3;animation:fsDraw .7s var(--d) both}
+#fresh-start .fr circle.on{opacity:1;stroke-width:19;animation:fsDraw .7s var(--d) both,fsGlow 2s 1s ease-in-out infinite}
+#fresh-start .fr>div{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+#fresh-start .fr b{font:700 16px 'Bricolage Grotesque',sans-serif}
+#fresh-start .fr span{font-size:11px;opacity:.75}
+#fresh-start .fsd{width:min(680px,94vw);max-height:90vh;overflow:auto;border:0;border-radius:24px;padding:0;background:#fff;color:#0f1b4c}
+#fresh-start .fsd::backdrop{background:#030a1fcc;backdrop-filter:blur(5px)}
+#fresh-start .fsd[open]{animation:fsUp .35s ease both}
+#fresh-start .fsd .sd-b{padding:18px!important;text-align:left}
+#fresh-start .fsd .fh{display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:center;padding:20px;border-radius:20px;background:linear-gradient(140deg,#1e1250,#2c1374 55%,#10357a)}
+#fresh-start .fsd .sm-it{margin:14px 0 0!important;padding:16px 18px!important;border-radius:16px;border:1px solid #dbe1f5!important;border-left:6px solid var(--a)!important;background:#f7f8ff!important;animation:fsUp .45s .15s both}
+#fresh-start .fsd .sm-it+.sm-it{animation-delay:.3s}
+#fresh-start .fsd .sm-it b{font-size:18px}
+#fresh-start .fsd .sm-it p{margin:8px 0 10px!important;line-height:1.55;color:#24305e!important;-webkit-text-fill-color:#24305e}
+#fresh-start .fsd em{display:block;font-style:normal;font-weight:700;font-size:13px}
+@keyframes fsDraw{from{stroke-dasharray:0 100}}
+@keyframes fsGlow{50%{stroke-width:23}}
+@keyframes fsUp{from{opacity:0;transform:translateY(22px)}}
+@media(max-width:860px){#fresh-start .fs-g{grid-template-columns:1fr!important}}
+@media(max-width:480px){#fresh-start .fs-c,#fresh-start .fsd .fh{grid-template-columns:1fr;justify-items:center}}
+@media(prefers-reduced-motion:reduce){#fresh-start *,#fresh-start .fsd{animation:none!important;transition:none!important}}
+/* stop site-wide card colouring/flex rules from reshaping the inner blocks */
+html body #fresh-start .fs-c>.ft{display:block!important;background:none!important;border:0!important;box-shadow:none!important;padding:0!important;margin:0!important;width:auto!important;min-width:0!important;transform:none!important;animation:none!important}
+html body #fresh-start .ft>*{max-width:100%}
+html body #fresh-start .ft>.fp{display:flex!important}
+html body #fresh-start .ft .fs-open{display:inline-block!important;width:auto!important;white-space:nowrap;margin:0!important;position:static!important}
+html body #fresh-start .fp li a{text-decoration:none}
+html body #fresh-start dialog.fsd .sm-it{background:#17204a!important;border-color:#ffffff26!important;border-left:6px solid var(--a)!important}
+html body #fresh-start dialog.fsd .sm-it *{color:#fff!important;-webkit-text-fill-color:#fff!important}
+html body #fresh-start dialog.fsd .sm-it em{color:var(--a)!important;-webkit-text-fill-color:var(--a)!important}
+html body #fresh-start dialog.fsd .fh ul.fg li.on{background:var(--a)!important;color:#0b1030!important;-webkit-text-fill-color:#0b1030!important}
+html body #fresh-start dialog.fsd .fh ul.fg li.on{color:#fff!important;-webkit-text-fill-color:#fff!important;outline:2px solid var(--a)}
+/* wide screens: site-wide section rules must not squeeze this block */
+html body main #fresh-start{display:block!important;columns:auto!important}
+html body main #fresh-start>.fs-g{width:100%!important;max-width:1040px!important;margin:24px auto 0!important;float:none!important;box-sizing:border-box}
+html body main #fresh-start>h2,html body main #fresh-start>p{max-width:1040px!important;margin-left:auto!important;margin-right:auto!important}
+/* main already limits the width; extra side padding squeezed sections on wide screens */
+html body main#main.bg>section{padding-left:clamp(12px,2vw,20px)!important;padding-right:clamp(12px,2vw,20px)!important;box-sizing:border-box}
