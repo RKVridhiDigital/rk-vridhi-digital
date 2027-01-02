@@ -1,0 +1,1 @@
+(function(){var s=document.querySelector('.ways4');if(!s||!window.IntersectionObserver||matchMedia('(prefers-reduced-motion: reduce)').matches)return;s.classList.add('anim');var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){s.classList.add('in');o.disconnect()}},{threshold:.05});o.observe(s)})();
