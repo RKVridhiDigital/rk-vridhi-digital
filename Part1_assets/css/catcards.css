@@ -1,0 +1,47 @@
+html body main#main :is(#solution,#packages,#website,#gbp-packages,.px-group,.pd,.sx,.sx-t){background:none!important;border:0!important;box-shadow:none!important}
+.catrow{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin:18px auto;max-width:1100px}
+html body main .catrow>a.catc{flex:0 0 calc((100% - 32px)/3);box-sizing:border-box;padding:24px 18px;border-radius:20px;text-align:center;text-decoration:none;color:#fff!important}
+.catc b{display:block;font-size:1.25rem;color:#fff}.catc span{display:block;margin:8px 0;color:#fff!important}.catc u{display:inline-block;padding:5px 14px;border-radius:99px;background:#fff;color:#111827;text-decoration:none;font-weight:700}
+.cat-h{max-width:1100px;margin:48px auto 10px;padding:18px;border-radius:18px;text-align:center;scroll-margin-top:110px}
+html body main .cat-h :is(h3,p){color:#fff!important;-webkit-text-fill-color:#fff!important;background:none!important;margin:4px 0!important}
+.cat-sub{text-align:center;margin:22px 0 10px;font-size:1.15rem;color:#fde68a}
+.cc0{background:linear-gradient(135deg,#be185d,#7c3aed)!important}.cc1{background:linear-gradient(135deg,#1d4ed8,#0e7490)!important}.cc2{background:linear-gradient(135deg,#047857,#4d7c0f)!important}.cc3{background:linear-gradient(135deg,#b45309,#be123c)!important}.cc4{background:linear-gradient(135deg,#6d28d9,#1d4ed8)!important}.cc5{background:linear-gradient(135deg,#0f766e,#1e40af)!important}
+html body main#main .sx :is(li,p.ob){list-style:none;margin:10px 0!important;padding:16px 18px!important;border-radius:16px!important;border:0!important;color:#fff!important;background:linear-gradient(135deg,#be185d,#7c3aed)!important}
+html body main#main .sx li:nth-child(2){background:linear-gradient(135deg,#1d4ed8,#0e7490)!important}html body main#main .sx li:nth-child(3){background:linear-gradient(135deg,#047857,#4d7c0f)!important}html body main#main .sx p.ob{background:linear-gradient(135deg,#b45309,#be123c)!important}
+html body main#main .sx :is(li,p.ob) *{color:#fff!important;-webkit-text-fill-color:#fff!important}
+@media(max-width:760px){html body main .catrow>a.catc{flex-basis:100%}}
+html body main#main :is(a.catc.cc0,div.cat-h.cc0){background:linear-gradient(135deg,#be185d,#7c3aed)!important}
+html body main#main .ig-grid>.ig-card:nth-child(6n+1){background:linear-gradient(160deg,#be185d,#7c3aed)!important;border:0!important;border-radius:20px!important;padding:20px!important;box-sizing:border-box}
+html body main#main :is(a.catc.cc1,div.cat-h.cc1){background:linear-gradient(135deg,#1d4ed8,#0e7490)!important}
+html body main#main .ig-grid>.ig-card:nth-child(6n+2){background:linear-gradient(160deg,#1d4ed8,#0e7490)!important;border:0!important;border-radius:20px!important;padding:20px!important;box-sizing:border-box}
+html body main#main :is(a.catc.cc2,div.cat-h.cc2){background:linear-gradient(135deg,#047857,#4d7c0f)!important}
+html body main#main .ig-grid>.ig-card:nth-child(6n+3){background:linear-gradient(160deg,#047857,#4d7c0f)!important;border:0!important;border-radius:20px!important;padding:20px!important;box-sizing:border-box}
+html body main#main :is(a.catc.cc3,div.cat-h.cc3){background:linear-gradient(135deg,#b45309,#be123c)!important}
+html body main#main .ig-grid>.ig-card:nth-child(6n+4){background:linear-gradient(160deg,#b45309,#be123c)!important;border:0!important;border-radius:20px!important;padding:20px!important;box-sizing:border-box}
+html body main#main :is(a.catc.cc4,div.cat-h.cc4){background:linear-gradient(135deg,#6d28d9,#1d4ed8)!important}
+html body main#main .ig-grid>.ig-card:nth-child(6n+5){background:linear-gradient(160deg,#6d28d9,#1d4ed8)!important;border:0!important;border-radius:20px!important;padding:20px!important;box-sizing:border-box}
+html body main#main :is(a.catc.cc5,div.cat-h.cc5){background:linear-gradient(135deg,#0f766e,#1e40af)!important}
+html body main#main .ig-grid>.ig-card:nth-child(6n+6){background:linear-gradient(160deg,#0f766e,#1e40af)!important;border:0!important;border-radius:20px!important;padding:20px!important;box-sizing:border-box}
+html body main#main .ig-grid>.ig-card>:is(h3,h3 a,p,p b,.eo li,.eo li b){color:#fff!important;-webkit-text-fill-color:#fff!important}
+html body main#main .ig-card>p:has(>.av),html body main#main .ig-card .say{color:#111827!important;-webkit-text-fill-color:#111827!important}
+html body main#main .ig-card .eo{background:#0b122ecc!important}
+/* v58: colour the remaining plain cards */
+html body main#main :is(.xf,.bg-start){background:none!important;border:0!important;box-shadow:none!important}
+html body main#main :is(.xg>details,.bg-faq>details,ol.ig>li,ul.olist>li,.blist>li,.port ul>li,.jh ol>li,.g>article,.rel-read>a,aside>p,.ctw,.bg-grid>.bg-res,.bg-two>.bg-res,.bg-proof>a,.dlv-after>div,ul.gs-ben>li,ul.gs-why>li,.cinfo ol>li,aside:not(.cb-sum) ol>li){--rk:linear-gradient(135deg,#be185d,#7c3aed);background:var(--rk)!important;border:0!important;border-radius:16px!important;padding:14px 18px!important;color:#fff!important;-webkit-text-fill-color:#fff!important;box-sizing:border-box}
+html body main#main :is(.xg>details,.bg-faq>details,ol.ig>li,ul.olist>li,.blist>li,.port ul>li,.jh ol>li,.g>article,.rel-read>a,aside>p,.ctw,.bg-grid>.bg-res,.bg-two>.bg-res,.bg-proof>a,.dlv-after>div,ul.gs-ben>li,ul.gs-why>li,.cinfo ol>li,aside:not(.cb-sum) ol>li) :is(h3,h4,p,b,strong,span,small,summary,a,u,li){color:#fff!important;-webkit-text-fill-color:#fff!important}
+html body main#main :is(.xg>details,.bg-faq>details,ol.ig>li,ul.olist>li,.blist>li,.port ul>li,.jh ol>li,.g>article,.rel-read>a,aside>p,.bg-grid>.bg-res,.bg-two>.bg-res,.bg-proof>a,.dlv-after>div,ul.gs-ben>li,ul.gs-why>li,.cinfo ol>li,aside:not(.cb-sum) ol>li):nth-of-type(6n+2){--rk:linear-gradient(135deg,#1d4ed8,#0e7490)}
+html body main#main :is(.xg>details,.bg-faq>details,ol.ig>li,ul.olist>li,.blist>li,.port ul>li,.jh ol>li,.g>article,.rel-read>a,aside>p,.bg-grid>.bg-res,.bg-two>.bg-res,.bg-proof>a,.dlv-after>div,ul.gs-ben>li,ul.gs-why>li,.cinfo ol>li,aside:not(.cb-sum) ol>li):nth-of-type(6n+3){--rk:linear-gradient(135deg,#047857,#4d7c0f)}
+html body main#main :is(.xg>details,.bg-faq>details,ol.ig>li,ul.olist>li,.blist>li,.port ul>li,.jh ol>li,.g>article,.rel-read>a,aside>p,.bg-grid>.bg-res,.bg-two>.bg-res,.bg-proof>a,.dlv-after>div,ul.gs-ben>li,ul.gs-why>li,.cinfo ol>li,aside:not(.cb-sum) ol>li):nth-of-type(6n+4){--rk:linear-gradient(135deg,#b45309,#be123c)}
+html body main#main :is(.xg>details,.bg-faq>details,ol.ig>li,ul.olist>li,.blist>li,.port ul>li,.jh ol>li,.g>article,.rel-read>a,aside>p,.bg-grid>.bg-res,.bg-two>.bg-res,.bg-proof>a,.dlv-after>div,ul.gs-ben>li,ul.gs-why>li,.cinfo ol>li,aside:not(.cb-sum) ol>li):nth-of-type(6n+5){--rk:linear-gradient(135deg,#6d28d9,#1d4ed8)}
+html body main#main :is(.xg>details,.bg-faq>details,ol.ig>li,ul.olist>li,.blist>li,.port ul>li,.jh ol>li,.g>article,.rel-read>a,aside>p,.bg-grid>.bg-res,.bg-two>.bg-res,.bg-proof>a,.dlv-after>div,ul.gs-ben>li,ul.gs-why>li,.cinfo ol>li,aside:not(.cb-sum) ol>li):nth-of-type(6n+6){--rk:linear-gradient(135deg,#0f766e,#1e40af)}
+/* scroll-driven entrance: uses translate/scale so it never fights existing transforms */
+@supports (animation-timeline:view()){@media(prefers-reduced-motion:no-preference){
+@keyframes rk-in{from{opacity:.15;translate:0 48px;scale:.94}to{opacity:1;translate:0 0;scale:1}}
+html body main#main :is(.ig-card,.px-card,.sys-card,.catc,.cat-h,.sx li,.xg>details,.bg-faq>details,ol.ig>li,ul.olist>li,.jh ol>li,.g>article,.rel-read>a,.bg-proof>a,.dlv-after>div,ul.gs-ben>li,ul.gs-why>li,.cinfo ol>li,aside:not(.cb-sum) ol>li){animation:rk-in linear both!important;animation-timeline:view()!important;animation-range:entry 0% entry 60%!important}}}
+/* Social Trust: four services in one row */
+@media(min-width:900px){html body main#main ul.ob-list.four{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:14px}html body main#main ul.ob-list.four>li{width:auto!important;min-width:0}html body main#main .ob-row:has(ul.four){grid-template-columns:1fr!important;display:block!important}html body main#main .ob-row:has(ul.four) .ob-art{display:none}}
+/* problem-page graphics: dark text on a solid light box */
+html body main#main .pf{background:#fff!important}
+html body main#main .pf,html body main#main .pf :is(b,span,small,em){color:#111827!important;-webkit-text-fill-color:#111827!important}
+html body main#main .pf>i{color:#fff!important;-webkit-text-fill-color:#fff!important}
+html body main#main .shop,html body main#main .shop :is(b,em,span,small),html body main#main :is(.bad,.good):not(.pf)>b{color:#fff!important;-webkit-text-fill-color:#fff!important}

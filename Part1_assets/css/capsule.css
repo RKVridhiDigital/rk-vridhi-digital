@@ -1,0 +1,37 @@
+html body main h2:not(.cap):not(.cap *){display:block!important;width:fit-content;max-width:100%;margin-left:auto!important;margin-right:auto!important;margin-bottom:22px!important;padding:12px 28px!important;border-radius:999px!important;background:linear-gradient(90deg,#6d28d9,#be185d,#c2410c,#0f766e,#1d4ed8,#6d28d9)!important;background-size:300% 100%!important;color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:0 1px 3px rgba(0,0,0,.6);text-align:center!important;font-size:clamp(1.15rem,3vw,1.6rem)!important;line-height:1.35!important;border:2px solid #fde047!important;box-shadow:0 0 18px rgba(253,224,71,.45)!important}
+html body main h2:not(.cap) *{color:#fff!important;-webkit-text-fill-color:#fff!important}
+html body main h2:not(.cap)::before,html body main h2:not(.cap)::after{display:none!important}
+@media(prefers-reduced-motion:no-preference){html body main h2:not(.cap):not(.cap *){animation:capflow 6s linear infinite!important}}
+@keyframes capflow{from{background-position:0% 50%}to{background-position:300% 50%}}
+html body .capc.capc.capc{background:linear-gradient(90deg,#6d28d9,#be185d,#c2410c,#0f766e,#1d4ed8,#6d28d9)!important;background-size:300% 100%!important;color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:0 1px 3px rgba(0,0,0,.6);border:2px solid #fde047!important}
+html body .capc.capc.capc *{color:#fff!important;-webkit-text-fill-color:#fff!important;background:transparent!important}
+@media(prefers-reduced-motion:no-preference){html body .capc.capc.capc{animation:capflow 6s linear infinite!important}}
+html body button.px-open.px-open.px-open{background:linear-gradient(90deg,#6d28d9,#be185d,#c2410c)!important;color:#fff!important;-webkit-text-fill-color:#fff!important;border:2px solid #fde047!important}
+html body button.px-open.px-open *{background:transparent!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+html body button.px-open::before,html body button.px-open::after{background:none!important}
+html body .ob-sec.ob-sec .ob-list a::after{background:linear-gradient(90deg,#6d28d9,#be185d,#c2410c,#0f766e,#1d4ed8,#6d28d9)!important;background-size:300% 100%!important;color:#fff!important;-webkit-text-fill-color:#fff!important;border:2px solid #fde047!important;border-radius:999px!important;text-align:center}
+@media(prefers-reduced-motion:no-preference){html body .ob-sec.ob-sec .ob-list a::after{animation:capflow 6s linear infinite}}
+html body main button.sm-open.sm-open.sm-open,html body main #fresh-start .sm-c button.sm-open,html body main #smart .sm-c button.sm-open,html body main ol.gp-s.gp-s li details>summary,html body #offer-450#offer-450 .os-b{background:linear-gradient(90deg,#6d28d9,#be185d,#c2410c,#0f766e,#1d4ed8,#6d28d9)!important;background-size:300% 100%!important;color:#fff!important;-webkit-text-fill-color:#fff!important;border:2px solid #fde047!important;border-radius:999px!important;text-align:center;padding:10px 16px!important}
+@media(prefers-reduced-motion:no-preference){html body main button.sm-open.sm-open.sm-open,html body main ol.gp-s.gp-s li details>summary,html body #offer-450#offer-450 .os-b{animation:capflow 6s linear infinite}}
+
+/* current page in the navigation menu: shown inside a capsule */
+html body .top #menu#menu a[aria-current=page]{box-sizing:border-box;margin-top:3px;margin-bottom:3px;padding:8px 14px!important;border-radius:999px!important;border:2px solid #fde047!important;background:linear-gradient(90deg,#6d28d9,#be185d,#c2410c,#0f766e,#1d4ed8,#6d28d9)!important;background-size:300% 100%!important;color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:0 1px 3px rgba(0,0,0,.6);box-shadow:0 0 14px rgba(253,224,71,.5);text-decoration:none!important}
+html body .top #menu#menu a[aria-current=page] *{color:#fff!important;-webkit-text-fill-color:#fff!important;opacity:1!important}
+@media(prefers-reduced-motion:no-preference){html body .top #menu#menu a[aria-current=page]{animation:capflow 6s linear infinite!important}}
+html body .top .herepg{box-sizing:border-box;width:max-content;max-width:min(86vw,340px);margin:0 auto 8px;padding:5px 16px;border-radius:999px;border:2px solid #fde047;background:linear-gradient(90deg,#6d28d9,#be185d,#c2410c);color:#fff;font:700 .82rem/1.3 Figtree,system-ui,sans-serif;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* "Related reading" links: each link stays one whole box, even on two lines */
+html body .rel-read{line-height:1.6}
+html body .rel-read a{display:inline-block!important;box-sizing:border-box;max-width:100%;margin:5px 2px;vertical-align:middle}
+/* Reader's Digest stands out in the page section menu */
+html body .mtabs.mtabs.mtabs a[href="#readers-digest"]:not(#_):not(#__):not(#___):not(#____){border:2px solid #fde047!important;border-radius:999px!important;background:linear-gradient(90deg,#6d28d9,#be185d,#c2410c)!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+html body .mtabs.mtabs.mtabs a.on[href="#readers-digest"]:not(#_):not(#__):not(#___):not(#____){box-shadow:0 0 14px rgba(253,224,71,.8)}
+/* header is taller with the page name, so the section menu sits a little lower */
+html body .mtabs.mtabs{top:104px!important}
+html{scroll-padding-top:36px}
+html body .top:not(.open) .pill:has(.herepg){padding-left:10px;padding-right:10px}
+
+/* Offer item in the menu: yellow box */
+html body #menu#menu#menu#menu a[href*="dikhega-tabhi-bikega"][href]{background:#ffd60a!important;border:2px solid #fff!important;border-radius:16px!important;box-shadow:0 0 0 3px rgba(255,214,10,.3)!important;margin-bottom:8px!important}
+html body #menu#menu#menu#menu a[href*="dikhega-tabhi-bikega"][href] :not(.ni){background:transparent!important;color:#101a45!important;-webkit-text-fill-color:#101a45!important;text-shadow:none!important;opacity:1!important}
+html body #menu#menu#menu#menu a[href*="dikhega-tabhi-bikega"][href] .ni{background:#fff!important}

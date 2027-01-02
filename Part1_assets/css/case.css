@@ -1,0 +1,30 @@
+.cs{margin:22px 0;padding:26px;border-radius:26px;background:#0b1730;border:1px solid #24375f;color:#d5ddf5}
+.cs h3{margin:18px 0 10px!important}
+.half{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}
+.half>p{font-size:1.2rem;line-height:1.6;margin:0}
+.pains{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.cs i{display:block;font-style:normal;font-size:2rem}.cs b{display:block;color:#fff;font-size:.9rem}
+.pains div{padding:16px 8px;border-radius:18px;background:linear-gradient(145deg,#6d28d9,#be185d)}
+main .cs ol.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;list-style:none;padding:0;margin:0}
+.flow li{position:relative;padding:18px 8px;border-radius:18px;background:linear-gradient(145deg,#0369a1,#047857)}
+.flow li:not(:last-child)::after{content:"➜";position:absolute;right:-20px;top:40%;color:#5eead4}
+.pk{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:12px}
+main .pk a{padding:11px 18px;border-radius:30px;background:#ffd166;color:#08122b;font-weight:700;text-decoration:none}
+.res{border-color:#ffd166}
+.ring{width:220px;height:220px;margin:auto;border-radius:50%;display:flex;flex-direction:column;justify-content:center;align-items:center;background:radial-gradient(#0b1730 62%,transparent 63%),conic-gradient(#ffd166,#ff4d8d,#7c4dff,#06b6d4,#ffd166)}
+.ring strong{font-size:3rem;color:#ffd166}
+main .cs ul.proof{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;list-style:none;padding:0}
+.proof li{padding:9px 14px;border-radius:14px;background:rgba(124,77,255,.22)}
+.bars div{width:var(--w);margin:8px auto;padding:9px;border-radius:10px;background:#be185d;color:#fff;box-sizing:border-box;min-width:170px}
+.bars div+div{background:#047857}
+.cs details{margin:8px 0;padding:12px 16px;border-radius:14px;background:#122248}.cs summary{cursor:pointer;color:#fff;font-weight:700}
+.disc{color:#93a4d6;margin:20px 0 6px}
+@keyframes up{from{opacity:0;transform:translateY(24px) scale(.92)}to{opacity:1;transform:none}}
+.an.go{animation:up .7s var(--d,0s) both}
+.pains .go i,.flow .go i{animation:bob 2.4s ease-in-out infinite;display:block}
+@keyframes bob{50%{transform:translateY(-6px)}}
+.bars.go div{animation:grow 1.2s both}@keyframes grow{from{width:0}}
+.ring.go{animation:up .8s both}
+@media(max-width:760px){.half{grid-template-columns:1fr}.pains{gap:6px}main .cs ol.flow{grid-template-columns:1fr 1fr;gap:10px}.flow li::after{display:none}.cs{padding:18px}}
+@media(prefers-reduced-motion:reduce){.cs *{animation:none!important}}
+main .cs .flow li i,main .cs .pains i{position:static!important;display:block!important;width:auto!important;height:auto!important;background:none!important;margin:0 auto 6px!important;inset:auto!important;border:0!important}main .cs .pk a,main .cs .pk a:visited{color:#08122b!important;-webkit-text-fill-color:#08122b!important}

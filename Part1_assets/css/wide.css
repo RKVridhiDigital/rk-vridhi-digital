@@ -1,0 +1,17 @@
+/* Use the page width, square-friendly grids */
+html body #offer-450#offer-450{max-width:min(1100px,90vw)!important}
+html body .wide-2{display:flex!important;flex-wrap:wrap!important;justify-content:center!important;gap:20px!important}
+html body .wide-2>*{flex:0 0 calc(50% - 10px)!important;max-width:calc(50% - 10px)!important;box-sizing:border-box;margin:0!important;min-width:0;height:auto;overflow-wrap:anywhere}
+html body .wide-n{display:grid!important;grid-template-columns:repeat(var(--n),minmax(0,1fr))!important;gap:20px!important;max-width:none!important}
+html body .wide-n>*{max-width:none!important;margin:0!important;width:auto!important}
+html body #smp{margin:36px auto 0;max-width:520px;width:calc(100% - 32px);text-align:center}
+html body #smp h2{margin-bottom:16px}
+@media(min-width:900px){html body main{margin-left:auto!important;margin-right:auto!important;max-width:min(1180px,90vw)!important;width:100%;box-sizing:border-box}}
+html body section#ways#ways{padding-left:12px!important;padding-right:12px!important;max-width:none!important}
+html body #ways .w-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:20px!important;max-width:1180px!important;margin:0 auto!important}
+html body #ways .w-card{max-width:none!important;width:auto!important;margin:0!important}
+@media(max-width:700px){html body #ways .w-grid{grid-template-columns:1fr!important}}
+/* Mobile: keep the closed offer stripe short */
+@media(max-width:700px){html body main section.port.art>*{margin-left:auto!important;margin-right:auto!important;max-width:100%!important;box-sizing:border-box;position:static!important;left:auto!important}}
+@media(max-width:700px){html body main .port .pc{grid-template-columns:minmax(0,1fr)!important}html body main .port .pc>*{min-width:0!important;max-width:100%!important;box-sizing:border-box;overflow-wrap:anywhere}}
+html body main .igbox{overflow:hidden}

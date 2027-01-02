@@ -1,0 +1,24 @@
+html body #main#main#main div.sg4.nocc{max-width:1100px;margin:40px auto;padding:8px 14px;background:none!important;text-align:center;scroll-margin-top:100px}
+html body #main#main#main .sg4 *{text-transform:none!important;letter-spacing:normal!important;text-shadow:none!important;box-sizing:border-box}
+html body #main#main#main .sg4 :is(h2,h3,h4,p,li,a,span){color:#fff!important;-webkit-text-fill-color:#fff!important;opacity:1!important}
+html body #main#main#main .sg4 h2.sgt{display:inline-block;margin:0 0 10px;padding:12px 30px;border-radius:99px;border:2px solid #d4a017!important;background:linear-gradient(100deg,#5b21b6,#be185d,#b91c1c)!important;box-shadow:0 0 22px #d4a01755!important;font-size:clamp(1.35rem,4.5vw,2.1rem);line-height:1.3}
+html body #main#main#main .sg4 p.sgtag{margin:0 0 22px;font-weight:700}
+.sg4 .sgg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:18px;text-align:left}
+html body #main#main#main .sg4 .sc{display:flex;flex-direction:column;padding:18px 0 4px;border-radius:22px;border:1px solid #ffffff40;background:linear-gradient(135deg,var(--sg1),var(--sg2),var(--sg1))!important;background-size:240% 240%!important;animation:sgm 10s ease-in-out infinite alternate;scroll-margin-top:100px;transition:transform .25s,box-shadow .25s}
+html body #main#main#main .sg4 .sc:hover{transform:translateY(-6px);box-shadow:0 16px 36px #000a}
+#q-1,#fresh{--sg1:#2563eb;--sg2:#7c3aed}#q-2,#attract{--sg1:#c2410c;--sg2:#be123c}#q-3,#accel{--sg1:#0f766e;--sg2:#0369a1}#market-dominance,#pk-branding{--sg1:#6d28d9;--sg2:#a21caf}
+.sg4 .sch{display:flex;justify-content:center;text-align:center;padding:0 14px}
+html body #main#main#main .sg4 .sc h3{display:inline-block;margin:0!important;padding:10px 24px!important;border:0!important;border-radius:99px!important;background:#fff!important;color:#101a45!important;-webkit-text-fill-color:#101a45!important;box-shadow:0 6px 18px #0005!important;font-size:1.25rem!important;font-weight:900!important;line-height:1.35;text-align:center!important}
+html body #main#main#main .sg4 #market-dominance h3,html body #main#main#main .sg4 #pk-branding h3{background:linear-gradient(100deg,#d4a017,#ffe58a,#d4a017)!important}
+html body #main#main#main .sg4 .sc .sch h4{margin:10px 0 0;font-size:1rem;color:#fde68a!important;-webkit-text-fill-color:#fde68a!important}
+.sg4 .who{display:flex;gap:12px;align-items:center;justify-content:center;padding:4px 18px;text-align:center}.sg4 .ico{font-size:2.4rem}
+.sg4 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;padding:8px 14px;flex:1}
+.sg4 .cols>div{border-radius:16px;padding:12px;background:#ffffff14;border:1px solid #ffffff33}.sg4 .cols>div:first-child{background:#0b12334d}
+html body #main#main#main .sg4 .cols h4{display:inline-block;margin:0;padding:4px 14px;border-radius:99px;background:#ffffff2b;font-size:.92rem}
+.sg4 ul{list-style:none!important;padding:0!important;margin:10px 0 0!important}
+html body #main#main#main .sg4 li{display:flex;gap:8px;margin:0 0 6px!important;padding:0!important;background:none!important;border:0!important;font-size:.9rem;line-height:1.35}
+.sg4 li::before{content:"✓";flex:none;width:17px;height:17px;border-radius:50%;background:#fde68a;color:#101a45;font-size:11px;font-weight:900;display:grid;place-items:center}
+html body #main#main#main .sg4 li a[href]{display:inline;padding:0;margin:0;background:none!important;border:0!important;font-weight:700;text-decoration:underline}
+html body #main#main#main .sg4 a.go,html body #main#main#main .sg4 a.find{display:block;width:fit-content;margin:10px auto 16px;padding:12px 26px;border-radius:99px;background:#fff!important;color:#101a45!important;-webkit-text-fill-color:#101a45!important;font-weight:800;text-decoration:none}
+html body #main#main#main .sg4 a.find{margin:22px auto 0;background:linear-gradient(100deg,#d4a017,#ffe58a,#d4a017)!important}
+@keyframes sgm{from{background-position:0 50%}to{background-position:100% 50%}}@media(prefers-reduced-motion:reduce){.sg4 *{animation:none!important;transition:none!important}}

@@ -1,0 +1,78 @@
+/* shared transitions; nothing here runs for visitors who prefer reduced motion */
+@media (prefers-reduced-motion: no-preference){
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:rkvOut .18s ease both}
+::view-transition-new(root){animation:rkvIn .32s cubic-bezier(.22,1,.36,1) .06s both}
+@keyframes rkvOut{to{opacity:0;translate:0 -8px}}
+@keyframes rkvIn{from{opacity:0;translate:0 14px}}
+
+/* pop-up boxes */
+#rkvThanks,#rkvMail,dialog[open]{animation:rkvFade .25s ease both}
+#rkvThanks>div,#rkvMail>div,dialog[open]{animation:rkvPop .32s cubic-bezier(.22,1,.36,1) both}
+#rkvConsent{animation:rkvUp .35s cubic-bezier(.22,1,.36,1) both}
+@keyframes rkvFade{from{opacity:0}}
+@keyframes rkvPop{from{opacity:0;scale:.9;translate:0 14px}}
+@keyframes rkvUp{from{opacity:0;translate:0 40px}}
+
+/* buttons */
+:where(button,.btn,.px-btn,.bg-cta a,.bg-more a,.bg-start a){transition:translate .18s,scale .18s,filter .18s,background-color .25s,transform .3s}
+@media (hover:hover){:where(button:not(#mb),.btn,.px-btn,.bg-cta a,.bg-more a,.bg-start a):hover{translate:0 -2px;filter:brightness(1.08)}}
+:where(button:not(#mb),.btn,.px-btn,.bg-cta a,.bg-more a,.bg-start a):active{scale:.96}
+
+/* form fields */
+:where(input,select,textarea){transition:box-shadow .2s,border-color .2s}
+:where(input,select,textarea):focus{box-shadow:0 0 0 3px #ffe06699}
+
+/* questions and problem list slide open (browsers that support it) */
+:root{interpolate-size:allow-keywords}
+details::details-content{block-size:0;overflow:clip;transition:block-size .3s ease,content-visibility .3s allow-discrete}
+details[open]::details-content{block-size:auto}
+}
+#rkvBar{position:fixed;left:0;top:0;height:4px;width:100%;z-index:2147483647;pointer-events:none;transform-origin:left;background:linear-gradient(90deg,#ff4d8d,#ffe066,#22c55e,#06b6d4)!important;animation:rkvLoad 8s cubic-bezier(.1,.7,.2,1) both}
+@keyframes rkvLoad{from{transform:scaleX(0)}15%{transform:scaleX(.55)}to{transform:scaleX(.95)}}
+/* highlighted Business Audit box in the menu */
+html body .top #menu a.menu-audit{display:block;margin:12px 0 0;padding:14px;border-radius:14px;border:2px solid #ffe066!important;background:linear-gradient(135deg,#ffe066,#f59e0b)!important;text-align:center;text-decoration:none;box-shadow:0 6px 20px #f59e0b55}
+html body .top #menu a.menu-audit *{display:block;color:#111827!important;-webkit-text-fill-color:#111827!important;background:none!important}
+html body .top #menu a.menu-audit b{font-size:1.05rem;margin:0;padding:0}
+html body .top #menu a.menu-audit b::before{content:none!important}
+html body .top #menu a.menu-audit small{font-size:.8rem;font-weight:700;opacity:1;margin-top:3px}
+
+html body .top #menu .pk-d{display:block;font-size:.75rem;font-weight:600;line-height:1.35;opacity:.7}
+html body .top #menu .pk-help{display:block;margin:12px 0 0;padding:14px;border:1px solid #25d366;border-radius:14px;background:none;text-align:left;color:#fff}
+html body .top #menu .pk-help strong{display:block;line-height:1.3}
+html body .top #menu .pk-help p{margin:6px 0 12px;font-size:.82rem;line-height:1.4}
+html body .top #menu .pk-help a{display:block;padding:11px;border-radius:30px;background:#25d366!important;color:#06210f!important;-webkit-text-fill-color:#06210f;text-align:center;font-weight:700;text-decoration:none}
+
+/* homepage offer strip */
+html body main .offer-strip{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:4px 0 12px;padding:12px 16px;border-radius:14px;background:#ffd23f;color:#111a33;text-decoration:none;font:600 1rem/1.35 Figtree,system-ui,sans-serif;box-shadow:0 8px 24px #ffd23f40}
+html body main .offer-strip *{color:#111a33;-webkit-text-fill-color:#111a33}
+html body main .offer-strip strong{font-size:1.25em;white-space:nowrap}
+html body main .offer-strip small{display:block;font-size:.75rem;font-weight:400}
+html body main .offer-strip em{flex:none;font-style:normal;padding:9px 14px;border-radius:24px;background:#0b1730;color:#fff;-webkit-text-fill-color:#fff;font-size:.85rem}
+html body main .offer-strip:focus-visible{outline:3px solid #fff;outline-offset:2px}
+
+html body main .offer-strip{border:2px solid #fff;animation:offerGlow 2s ease-in-out infinite}
+@keyframes offerGlow{50%{box-shadow:0 0 0 6px #ffd23f66,0 8px 30px #ffd23faa}}
+@media (prefers-reduced-motion:reduce){html body main .offer-strip{animation:none}}
+#small-biz{scroll-margin-top:110px}
+
+/* two solution sections */
+html body .two-ways{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:1060px;width:100%;box-sizing:border-box;margin:36px auto;padding:0 16px;text-align:left;scroll-margin-top:110px}
+html body .two-ways *{box-sizing:border-box;color:#fff;-webkit-text-fill-color:#fff}
+html body .two-ways .tw-card{display:flex;flex-direction:column;gap:10px;padding:22px;border-radius:20px;background:#111c3d;border-top:6px solid #ffd23f;scroll-margin-top:110px}
+html body .two-ways .tw-dom{border-top-color:#22d3ee}
+html body .two-ways h2{margin:0;font-size:1.35rem;line-height:1.25;text-align:left}
+html body .two-ways p{margin:0;line-height:1.55}
+html body .two-ways .tw-btn{margin-top:auto;padding:13px;border-radius:30px;background:#ffd23f;color:#111a33;-webkit-text-fill-color:#111a33;font-weight:700;text-align:center;text-decoration:none}
+html body .two-ways .tw-row{display:block;padding:12px 14px;border-radius:12px;background:#1b2a57;text-decoration:none}
+html body .two-ways .tw-row b,html body .two-ways .tw-row span{display:block}
+html body .two-ways .tw-row span{font-size:.85rem;opacity:.85}
+html body .two-ways small{opacity:.75}
+@media (max-width:760px){html body .two-ways{grid-template-columns:1fr}}
+
+html body .two-ways .tw-main{padding:14px;border-radius:14px;border:2px solid #ffd23f;background:#1b2a57}
+html body .two-ways .tw-main b,html body .two-ways .tw-main span{display:block}
+html body .two-ways small a{text-decoration:underline}
+html body #small-biz .g p.meta-first{border:2px solid #ffd23f!important}
+
+html body .two-ways .tw-full{border-top-color:#a78bfa}html body .two-ways .tw-choice{border-top-color:#34d399}html body .two-ways .tw-card .tw-btn{margin-top:auto}@media(max-width:760px){html body .two-ways{grid-template-columns:1fr}}

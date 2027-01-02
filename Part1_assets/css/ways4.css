@@ -1,0 +1,27 @@
+.ways4{max-width:1140px;margin:32px auto;padding:0 16px;box-sizing:border-box;text-align:center;scroll-margin-top:110px}
+html body .ways4 *{box-sizing:border-box;color:#fff!important;-webkit-text-fill-color:#fff!important}
+html body .ways4 h2{text-align:center!important;margin:0 auto 18px}html body .ways4 h2::before,html body .ways4 h2::after,html body .ways4 h3::before,html body .ways4 h3::after{display:none!important}
+.ways4 .w-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;text-align:left}.ways4.w-detail .w-grid{grid-template-columns:repeat(2,1fr)}
+.ways4 .w-card{display:flex;flex-direction:column;gap:10px;padding:20px;border-radius:18px;background:#111c3d;border-top:6px solid #ffd23f}
+.ways4 .w-full{border:3px solid #ffd23f}.ways4 .w-dom{border-top-color:#22d3ee}.ways4 .w-one{border-top-color:#34d399}
+.ways4 h3{margin:0;font-size:1.2rem}.ways4 p,.ways4 ul{margin:0;line-height:1.55}.ways4 ul{padding-left:18px}.ways4 em{align-self:flex-start;font-style:normal;font-weight:800;border:1px solid #ffd23f;border-radius:99px;padding:2px 10px;font-size:.8rem}
+.ways4 .w-need{opacity:.85;font-size:.95rem}html body .ways4 .w-btn{margin-top:auto;text-align:center;padding:12px;border-radius:99px;background:#ffd23f;color:#0b1228!important;-webkit-text-fill-color:#0b1228!important;font-weight:800;text-decoration:none}
+.ways4 .w-all{display:inline-block;margin-top:16px;text-decoration:underline}
+@media(max-width:900px){.ways4 .w-grid,.ways4.w-detail .w-grid{grid-template-columns:1fr}}
+html body .ways4 .w-grid{align-items:start}
+.ways4 details{border:1px solid #ffffff55;border-radius:12px;padding:10px 12px}.ways4 summary{cursor:pointer;font-weight:800;color:#ffd23f}.ways4 details[open]>*{margin-top:8px;animation:wfade .35s ease}
+html body .ways4 summary{color:#ffd23f!important;-webkit-text-fill-color:#ffd23f!important}
+.ways4.anim .w-card{opacity:0}.ways4.anim.in .w-card{animation:wup .6s ease var(--d) forwards}
+.ways4.anim.in .w-full{animation:wup .6s ease var(--d) forwards,wglow 1.2s ease .9s 2}
+@keyframes wup{from{opacity:0;transform:translateY(32px)}to{opacity:1;transform:none}}@keyframes wfade{from{opacity:0}to{opacity:1}}@keyframes wglow{50%{box-shadow:0 0 30px #ffd23f99}}
+html body .angles{max-width:860px;margin:24px auto 0;padding:20px;border-radius:16px;background:#111c3d;border:2px solid #ffd23f;text-align:left;box-sizing:border-box;grid-column:1/-1;width:100%}
+html body .angles *{color:#fff!important;-webkit-text-fill-color:#fff!important}.angles h3{margin:0 0 10px}.angles ul{margin:0 0 10px;padding-left:18px;line-height:1.7}.angles a{text-decoration:underline}
+
+.ways4 .w-price{font-size:.93rem}
+html body .ways4 .w-wa{text-align:center;text-decoration:underline;font-weight:700;padding:10px}
+.ways4 .w-trust{max-width:760px;margin:18px auto 0;padding:14px 16px;border:1px dashed #ffd23f;border-radius:14px}
+html body .ways4 a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+html body .ways4 .w-grid .w-card.w-full{background:linear-gradient(145deg,#2563eb,#6d3fe8)!important}
+html body .ways4 .w-grid .w-card.w-aff{background:linear-gradient(145deg,#c2410c,#be123c)!important}
+html body .ways4 .w-grid .w-card.w-dom{background:linear-gradient(145deg,#be185d,#7e22ce)!important}
+html body .ways4 .w-grid .w-card.w-one{background:linear-gradient(145deg,#0f766e,#0369a1)!important}

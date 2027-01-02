@@ -1,0 +1,33 @@
+/* Expert catalogue pages */
+.cat .byline{font-size:.88rem;color:#9fb2d8;margin:0 0 14px}
+.cat .byline a{color:#7cc4ff}
+.cat .lead{font-size:1.12rem;line-height:1.65;color:#d6e0f7;max-width:72ch}
+.cat .quick{margin:18px 0 26px;padding:16px 20px;border-radius:14px;border:1px solid #27406e;border-left:5px solid #5cc8ff;background:rgba(92,200,255,.08);max-width:80ch}
+.cat .quick strong{display:block;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:#7cc4ff;margin-bottom:6px}
+.cat .quick p{margin:0;color:#eef3ff}
+.ctw{overflow-x:auto;margin:16px 0 22px;border-radius:12px;border:1px solid #27406e}
+.cat table{border-collapse:collapse;width:100%;min-width:520px;font-size:.93rem}
+.cat th,.cat td{padding:10px 14px;text-align:left;vertical-align:top;border-bottom:1px solid #1c2b4d}
+.cat th{background:#10224a;color:#f4f7ff;font-weight:700}
+.cat tr:last-child td{border-bottom:0}
+.cat td{color:#c9d6f2}
+.cfig{margin:28px 0}.cfig svg{display:block;width:100%;height:auto;border-radius:18px}
+.cfig figcaption{font-size:.86rem;color:#9fb2d8;text-align:center;margin-top:8px}
+.cfq{padding:14px 0;border-bottom:1px solid #1c2b4d}.cfq h3{margin:0 0 6px;font-size:1.05rem;color:#f4f7ff}.cfq p{margin:0}
+.cauth{margin:26px 0 12px;padding:16px 20px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid #27406e}
+.cauth strong{display:block;margin-bottom:6px;color:#f4f7ff}.cauth p{margin:0}
+.cat .disc{font-size:.84rem;color:#9fb2d8;margin:18px 0}
+.cat h3{color:#9fd0ff}
+.hubl{list-style:none;padding:0;margin:26px 0;display:grid;gap:14px;counter-reset:x}
+.hubc{display:flex;gap:16px;align-items:flex-start;padding:18px 20px;border-radius:16px;border:1px solid #27406e;background:rgba(255,255,255,.04);transition:transform .25s,border-color .25s}
+.hubc:hover{transform:translateY(-3px);border-color:#5cc8ff}
+.hubc .n{flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-weight:800;background:linear-gradient(135deg,#159cff,#5b6cff);color:#fff}
+.hubc h3{margin:0 0 4px;font-size:1.08rem}.hubc p{margin:0;color:#b9c6e6;font-size:.94rem}
+.rel ul{padding-left:20px}
+@media(prefers-reduced-motion:reduce){.hubc{transition:none}.hubc:hover{transform:none}}
+.cat h1{font-size:clamp(1.9rem,4.5vw,2.8rem);max-width:none}
+.cat h2,.cat aside h2{font-size:clamp(1.25rem,2.6vw,1.6rem);margin:30px 0 10px;background:none!important;-webkit-text-fill-color:#f4f7ff;color:#f4f7ff}
+.cat h2::before,.cat h2::after{content:none!important;display:none!important}
+.cat aside ol{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:6px}
+.cat aside{margin-bottom:10px}
+.cat h2,.cat aside h2{padding-left:0!important;margin-left:0!important;text-indent:0}

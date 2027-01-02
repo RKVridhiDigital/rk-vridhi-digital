@@ -1,0 +1,10 @@
+/* Homepage matched to inner pages: centred hero and headings */
+body .hero2.dark{display:block!important;min-height:0!important;text-align:center;padding:48px 20px 40px!important}
+body .hero2.dark .h2c{max-width:900px;margin:0 auto!important;text-align:center}
+body .hero2.dark .scene{display:none!important}
+body .hero2.dark .eyebrow{display:block;text-transform:none;letter-spacing:0;font-size:1.05rem;margin-bottom:12px}
+body .hero2.dark h1{font-size:clamp(2rem,5vw,4rem)!important;line-height:1.15;text-wrap:balance;margin:0 auto 24px!important}
+body .hero2.dark .ctas{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
+body .gp-strip h2,body .port>h2,body .port>h2+p,body .tw-card h2{text-align:center!important;margin-left:auto!important;margin-right:auto!important}
+body .gp-strip h2::before,body .port>h2::before,body .tw-card h2::before{display:none!important}
+body .gp-strip h2::after,body .port>h2::after,body .tw-card h2::after{display:block!important;position:static!important;margin:10px auto 0!important}
